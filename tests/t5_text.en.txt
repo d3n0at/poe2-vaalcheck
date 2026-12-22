@@ -1,0 +1,16 @@
+Item Class: Jewels
+Rarity: Rare
+Test
+Time-Lost Ruby
+--------
+Item Level: 70
+--------
+Allocates Indomitable Will
++2 to Level of all Cyclone Skills
+Notable Passive Skills in Radius also grant 5% increased Physical Damage
+Small Passive Skills in Radius also grant 5% increased Physical Damage
+Bonded: 36% increased Physical Damage (rune)
+Passives in Radius of Heartstopper can be Allocated
+without being connected to your tree
+--------
+Corrupted

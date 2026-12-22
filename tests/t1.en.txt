@@ -1,0 +1,14 @@
+Item Class: Body Armours
+Rarity: Rare
+Doom Shell
+Advanced Chain Mail
+--------
+Armour: 412
+--------
+Requires: Level 52, 86 Str
+--------
+Item Level: 70
+--------
+Adds 5 to 9 Physical Damage
+23% increased Movement Speed
+14% increased Rarity of Items found

@@ -1,0 +1,20 @@
+Item Class: Helmets
+Rarity: Unique
+Radiant Grief
+Lace Hood
+--------
+Evasion Rating: 157 (augmented)
+--------
+Requires: Level 16, 25 Dex
+--------
+Item Level: 81
+--------
+Grants Skill: Level 18 Radiance
+--------
+{ Unique Modifier — Evasion }
+87(80-100)% increased Evasion Rating
+{ Unique Modifier — Elemental, Fire, Resistance }
++27(25-35)% to Fire Resistance
+{ Unique Modifier }
+Increases and Reductions to Light Radius also
+apply to Ignite Magnitude — Unscalable Value

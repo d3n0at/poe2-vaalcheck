@@ -1,0 +1,28 @@
+Item Class: Two Hand Swords
+Rarity: Rare
+Oblivion Needle
+Regalia Longsword
+--------
+Quality: +20% (augmented)
+Physical Damage: 135-222 (augmented)
+Fire Damage: 45-57 (fire)
+Critical Hit Chance: 5.00%
+Attacks per Second: 1.25
+--------
+Requires: Level 58, 57 (augmented) Str, 40 (augmented) Dex
+--------
+Sockets: S S
+--------
+Item Level: 62
+--------
+36% increased Physical Damage (rune)
+--------
+{ Implicit Modifier }
+Purifies on Killing Blow
+--------
+{ Prefix Modifier "Scorching" (Tier: 5) — Damage, Elemental, Fire, Attack }
+Adds 45(36-49) to 57(54-74) Fire Damage
+{ Suffix Modifier "of the Worthy" (Tier: 5) }
+15% reduced Attribute Requirements
+{ Suffix Modifier "of Battle" (Tier: 2) — Attack }
++4 to Level of all Melee Skills

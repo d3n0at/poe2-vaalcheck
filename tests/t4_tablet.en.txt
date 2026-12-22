@@ -1,0 +1,13 @@
+Item Class: Tablet
+Rarity: Magic
+Expedition Tablet
+--------
+Item Level: 70
+--------
+Adds a Kalguuran Expedition to a Map (implicit)
+10 uses remaining (implicit)
+--------
+Adds Vaal Beacons to a Map
+1 use remaining
+--------
+14% increased Experience gain
