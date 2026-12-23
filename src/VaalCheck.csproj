@@ -7,7 +7,7 @@
     <Nullable>enable</Nullable>
     <RootNamespace>VaalCheck</RootNamespace>
     <AssemblyName>VaalCheck</AssemblyName>
-    <Version>1.0.0</Version>
+    <Version>1.0.1</Version>
     <Product>VaalCheck: PoE2 UA Price Check</Product>
     <AssemblyTitle>VaalCheck: PoE2 UA Price Check</AssemblyTitle>
     <Company>d3n0at</Company>
