@@ -62,6 +62,13 @@ internal static class Program
 
     private static int RunCli(string[] args)
     {
+        if (args[0] == "--check-update")
+        {
+            var latest = UpdateChecker.GetLatestAsync().GetAwaiter().GetResult();
+            Console.WriteLine($"зараз {UpdateChecker.Current}, останній випуск {latest?.ToString() ?? "невідомо"}");
+            return latest is null ? 1 : 0;
+        }
+
         var dictPath = ResolveDictPath(args);
         if (!File.Exists(dictPath))
         {
@@ -133,6 +140,7 @@ internal static class Program
 
         Console.WriteLine("Використання:");
         Console.WriteLine("  VaalCheck.exe --convert <вхід.txt> <вихід.txt> [--dict <словник.json>]");
+        Console.WriteLine("  VaalCheck.exe --check-update");
         Console.WriteLine("  VaalCheck.exe --selftest <тека> [--dict <словник.json>]");
         return 1;
     }

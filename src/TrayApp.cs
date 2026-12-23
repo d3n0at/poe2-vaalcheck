@@ -31,11 +31,18 @@ public sealed class TrayApp : ApplicationContext
     private ItemConverter? _converter;
     private bool _enabled = true;
 
+    private readonly string _settingsPath;
+    private readonly Settings _settings;
+    private readonly ToolStripMenuItem _updateItem;
+    private readonly System.Windows.Forms.Timer _updateTimer;
+
     public TrayApp()
     {
         _baseDir = Path.GetDirectoryName(Environment.ProcessPath) ?? AppContext.BaseDirectory;
         _dictPath = Path.Combine(_baseDir, "dict_uk_en.json");
         _logPath = Path.Combine(_baseDir, "VaalCheck.log");
+        _settingsPath = Path.Combine(_baseDir, "settings.json");
+        _settings = Settings.Load(_settingsPath);
 
         _iconOk = BuildIcon(IconState.On);
         _iconOff = BuildIcon(IconState.Off);
@@ -61,6 +68,16 @@ public sealed class TrayApp : ApplicationContext
         };
         _autostartItem.CheckedChanged += (_, _) => SetAutostart(_autostartItem.Checked);
 
+        _updateItem = new ToolStripMenuItem("Завантажити нову версію") { Visible = false };
+        _updateItem.Font = new Font(_updateItem.Font, FontStyle.Bold);
+        _updateItem.Click += (_, _) => OpenUrl(UpdateChecker.ReleasePage);
+
+        var checkUpdatesItem = new ToolStripMenuItem("Повідомляти про нові версії")
+        {
+            Checked = _settings.CheckUpdates,
+            CheckOnClick = true
+        };
+
         var siteItem = new ToolStripMenuItem("Сторінка програми");
         siteItem.Click += (_, _) => OpenUrl("https://poe2uai.0at.net/vaalcheck/");
 
@@ -70,11 +87,13 @@ public sealed class TrayApp : ApplicationContext
         var menu = new ContextMenuStrip();
         menu.Items.AddRange(new ToolStripItem[]
         {
+            _updateItem,
             _enabledItem,
             reloadItem,
             openLogItem,
             new ToolStripSeparator(),
             _autostartItem,
+            checkUpdatesItem,
             siteItem,
             new ToolStripSeparator(),
             exitItem
@@ -86,8 +105,61 @@ public sealed class TrayApp : ApplicationContext
             Visible = true
         };
 
+        _trayIcon.BalloonTipClicked += (_, _) => OpenUrl(UpdateChecker.ReleasePage);
+
         LoadDictionary();
         _watcher = new ClipboardWatcher(OnClipboardText);
+
+        // перша перевірка за кілька секунд після запуску, далі раз на добу
+        _updateTimer = new System.Windows.Forms.Timer { Interval = 5000 };
+        _updateTimer.Tick += async (_, _) =>
+        {
+            _updateTimer.Interval = 24 * 60 * 60 * 1000;
+            await CheckForUpdateAsync();
+        };
+        _updateTimer.Enabled = _settings.CheckUpdates;
+        checkUpdatesItem.CheckedChanged += (_, _) =>
+        {
+            _settings.CheckUpdates = checkUpdatesItem.Checked;
+            SaveSettings();
+            _updateTimer.Interval = 5000;
+            _updateTimer.Enabled = checkUpdatesItem.Checked;
+        };
+    }
+
+    private async Task CheckForUpdateAsync()
+    {
+        try
+        {
+            var latest = await UpdateChecker.GetLatestAsync();
+            if (!_settings.CheckUpdates || latest is null || latest <= UpdateChecker.Current) return;
+
+            _updateItem.Text = $"Завантажити нову версію {latest}";
+            _updateItem.Visible = true;
+            if (_settings.NotifiedVersion == latest.ToString()) return;
+
+            _trayIcon.ShowBalloonTip(10000, $"Вийшла VaalCheck {latest}",
+                "Натисніть, щоб відкрити сторінку завантаження.", ToolTipIcon.Info);
+            WriteLog($"Вийшла нова версія {latest}, зараз {UpdateChecker.Current}");
+            _settings.NotifiedVersion = latest.ToString();
+            SaveSettings();
+        }
+        catch (Exception ex)
+        {
+            WriteLog($"Не вдалося перевірити оновлення: {ex.Message}");
+        }
+    }
+
+    private void SaveSettings()
+    {
+        try
+        {
+            _settings.Save(_settingsPath);
+        }
+        catch (Exception ex)
+        {
+            WriteLog($"Не вдалося зберегти налаштування: {ex.Message}");
+        }
     }
 
     private void LoadDictionary()
@@ -301,6 +373,7 @@ public sealed class TrayApp : ApplicationContext
     {
         if (disposing)
         {
+            _updateTimer.Dispose();
             _watcher.Dispose();
             _trayIcon.Visible = false;
             _trayIcon.Dispose();
