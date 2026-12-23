@@ -3016,9 +3016,9 @@
 "Історія езомітів": "History of the Ezomytes",
 "Історія езомітів: Східний Фааріл": "History of the Ezomytes: Eastern Phaaryl",
 "Історія езомітів: Північний Езомір": "History of the Ezomytes: Northern Ezomyr",
-"Історія ваал": "History of the Vaal",
-"Історія ваал: правління першої королеви": "History of the Vaal: Reign of the First Queen",
-"Історія ваал: великі водні шляхи": "History of the Vaal: Grand Waterways",
+"Історія ваалів": "History of the Vaal",
+"Історія ваалів: правління першої королеви": "History of the Vaal: Reign of the First Queen",
+"Історія ваалів: великі водні шляхи": "History of the Vaal: Grand Waterways",
 "Надія у відчаї": "Hope in Despair",
 "Спадщина Серле": "Serle's Legacy",
 "Монументи в часі": "Monuments in Time",
@@ -3373,7 +3373,7 @@
 "Лоно пояса": "Belt Womb",
 "Лоно персня": "Ring Womb",
 "Лоно каменю розлому": "Breachstone Womb",
-"Спогади ваал": "Memories of the Vaal",
+"Спогади ваалів": "Memories of the Vaal",
 "Спогади маракетів": "Memories of the Maraketh",
 "Спогади езомітів": "Memories of the Ezomytes",
 "Спогади каруї": "Memories of the Karui",
@@ -3466,6 +3466,10 @@
 "Дар Ворани": "Vorana's Boon",
 "Дар Утреда": "Uhtred's Boon",
 "Дар Медведа": "Medved's Boon",
+"Історія ваал": "History of the Vaal",
+"Історія ваал: правління першої королеви": "History of the Vaal: Reign of the First Queen",
+"Історія ваал: великі водні шляхи": "History of the Vaal: Grand Waterways",
+"Спогади ваал": "Memories of the Vaal",
 "Шанс на щоденник": "Logbook Chance",
 "Історія Фарідунів": "History of the Faridun",
 "Історія Фарідунів: біди Вастірі": "History of the Faridun: Vastiri Woes",
@@ -3803,7 +3807,7 @@
 "Не може отримати модифікатори заклинача": "Cannot roll Caster Modifiers",
 "Не можуть випасти модифікатори атаки": "Cannot roll Attack Modifiers",
 "Може мати до 3 створених модифікаторів": "Can have up to 3 Crafted Modifiers",
-"Величина власних модифікаторів подвоюються": "Implicit Modifier magnitudes are doubled",
+"Величини власних модифікаторів подвоюються": "Implicit Modifier magnitudes are doubled",
 "Величина власних модифікаторів потроєно": "Implicit Modifier magnitudes are tripled",
 "Надає закляття «Егіда»": "Grants Spell Aegis",
 "Має 1 безоднє гніздо": "Has 1 Abyssal Socket",
@@ -4103,13 +4107,13 @@
 "Отримуй заряд сили при критичному влучанні в ближньому бою": "Gain a Power Charge on Melee Critical Hit",
 "Отримуй заряд витривалості, коли по тобі завдають критичного влучання": "Gain an Endurance Charge when you take a Critical Hit",
 "Отримуй заряд витривалості, коли ти потерпаєш від стихійного ефекту": "Gain an Endurance Charge when you suffer an Elemental Ailment",
-"Не може бути охолодженим": "Cannot be Chilled",
+"Неможливо охолодити": "Cannot be Chilled",
 "Тебе не можна охолодити або заморозити": "You cannot be Chilled or Frozen",
 "Не може бути заморожено": "Cannot be Frozen",
-"Не може бути підпаленим": "Cannot be Ignited",
-"Не може бути отруєним": "Cannot be Poisoned",
-"Не може бути шокованим": "Cannot be Shocked",
-"Тобі не може бути завдана кровотеча": "Bleeding Cannot be inflicted on you",
+"Неможливо підпалити": "Cannot be Ignited",
+"Неможливо отруїти": "Cannot be Poisoned",
+"Неможливо шокувати": "Cannot be Shocked",
+"На тебе неможливо накласти кровотечу": "Bleeding Cannot be inflicted on you",
 "На тебе не діє отруєння": "You are Unaffected by Poison",
 "На тебе не діє кровотеча, якщо протягом останніх 10 с було використано Vulnerability": "You are Unaffected by Bleeding if you've cast Vulnerability in the past 10 seconds",
 "На тебе не діє кровотеча, поки діє Злоба": "You are Unaffected by Bleeding while affected by Malevolence",
@@ -4195,8 +4199,8 @@
 "Ти можеш накласти на одне прокляття менше": "You can apply one fewer Curse",
 "Ти можеш накласти додаткове прокляття": "You can apply an additional Curse",
 "На тебе може бути накладено одне додаткове прокляття": "An additional Curse can be applied to you",
-"Не може бути оглушений": "Cannot be Stunned",
-"Не може бути оглушений, коли має низький рівень здоров'я": "Cannot be Stunned when on Low Life",
+"Неможливо оглушити": "Cannot be Stunned",
+"Неможливо оглушити за низького рівня здоров'я": "Cannot be Stunned when on Low Life",
 "Ніколи не завдаєш критичних влучань": "Never deal Critical Hits",
 "Ігноруй усі штрафи до переміщення від броні": "Ignore all Movement Penalties from Armour",
 "Твої прислужники використовують твої флакони під час прикликання": "Your Minions use your Flasks when summoned",
@@ -4304,7 +4308,7 @@
 "У зоні немає монстрів": "Area contains no monsters",
 "Кожне друге використане тобою уміння з ударом об землю отримує посилення предків": "Every second Slam Skill you use yourself is Ancestrally Boosted",
 "Кожне друге уміння з ударом об землю, використане тобою під час перевтілення, отримує посилення предків\nКожне друге уміння з ударом, використане тобою під час перевтілення, отримує посилення предків": "Every second Slam Skill you use while Shapeshifted is Ancestrally Boosted\nEvery second Strike Skill you use while Shapeshifted is Ancestrally Boosted",
-"Поховані клинки отримують посилення предків": "Buried Blades are Ancestrally Boosted",
+"Buried Blade отримують посилення предків": "Buried Blades are Ancestrally Boosted",
 "Наступне закляття вогню, яке ти чаруєш після використання бойового кличу, отримує посилення предків": "The next Fire Spell you cast yourself after using a Warcry is Ancestrally Boosted",
 "Використані тобою уміння з ударом об землю отримують посилення предків": "Slam Skills you use yourself are Ancestrally Boosted",
 "Уміння ударів, які створюють дзвони, отримують посилення предків": "Strike skills which create Bells are Ancestrally Boosted",
@@ -4815,7 +4819,6 @@
 "Вбивство ворогів, які мають 15% або менше здоров'я, при влучанні твоїми уміннями": "Kill Enemies that have 15% or lower Life when Hit by your Skills",
 "Вбивство ворогів, які мають 20% або менше здоров'я, при влучанні твоїми уміннями": "Kill Enemies that have 20% or lower Life when Hit by your Skills",
 "Ти маєш імунітет до кровотечі": "You are Immune to Bleeding",
-"Кровотеча не може бути накладена на тебе": "Bleeding cannot be inflicted on you",
 "1 додатковий максимальний рівень «Шквалу клинків»": "1 additional maximum Blade Flurry stages",
 "Імунітет до стихійних станів під час дії будь-якого флакона": "Immune to Elemental Ailments during any Flask Effect",
 "Твої влучання назавжди залякують ворогів із повним здоров'ям": "Your Hits permanently Intimidate Enemies that are on Full Life",
@@ -4841,7 +4844,7 @@
 "Неможливо бути оглушеним закляттями, якщо інший твій перстень є предметом Формувальника": "Cannot be Stunned by Spells if your other Ring is a Shaper Item",
 "Неможливо приголомшити атаками, якщо інший перстень є предметом Старійшини": "Cannot be Stunned by Attacks if your other Ring is an Elder Item",
 "Немиттєве відновлення з флаконів мани також застосовується до здоров'я": "Non-instant Recovery from Mana Flasks also applies to Life",
-"Не може бути оглушений, якщо маєш принаймні 10 крабових бар'єрів": "Cannot be Stunned if you have at least 10 Crab Barriers",
+"Неможливо оглушити, якщо є принаймні 10 крабових бар'єрів": "Cannot be Stunned if you have at least 10 Crab Barriers",
 "Не може втрачати крабові бар'єри, якщо крабові бар'єри нещодавно вже втрачено": "Cannot lose Crab Barriers if you have lost Crab Barriers Recently",
 "Влучання цією зброєю завжди викликають підпал, заморожування та шок": "Hits with this Weapon always Ignite, Freeze, and Shock",
 "Влучання із засідки цією зброєю є осквернювальними": "Ambushing Hits with this Weapon are Corrupting",
@@ -4889,7 +4892,7 @@
 "Накладені тобою клинки вітру спричиняють те, що всі клинки вітру на цілях не зникають": "Wind Blades you inflict cause all Wind Blades on targets to not expire",
 "Влучання із засідки є осквернювальними": "Ambushing Hits are Corrupting",
 "Імунітет до оскверненої крові": "Immune to Corrupted Blood",
-"Тобі не може бути завдано оскверненої крові": "Corrupted Blood cannot be inflicted on you",
+"На тебе неможливо накласти осквернену кров": "Corrupted Blood cannot be inflicted on you",
 "Втрата здоров'я спричиняє отримання стільки ж оскверненої крові": "Losing Life causes you to gain that much Corrupted Blood",
 "Коли осквернена кров досягає половини твого максимального здоров'я, вона знімається, надаючи скам'янілу кров": "When Corrupted Blood reaches half your maximum Life, remove it to gain Petrified Blood",
 "Знімає з тебе осквернену кров, коли ти використовуєш флакон здоров'я": "Remove Corrupted Blood from you when you use a Life Flask",
@@ -5205,37 +5208,37 @@
 "Не можеш адаптуватися до шкоди від холоду": "Cannot Adapt to Cold Damage",
 "Не можеш адаптуватися до шкоди від вогню": "Cannot Adapt to Fire Damage",
 "Не можеш адаптуватися до шкоди від блискавки": "Cannot Adapt to Lightning Damage",
-"Не можеш бути засліплений під дією Точності": "Cannot be Blinded while affected by Precision",
-"Не можеш бути засліплений, поки маєш повне здоров'я": "Cannot be Blinded while on Full Life",
+"Тебе неможливо засліпити під дією Точності": "Cannot be Blinded while affected by Precision",
+"Тебе неможливо засліпити, поки в тебе повне здоров'я": "Cannot be Blinded while on Full Life",
 "Тебе неможливо охолодити або заморозити, поки прикликано крижаного голема": "You cannot be Chilled or Frozen while you have an Ice Golem Summoned",
-"Не можеш бути охолодженим або замороженим під час руху": "Cannot be Chilled or Frozen while moving",
-"Не можеш бути охолодженим, маючи максимальну кількість Зарядів шалу": "Cannot be Chilled while at maximum Frenzy Charges",
-"Не можеш бути охолодженим під час горіння": "Cannot be Chilled while Burning",
+"Тебе неможливо охолодити або заморозити під час руху": "Cannot be Chilled or Frozen while moving",
+"Тебе неможливо охолодити за максимальної кількості зарядів шалу": "Cannot be Chilled while at maximum Frenzy Charges",
+"Тебе неможливо охолодити під час горіння": "Cannot be Chilled while Burning",
 "Влучання по тобі не можуть бути критичними влучаннями, якщо тебе нещодавно оглушили": "Hits against you Cannot be Critical Hits if you've been Stunned Recently",
-"Не може бути заморожений, якщо перезаряджання енергетичного щита розпочалося нещодавно": "Cannot be Frozen if Energy Shield Recharge has started Recently",
+"Неможливо заморозити, якщо перезаряджання енергетичного щита розпочалося нещодавно": "Cannot be Frozen if Energy Shield Recharge has started Recently",
 "Тебе не можна заморозити, якщо тебе нещодавно заморожено": "You cannot be Frozen if you've been Frozen Recently",
-"Не можеш бути замороженим, якщо спритність вища за інтелект": "Cannot be Frozen if Dexterity is higher than Intelligence",
+"Тебе неможливо заморозити, якщо спритність вища за інтелект": "Cannot be Frozen if Dexterity is higher than Intelligence",
 "Неможливо бути важко оглушеним під час спринту": "Cannot be Heavy Stunned while Sprinting",
 "Неможливо бути важко оглушеним під час спринту, якщо нещодавно було отримано влучання": "Cannot be Heavy Stunned while Sprinting if you've been Hit Recently",
 "Тебе не можна підпалити, якщо тебе нещодавно підпалено": "You cannot be Ignited if you've been Ignited Recently",
-"Не можеш бути підпалений, маючи максимальну кількість Зарядів витривалості": "Cannot be Ignited while at maximum Endurance Charges",
+"Тебе неможливо підпалити за максимальної кількості зарядів витривалості": "Cannot be Ignited while at maximum Endurance Charges",
 "Тебе не можна підпалити, поки у тебе прикликаний Вогняний голем": "You cannot be Ignited while you have a Flame Golem Summoned",
-"Не можеш бути підпалений, якщо сила вища за спритність": "Cannot be Ignited if Strength is higher than Dexterity",
-"Не можеш бути легко оглушений": "Cannot be Light Stunned",
-"Не можеш бути легко оглушений відхиленим влучанням": "Cannot be Light Stunned by Deflected Hits",
+"Тебе неможливо підпалити, якщо сила вища за спритність": "Cannot be Ignited if Strength is higher than Dexterity",
+"Тебе неможливо легко оглушити": "Cannot be Light Stunned",
+"Тебе неможливо легко оглушити відхиленим влучанням": "Cannot be Light Stunned by Deflected Hits",
 "Тебе не можна оглушити, якщо тебе оглушено протягом останніх 2 с": "You cannot be Stunned if you've been Stunned in the past 2 seconds",
-"Не можеш бути легко оглушений, якщо по тобі не було влучань нещодавно": "Cannot be Light Stunned if you haven't been Hit Recently",
+"Тебе неможливо легко оглушити, якщо по тобі не було влучань нещодавно": "Cannot be Light Stunned if you haven't been Hit Recently",
 "Неможливо бути легко оглушеним, якщо було оглушення нещодавно": "You cannot be Light Stunned if you've been Stunned Recently",
 "Неможливо бути легко оглушеним під час атаки": "Cannot be Light Stunned while Attacking",
 "Неможливо бути легко оглушеним під час потоку": "Cannot be Light Stunned while Channeling",
-"Не можеш бути отруєний під час кровотечі": "Cannot be Poisoned while Bleeding",
+"Тебе неможливо отруїти під час кровотечі": "Cannot be Poisoned while Bleeding",
 "Тебе не можна шокувати, якщо тебе нещодавно шоковано": "You cannot be Shocked if you've been Shocked Recently",
-"Не можеш бути шокованим або підпаленим під час руху": "Cannot be Shocked or Ignited while moving",
-"Не можеш бути шокованим, маючи максимальну кількість Зарядів сили": "Cannot be Shocked while at maximum Power Charges",
+"Тебе неможливо шокувати або підпалити під час руху": "Cannot be Shocked or Ignited while moving",
+"Тебе неможливо шокувати за максимальної кількості зарядів сили": "Cannot be Shocked while at maximum Power Charges",
 "Тебе не можна шокувати, поки у тебе прикликаний Голем блискавки": "You cannot be Shocked while you have a Lightning Golem Summoned",
-"Не можеш бути шокованим, якщо інтелект вищий за силу": "Cannot be Shocked if Intelligence is higher than Strength",
-"Не можеш бути оглушений Влучаннями, які ти блокуєш": "Cannot be Stunned by Hits you Block",
-"Не можеш бути оглушений Влучаннями, що завдають лише Фізичної шкоди": "Cannot be Stunned by Hits that deal only Physical Damage",
+"Тебе неможливо шокувати, якщо інтелект вищий за силу": "Cannot be Shocked if Intelligence is higher than Strength",
+"Тебе неможливо оглушити влучаннями, які ти блокуєш": "Cannot be Stunned by Hits you Block",
+"Тебе неможливо оглушити влучаннями, що завдають лише фізичної шкоди": "Cannot be Stunned by Hits that deal only Physical Damage",
 "Тебе не можна оглушити, якщо нещодавно заблоковано влучання, що оглушує": "You cannot be Stunned if you've Blocked a Stunning Hit Recently",
 "Неможливо бути оглушеним, поки ти маєш примарні савани": "Cannot be Stunned while you have Ghost Shrouds",
 "Неможливо бути оглушеним під час кровотечі": "Cannot be Stunned while Bleeding",
@@ -6078,7 +6081,7 @@
 "Отримуй заряд сили після витрачання загалом 200 мани": "Gain a Power Charge after Spending a total of 200 Mana",
 "Ти та союзники поруч маєте 30% збільшення швидкості регенерації мани": "You and nearby Allies have 30% increased Mana Regeneration Rate",
 "Ти та союзники поруч маєте 30% зменшення швидкості регенерації мани": "You and nearby Allies have 30% reduced Mana Regeneration Rate",
-"Швидкість дій прибійних союзників не може бути змінена нижче базового значення": "Nearby Allies' Action Speed cannot be modified to below base value",
+"Швидкість дій союзників поруч не може бути змінена нижче базового значення": "Nearby Allies' Action Speed cannot be modified to below base value",
 "Шкода від влучань сусідніх союзників є щасливою": "Nearby Allies' Damage with Hits is Lucky",
 "Вороги поблизу охолочені": "Nearby Enemies are Chilled",
 "Приблизні вороги покриті попелом": "Nearby Enemies are Covered in Ash",
@@ -6272,8 +6275,8 @@
 "Смуги зіткнень Мору мають додаткову скриню з нагородами": "Lanes of Blight Encounters have an additional Reward Chest",
 "Олії, знайдені в зоні, мають на 1 ранг вищий": "Oils found in Area are 1 tier higher",
 "Витрати на будівництво та покращення веж Мору подвоєно": "Cost of Building and Upgrading Blight Towers is doubled",
-"Коли згусток кровної лінії знищено, випадає базовий предмет валюти": "When a Bloodline Pack is Slain, it drops a Basic Currency Item",
-"Коли згусток кровної лінії знищено, випадає рідкісний предмет": "When a Bloodline Pack is Slain, it drops a Rare Item",
+"Коли знищено зграю кровних родичів, випадає базовий предмет валюти": "When a Bloodline Pack is Slain, it drops a Basic Currency Item",
+"Коли знищено зграю кровних родичів, випадає рідкісний предмет": "When a Bloodline Pack is Slain, it drops a Rare Item",
 "Унікального боса супроводжують охоронці": "Unique Boss is accompanied by Bodyguards",
 "Унікального боса супроводжує таємничий Провісник": "Unique Boss is accompanied by a mysterious Harbinger",
 "Унікальний бос скидає додаткові уламки валюти": "Unique Boss drops additional Currency Shards",
@@ -6322,7 +6325,7 @@
 "У зоні є Замурована лють": "Area contains The Immured Fury",
 "Скриня в цій зоні осквернена": "A Strongbox in this Area is Corrupted",
 "У зоні є повзуча агонія": "Area contains Creeping Agony",
-"У зоні є зграя родової лінії охоронців скарбниці": "Area contains a Keepers of the Trove Bloodline Pack",
+"У зоні є кровна зграя Охоронців скарбниці": "Area contains a Keepers of the Trove Bloodline Pack",
 "У зоні є покинутий майстер": "Area contains a Forsaken Master",
 "У зоні є Яма Білий": "Area contains Yama the White",
 "У зоні є Яма Щедрий": "Area contains Yama the Generous",
@@ -6502,8 +6505,8 @@
 "Монстри накладають ефект в'янення на 2 с при влучанні": "Monsters Inflict Withered for 2 seconds on Hit",
 "Мешканці зони влаштували засідку": "Area's inhabitants are lying in ambush",
 "Природні рідкісні монстри в зоні пожирають душі вбитих монстрів у своїй присутності": "Natural Rare Monsters in Area Eat the Souls of slain Monsters in their Presence",
-"У зоні міститься зграя Носіїв крові вартових": "Area contains a Bearers of the Guardian Bloodline Pack",
-"У зоні міститься зграя породжень порожнечі з роду Абаксота": "Area contains a Voidspawn of Abaxoth Bloodline Pack",
+"У зоні міститься зграя Носіїв крові охоронця": "Area contains a Bearers of the Guardian Bloodline Pack",
+"У зоні міститься зграя поріддя порожнечі Абаксота": "Area contains a Voidspawn of Abaxoth Bloodline Pack",
 "Випалі предмети не можуть бути магічними": "Dropped Items cannot be Magic",
 "Випалі предмети не можуть бути рідкісними": "Dropped Items cannot be Rare",
 "Сховищами неможливо користуватися": "Stashes cannot be used",
@@ -6559,7 +6562,7 @@
 "Перші 3 одержимі монстри скидають додаткового крилатого скарабея": "The First 3 Possessed Monsters drop an additional Winged Scarab",
 "Якщо ця зона містить будь-яких унікальних монстрів, один із них є одержимим": "If this Area contains any Unique Monsters, one is Possessed",
 "Мапа має додатковий випадковий модифікатор з верстака Кірака": "Map has an additional random Modifier from Kirac's Crafting Bench",
-"Рідкісні монстри розломів скидають додатковий осколок": "Rare Breach Monsters drop an additional Splinter",
+"Рідкісні монстри розломів скидають додаткову скалку": "Rare Breach Monsters drop an additional Splinter",
 "Рідкісні монстри скидають рідкісний призматичний перстень": "Rare Monsters drop a Rare Prismatic Ring",
 "Рідкісні монстри скидають додатковий рідкісний предмет": "Rare Monsters drop an additional Rare Item",
 "Рідкісні монстри мають «Внутрішній скарб» на додачу до своїх інших модифікаторів": "Rare Monsters have Inner Treasure in addition to their other Modifiers",
@@ -6870,7 +6873,7 @@
 "Внутрішні ефекти від люті потроєні": "Inherent effects from having Rage are Tripled",
 "Внутрішні ефекти від люті подвоєні": "Inherent effects from having Rage are Doubled",
 "Отримуй 1 одиницю люті, коли ти завдаєш влучання рідкісному або унікальному ворогу": "Gain 1 Rage when you Hit a Rare or Unique Enemy",
-"Не можеш бути оглушений, поки маєш принаймні 25 одиниць люті": "Cannot be Stunned while you have at least 25 Rage",
+"Тебе неможливо оглушити, поки маєш принаймні 25 одиниць люті": "Cannot be Stunned while you have at least 25 Rage",
 "Лють, яку ти отримуєш, також надається союзникам у твоїй зоні присутності": "Rage you gain is also granted to Allies in your Presence",
 "Лють надає шкоду заклять замість шкоди атак": "Rage grants Spell damage instead of Attack damage",
 "Природна втрата люті починається на 1 секунду пізніше": "Inherent Rage loss starts 1 second later",
@@ -6976,7 +6979,7 @@
 "Твої уміння вважають електризованих цілей також замороженими\nМожна поглинати електризацію з цілей, наче це заморожування": "Your Skills treat Electrocuted targets as though also Frozen\nCan Consume Electrocution from targets as though it was Freeze",
 "На твою швидкість не впливають сповільнення": "Your speed is unaffected by Slows",
 "На твою швидкість не впливають сповільнення під час перекату": "Your speed is unaffected by Slows while Dodge Rolling",
-"На твою швидкість не впливають сповільнення, поки відсутній рунічний захист": "Your speed is unaffected by Slows while missing Runic Ward",
+"На твою швидкість не впливають сповільнення, поки рунічний захист неповний": "Your speed is unaffected by Slows while missing Runic Ward",
 "На твою швидкість не впливають сповільнення під час спринту": "Your speed is unaffected by Slows while Sprinting",
 "Навколо тебе перебуває димова хмара, поки ти не рухаєшся": "You have a Smoke Cloud around you while stationary",
 "Venom Gyre накладає стан в'янення на 2 с при влучанні": "Venom Gyre inflicts Withered for 2 seconds on Hit",
@@ -7382,7 +7385,7 @@
 "Обери додатковий бонус для рунічних модифікаторів": "Select an additional bonus for Runic Modifiers",
 "Обери додатковий шанс на залишки верізіуму або експедицію": "Select additional Verisium Remnant or Expedition chance",
 "Міста езомітів також вважаються іншим біомом": "Ezomyte Cities are also considered to be another Biome",
-"Міста Фарідунів також вважаються іншим біомом": "Faridun Cities are also considered to be another Biome",
+"Міста фарідунів також вважаються іншим біомом": "Faridun Cities are also considered to be another Biome",
 "Обери бонус у зонах лісу": "Select a bonus within Forest Areas",
 "Обери бонус у зонах трав": "Select a bonus within Grass Areas",
 "Вбивство Врууна дозволить тобі повернути його голову до Дерева Буття\nщоб розблокувати Хапальну орхідею": "Killing Vruun will allow you to return his Head to The Genesis Tree\nto unlock the Grasping Orchid",
@@ -7629,10 +7632,10 @@
 "Активація ваалських маяків осквернює рідкісного або унікального монстра в зоні": "Activating Vaal Beacons Corrupts a Rare or Unique Monster in the Area",
 "Додає обмежені кімнати досліджень тераформування, які додають бонуси біому до храму": "Adds Terraforming Research Restricted Rooms which add Biome Bonuses to the Temple",
 "Медальйон Зантіпі можна знайти у унікальних монстрів у храмі": "Zantipi's Medallion can be found from Unique Monsters in the Temple",
-"Скрині рідкісних ваалських маяків містять додатковий випадковий предмет валюти храму": "Rare Vaal Beacon chests contain an additional random Temple Currency Item",
+"Рідкісні скрині ваалських маяків містять додатковий випадковий предмет валюти храму": "Rare Vaal Beacon chests contain an additional random Temple Currency Item",
 "Перемога над Архітектором дозволяє розмістити додаткову обмежену кімнату": "Defeating the Architect allows placement of an additional Restricted Room",
 "Кімнати Храму тепер можна покращити до 4 рангу": "Temple Rooms may now be upgraded to Tier 4",
-"Ваалські маяки унікальні монстри скидають додаткову випадкову валюту Храму": "Vaal Beacon Unique Monsters drop an additional random Temple Currency",
+"Унікальні монстри ваалських маяків скидають додаткову випадкову валюту Храму": "Vaal Beacon Unique Monsters drop an additional random Temple Currency",
 "Ваалські маяки унікальні монстри мають модифікатор есенції": "Vaal Beacon Unique Monsters have an Essence Modifier",
 "Бонус якості твоїх Мап також застосовується до рідкості знайдених предметів": "Quality bonus of your Maps also applies to Rarity of Items found",
 "Убивство монстрів у твоїх мапах зупиняє таймер дзеркала деліріуму на 1 с": "Slaying Monsters in your Maps pauses the Delirium Mirror Timer for 1 second",
@@ -7849,7 +7852,7 @@
 "Додатковий дух Азмері": "An additional Azmeri Spirit",
 "Коло прикликання": "A Summoning Circle",
 "Додаткова скриня": "An additional Strongbox",
-"Не може бути замороженим": "Cannot be Frozen",
+"Неможливо заморозити": "Cannot be Frozen",
 "На тебе не може бути накладено кровотечу": "Bleeding cannot be inflicted on you",
 "Імунітет до кровотечі": "Immune to Bleeding",
 "Містить додатковий унікальний предмет": "Contains an additional Unique Item",
@@ -8087,7 +8090,7 @@
 "Атаки підтримуваними уміннями створюють спектральний снаряд": "Attacks with Supported Skills create a Spectral Projectile",
 "Один спектральний снаряд вистрілює щосекунди": "One Spectral Projectile fires every second",
 "Пастки, кинуті підтримуваними уміннями, приземляються перед тобою та біжать до ворогів, спрацьовуючи в межах досяжності": "Traps thrown by Supported Skills land in front of you and run at enemies, Triggering once in range",
-"Підтримувані уміння поглинають заряд шалу, якщо можуть, щоб поховані клинки, які вони активують, створювали охолоджену землю": "Supported Skills Consume a Frenzy Charge if able to cause Buried Blades they Trigger to create Chilled Ground",
+"Підтримувані уміння поглинають заряд шалу, якщо можуть, щоб Buried Blade, які вони активують, створювали охолоджену землю": "Supported Skills Consume a Frenzy Charge if able to cause Buried Blades they Trigger to create Chilled Ground",
 "Збільшення та зменшення шкоди від заклять також застосовуються до шкоди від атак цього уміння": "Increases and Reductions to Spell Damage also apply to Attack Damage from this Skill",
 "Підтримувані уміння електризують підготовлених ворогів при влучанні": "Supported Skills Electrocute Primed enemies on Hit",
 "Підтримувані уміння боєприпасів арбалета не можуть перезаряджатися": "Supported Crossbow Ammunition Skills cannot Reload",
@@ -8417,7 +8420,7 @@
 "Наступна зона міститиме додатковий талісман звивання": "Next Area will contain an additional Writhing Talisman",
 "У наступній зоні буде розлом Чаюли": "Next Area will contain a Chayula Breach",
 "Скриня в наступній зоні буде оскверненою": "A Strongbox in next Area will be Corrupted",
-"Наступна зона міститиме зграю родини Охоронців скарбниці": "Next Area will contain a Keepers of the Trove Bloodline Pack",
+"Наступна зона міститиме кровну зграю Охоронців скарбниці": "Next Area will contain a Keepers of the Trove Bloodline Pack",
 "У наступній зоні буде Яма Білий": "Next Area will contain Yama the White",
 "У наступній зоні буде Яма Щедрий": "Next Area will contain Yama the Generous",
 "Принаймні одну скриню Перандуса в наступній зоні охоронятиме унікальний монстр": "At least one Perandus Chest in next Area will be guarded by a Unique Monster",
@@ -8504,7 +8507,7 @@
 "Серії вбивств ворогів у наступній зоні надаватимуть бонуси Буйства": "Slaying Enemies in a kill streak in next Area will grant Rampage bonuses",
 "Наступна зона буде змінена випадковим Пророцтвом": "Next Area will be modified by a random Prophecy",
 "Якщо наступна зона містить будь-яких унікальних монстрів, один із них буде одержимим": "If the next Area contains any Unique Monsters, one will be Possessed",
-"Рідкісні монстри Розлому в наступній зоні скидатимуть додатковий осколок": "Rare Breach Monsters in the next Area will drop an additional Splinter",
+"Рідкісні монстри Розлому в наступній зоні скидатимуть додаткову скалку": "Rare Breach Monsters in the next Area will drop an additional Splinter",
 "Рідкісні монстри в наступній зоні скинуть рідкісний призматичний перстень": "Rare Monsters in next Area will drop a Rare Prismatic Ring",
 "Рідкісні монстри в наступній зоні скинуть додатковий рідкісний предмет": "Rare Monsters in next Area will drop an additional Rare Item",
 "Рідкісні монстри в наступній зоні матимуть «Внутрішній скарб» на додачу до інших модифікаторів": "Rare Monsters in next Area will have Inner Treasure in addition to their other Modifiers",
@@ -8570,8 +8573,8 @@
 "На ворогів діють Temporal Chains": "Enemies are affected by Temporal Chains",
 "Вороги отримують шкоду під час використання умінь пересування": "Enemies take Damage when using Movement skills",
 "Впадає в лють при низькому рівні здоров'я": "Enrages on Low Life",
-"Не може бути сповільненим": "Cannot be Slowed",
-"Не може бути висмоктаним здоров'я": "Cannot be Life-Leeched",
+"Неможливо сповільнити": "Cannot be Slowed",
+"Неможливо висмоктати здоров'я": "Cannot be Life-Leeched",
 "Ігнорує вежі призову": "Ignores Summoning Towers",
 "Стійкий до крижаних веж": "Resilient to Cold Towers",
 "Стійкий до вогняних веж": "Resilient to Fire Towers",
@@ -8940,7 +8943,6 @@
 "Активуй це уміння під час влучання ближнього бою": "Trigger this Skill on Melee Hit",
 "Активуй це закляття, коли одна з твоїх пасток активується": "Trigger this Spell when one of your Traps is Triggered",
 "Неможливо ухилитися": "Can't be Evaded",
-"Неможливо заморозити": "Cannot Freeze",
 "Снаряди залишають шокову землю": "Projectiles leave Shocked Ground",
 "Завдає лише шкоди стихій, що відповідають поглинутим станам\nНе завдає шкоди інших типів шкоди": "Only deals Damage of Elements matching Consumed Ailments\nDeals no Damage of other Damage Types",
 "Завдає лише шкоду обраною стихією\nНе завдає шкоди інших типів шкоди": "Only Deals Damage of the chosen Element\nDeals no Damage of other Damage Types",
@@ -9054,7 +9056,7 @@
 "Створює прокляту землю": "Creates Cursed Ground",
 "Не завдає стихійної шкоди": "Deals no Elemental Damage",
 "Заподіє шкоду без витрати зарядів": "Deals Damage without removing Charges",
-"Перша атака влучає окремо\nзброєю в обох руках під час бою зі зброєю в обох руках": "First Attack Hits separately with\nboth weapons while Dual Wielding",
+"Перша атака влучає обома зброями\nокремо під час бою зі зброєю в обох руках": "First Attack Hits separately with\nboth weapons while Dual Wielding",
 "Друга атака влучає окремо\nзброєю в обох руках під час бою зі зброєю в обох руках": "Second Attack Hits separately with\nboth weapons while Dual Wielding",
 "Третя атака влучає окремо\nзброєю в обох руках під час бою зі зброєю в обох руках": "Third Attack Hits separately with\nboth weapons while Dual Wielding",
 "Четверта атака влучає окремо\nзброєю в обох руках під час бою зі зброєю в обох руках": "Fourth Attack Hits separately with\nboth weapons while Dual Wielding",
@@ -9494,7 +9496,7 @@
 "Рунічні монстри у твоїх мапах дублюються": "Runic Monsters in your Maps are Duplicated",
 "Мапа містить додаткову есенцію": "Map contains an additional Essence",
 "Мапа також вважається мапою міста езомітів": "Map also counts as a Ezomyte City Map",
-"Мапа також вважається мапою міста Фарідунів": "Map also counts as a Faridun City Map",
+"Мапа також вважається мапою міста фарідунів": "Map also counts as a Faridun City Map",
 "Мапа також вважається мапою лісу": "Map also counts as a Forest Map",
 "Мапа також вважається мапою луки": "Map also counts as a Grass Map",
 "Убивство рідкісних монстрів у мапі зупиняє таймер дзеркала деліріуму на 1 с": "Slaying Rare Monsters in Map pauses the Delirium Mirror Timer for 1 second",
@@ -9534,6 +9536,56 @@
 "Споганений префікс": "Desecrated Prefix",
 "Споганений суфікс": "Desecrated Suffix",
 "Ти не можеш використовувати цей предмет. Його характеристики будуть ігноруватися": "You cannot use this item. Its stats will be ignored",
+"Величина власних модифікаторів подвоюються": "Implicit Modifier magnitudes are doubled",
+"Не може бути охолодженим": "Cannot be Chilled",
+"Не може бути підпаленим": "Cannot be Ignited",
+"Не може бути отруєним": "Cannot be Poisoned",
+"Не може бути шокованим": "Cannot be Shocked",
+"Тобі не може бути завдана кровотеча": "Bleeding Cannot be inflicted on you",
+"Не може бути оглушений": "Cannot be Stunned",
+"Не може бути оглушений, коли має низький рівень здоров'я": "Cannot be Stunned when on Low Life",
+"Поховані клинки отримують посилення предків": "Buried Blades are Ancestrally Boosted",
+"Кровотеча не може бути накладена на тебе": "Bleeding cannot be inflicted on you",
+"Не може бути оглушений, якщо маєш принаймні 10 крабових бар'єрів": "Cannot be Stunned if you have at least 10 Crab Barriers",
+"Тобі не може бути завдано оскверненої крові": "Corrupted Blood cannot be inflicted on you",
+"Не можеш бути засліплений під дією Точності": "Cannot be Blinded while affected by Precision",
+"Не можеш бути засліплений, поки маєш повне здоров'я": "Cannot be Blinded while on Full Life",
+"Не можеш бути охолодженим або замороженим під час руху": "Cannot be Chilled or Frozen while moving",
+"Не можеш бути охолодженим, маючи максимальну кількість Зарядів шалу": "Cannot be Chilled while at maximum Frenzy Charges",
+"Не можеш бути охолодженим під час горіння": "Cannot be Chilled while Burning",
+"Не може бути заморожений, якщо перезаряджання енергетичного щита розпочалося нещодавно": "Cannot be Frozen if Energy Shield Recharge has started Recently",
+"Не можеш бути замороженим, якщо спритність вища за інтелект": "Cannot be Frozen if Dexterity is higher than Intelligence",
+"Не можеш бути підпалений, маючи максимальну кількість Зарядів витривалості": "Cannot be Ignited while at maximum Endurance Charges",
+"Не можеш бути підпалений, якщо сила вища за спритність": "Cannot be Ignited if Strength is higher than Dexterity",
+"Не можеш бути легко оглушений": "Cannot be Light Stunned",
+"Не можеш бути легко оглушений відхиленим влучанням": "Cannot be Light Stunned by Deflected Hits",
+"Не можеш бути легко оглушений, якщо по тобі не було влучань нещодавно": "Cannot be Light Stunned if you haven't been Hit Recently",
+"Не можеш бути отруєний під час кровотечі": "Cannot be Poisoned while Bleeding",
+"Не можеш бути шокованим або підпаленим під час руху": "Cannot be Shocked or Ignited while moving",
+"Не можеш бути шокованим, маючи максимальну кількість Зарядів сили": "Cannot be Shocked while at maximum Power Charges",
+"Не можеш бути шокованим, якщо інтелект вищий за силу": "Cannot be Shocked if Intelligence is higher than Strength",
+"Не можеш бути оглушений Влучаннями, які ти блокуєш": "Cannot be Stunned by Hits you Block",
+"Не можеш бути оглушений Влучаннями, що завдають лише Фізичної шкоди": "Cannot be Stunned by Hits that deal only Physical Damage",
+"Швидкість дій прибійних союзників не може бути змінена нижче базового значення": "Nearby Allies' Action Speed cannot be modified to below base value",
+"Коли згусток кровної лінії знищено, випадає базовий предмет валюти": "When a Bloodline Pack is Slain, it drops a Basic Currency Item",
+"Коли згусток кровної лінії знищено, випадає рідкісний предмет": "When a Bloodline Pack is Slain, it drops a Rare Item",
+"У зоні є зграя родової лінії охоронців скарбниці": "Area contains a Keepers of the Trove Bloodline Pack",
+"У зоні міститься зграя Носіїв крові вартових": "Area contains a Bearers of the Guardian Bloodline Pack",
+"У зоні міститься зграя породжень порожнечі з роду Абаксота": "Area contains a Voidspawn of Abaxoth Bloodline Pack",
+"Рідкісні монстри розломів скидають додатковий осколок": "Rare Breach Monsters drop an additional Splinter",
+"Не можеш бути оглушений, поки маєш принаймні 25 одиниць люті": "Cannot be Stunned while you have at least 25 Rage",
+"На твою швидкість не впливають сповільнення, поки відсутній рунічний захист": "Your speed is unaffected by Slows while missing Runic Ward",
+"Міста Фарідунів також вважаються іншим біомом": "Faridun Cities are also considered to be another Biome",
+"Скрині рідкісних ваалських маяків містять додатковий випадковий предмет валюти храму": "Rare Vaal Beacon chests contain an additional random Temple Currency Item",
+"Ваалські маяки унікальні монстри скидають додаткову випадкову валюту Храму": "Vaal Beacon Unique Monsters drop an additional random Temple Currency",
+"Не може бути замороженим": "Cannot be Frozen",
+"Підтримувані уміння поглинають заряд шалу, якщо можуть, щоб поховані клинки, які вони активують, створювали охолоджену землю": "Supported Skills Consume a Frenzy Charge if able to cause Buried Blades they Trigger to create Chilled Ground",
+"Наступна зона міститиме зграю родини Охоронців скарбниці": "Next Area will contain a Keepers of the Trove Bloodline Pack",
+"Рідкісні монстри Розлому в наступній зоні скидатимуть додатковий осколок": "Rare Breach Monsters in the next Area will drop an additional Splinter",
+"Не може бути сповільненим": "Cannot be Slowed",
+"Не може бути висмоктаним здоров'я": "Cannot be Life-Leeched",
+"Перша атака влучає окремо\nзброєю в обох руках під час бою зі зброєю в обох руках": "First Attack Hits separately with\nboth weapons while Dual Wielding",
+"Мапа також вважається мапою міста Фарідунів": "Map also counts as a Faridun City Map",
 "Гравці в зоні набувають подоби Предвісників": "Players in Area take on the form of Harbingers",
 "Гравці призивають зграю монстрів-провісників під час убирання": "Players summon a pack of Harbinger Monsters on Kill",
 "Ув'язнені монстри випускають додатковий рідкісний предмет із модифікатором есенції": "Imprisoned Monsters drop an additional Rare Item with an Essence Modifier",
@@ -11116,6 +11168,10 @@
 "en": "Warcries Sacrifice 10 Rage if you have at least 25 Rage\nExerted Attacks deal {0}% less Attack Damage if a Warcry Sacrificed Rage Recently"
 },
 {
+"uk": "Атаки з лука споживають {0}% від максимального заряду флаконів здоров'я, якщо це можливо, щоб завдати додаткової фізичної шкоди, що дорівнює {1}% від кількості відновлення здоров'я флакона",
+"en": "Bow Attacks consume {0}% of your maximum Life Flask Charges if possible to deal added Physical damage equal to {1}% of Flask's Life Recovery amount"
+},
+{
 "uk": "Тотеми, створені підтримуваними уміннями, створюють джерело мани радіусом {1} м\nСоюзники у джерелах мани висмоктують ману у розмірі {0}% від фізичної шкоди, завданої підтримуваним тотемом",
 "en": "Totems created by Supported Skills create a Mana Font with a radius of {1} metres\nAllies in Mana Fonts Leech Mana equal to {0}% of Physical Damage dealt by Supported Totem"
 },
@@ -11128,12 +11184,12 @@
 "en": "Minions from Supported Skills heal Allied Minions within {1} metres for {0}% of Supported Minions' life on death, as well as removing all Ailments from those Minions"
 },
 {
-"uk": "Лук атаки споживають {0}% від максимального заряду флаконів здоров'я, якщо це можливо, щоб завдати додаткової фізичної шкоди, що дорівнює {1}% від кількості відновлення здоров'я флакона",
-"en": "Bow Attacks consume {0}% of your maximum Life Flask Charges if possible to deal added Physical damage equal to {1}% of Flask's Life Recovery amount"
-},
-{
 "uk": "Максимум кожної характеристики частки становить {0} плюс кількість твоїх умінь, що потребують цієї характеристики\nУміння з однією характеристикою дають удвічі більше максимальних часток",
 "en": "Maximum of each Attribute of Mote is {0} plus the number of Skills you have which require that Attribute\nSingle-Attribute Skills grant twice as many maximum Motes"
+},
+{
+"uk": "Лук атаки споживають {0}% від максимального заряду флаконів здоров'я, якщо це можливо, щоб завдати додаткової фізичної шкоди, що дорівнює {1}% від кількості відновлення здоров'я флакона",
+"en": "Bow Attacks consume {0}% of your maximum Life Flask Charges if possible to deal added Physical damage equal to {1}% of Flask's Life Recovery amount"
 },
 {
 "uk": "Підтримувані уміння викликають післяшок, коли вони завдають ворогу важкого оглушення, що завдає шкоди іншим ворогам у радіусі {0} м\nПісляшоки, викликані таким чином, не можуть оглушити",
@@ -11209,6 +11265,10 @@
 "en": "{0}% of Damage from Hits is taken from Buff before your Life or Energy Shield\nBuff can take Damage equal to Mana Spent by this Skill's effect"
 },
 {
+"uk": "Максимум {0} прикликаних примар-стрільців\nПрикликає {0} примар-стрільців, які використовують це уміння\nПримари-стрільці стріляють у твою ціль, коли ти використовуєш Ice Shot",
+"en": "Maximum {0} Summoned Mirage Sharpshooters\nSummons {0} Mirage Sharpshooters which use this Skill\nMirage Sharpshooters fire at your target when you use Ice Shot"
+},
+{
 "uk": "Підтримані уміння завдають {0}% менше шкоди Влучаннями за кожну чверть секунди, поки ти перебуваєш на місці, максимум до {1}%\nЦей бонус до шкоди скидається, коли ти рухаєшся",
 "en": "Supported Skills deal {0}% less Damage with Hits for each quarter second you have been stationary, up to {1}%\nThis Damage bonus resets when you move"
 },
@@ -11234,16 +11294,20 @@
 "en": "Wind Skills which can be boosted by Elemental Ground Surfaces have:\n{0}% chance to count as being boosted by Shocked Ground,\n{1}% chance to count as being boosted by Chilled Ground"
 },
 {
-"uk": "Максимум {0} прикликаних примар-стрільців\nПризиває {0} примару-стрільця, який використовує це уміння\nПримари-стрільці стріляють у твою ціль, коли ти використовуєш Ice Shot",
-"en": "Maximum {0} Summoned Mirage Sharpshooter\nSummons {0} Mirage Sharpshooter which uses this Skill\nMirage Sharpshooters fire at your target when you use Ice Shot"
-},
-{
 "uk": "{0}% шкоди від влучань поглинається посиленням перед твоїм здоров'ям або енергетичним щитом\nПосилення може отримати шкоду в розмірі {1}% від твоєї броні, але не більше {2}",
 "en": "{0}% of Damage from Hits is taken from the Buff before your Life or Energy Shield\nBuff can take Damage equal to {1}% of your Armour, up to a maximum of {2}"
 },
 {
+"uk": "Максимум {0} прикликаних примар-стрільців\nПризиває {0} примару-стрільця, який використовує це уміння\nПримари-стрільці стріляють у твою ціль, коли ти використовуєш Ice Shot",
+"en": "Maximum {0} Summoned Mirage Sharpshooter\nSummons {0} Mirage Sharpshooter which uses this Skill\nMirage Sharpshooters fire at your target when you use Ice Shot"
+},
+{
 "uk": "{0}% шанс активувати вставлені закляття прислужників при вбивстві цією зброєю\nЗакляття прислужників, активовані цим предметом, мають перезаряджання 0,25 с і 5 використань",
 "en": "{0}% chance to Trigger Socketed Minion Spells on Kill with this Weapon\nMinion Spells Triggered by this Item have a 0.25 second Cooldown with 5 Uses"
+},
+{
+"uk": "Максимум {0} прикликаних примар-стрільців\nПрикликає {0} примару-стрільця, що використовує це уміння\nПримари-стрільці стріляють у твою ціль, коли ти використовуєш Ice Shot",
+"en": "Maximum {0} Summoned Mirage Sharpshooter\nSummons {0} Mirage Sharpshooter which uses this Skill\nMirage Sharpshooters fire at your target when you use Ice Shot"
 },
 {
 "uk": "{0}% шанс активувати вставлені закляття прислужників при вбивстві цією зброєю\nЗакляття прислужників, активовані цим предметом, мають перезарядження 0.25 с і 5 використань",
@@ -11291,12 +11355,12 @@
 "en": "Abyss Jewels found in Abyssal Troves or dropped by Stygian Spires in your Maps have {0}% chance to be Corrupted and have 5 or 6 random Modifiers"
 },
 {
-"uk": "Монстри Легіону в твоїх мапах мають {0}% шанс скинути додатковий позачасовий осколок\nСкрині Легіону в твоїх мапах мають {0}% шанс містити додатковий позачасовий осколок",
-"en": "Legion Monsters in your Maps have {0}% chance to drop an additional Timeless Splinter\nLegion Chests in your Maps have {0}% chance to contain an additional Timeless Splinter"
-},
-{
 "uk": "Тотеми, створені підтримуваними уміннями, створюють джерело гніву радіусом {1} м\nСоюзники у джерелах гніву завдають додатково {0}% шкоди як шкоду від вогню під час атак",
 "en": "Totems created by Supported Skills create an Anger Font with a radius of {1} metres\nAllies in Anger Fonts Gain {0}% of Damage as extra Fire Damage with Attacks"
+},
+{
+"uk": "Монстри Легіону в твоїх мапах мають {0}% шанс скинути додатковий позачасовий осколок\nСкрині Легіону в твоїх мапах мають {0}% шанс містити додатковий позачасовий осколок",
+"en": "Legion Monsters in your Maps have {0}% chance to drop an additional Timeless Splinter\nLegion Chests in your Maps have {0}% chance to contain an additional Timeless Splinter"
 },
 {
 "uk": "{0}% шанс отримати модифікатор безоднього монстра на 20 с, коли прислужник від підтримуваних умінь гине\nМаксимум 3 модифікатори безоднього монстра, отримані таким чином",
@@ -11398,6 +11462,10 @@
 {
 "uk": "Надає імунітет до кровотечі на {0} с, якщо використано під час кровотечі\nНадає імунітет до оскверненої крові на {0} с, якщо використано під дією оскверненої крові",
 "en": "Grants Immunity to Bleeding for {0} seconds if used while Bleeding\nGrants Immunity to Corrupted Blood for {0} seconds if used while affected by Corrupted Blood"
+},
+{
+"uk": "Монстри Легіону в твоїх мапах мають {0}% шанс скинути додаткову позачасову скалку\nСкрині Легіону в твоїх мапах мають {0}% шанс містити додаткову позачасову скалку",
+"en": "Legion Monsters in your Maps have {0}% chance to drop an additional Timeless Splinter\nLegion Chests in your Maps have {0}% chance to contain an additional Timeless Splinter"
 },
 {
 "uk": "Випадково зустріті майстри у твоїх мапах мають {0}% збільшення шансу бути Альвою\nМісії майстрів після завершення твоїх мап мають {0}% збільшення шансу бути Альвою",
@@ -11532,12 +11600,12 @@
 "en": "Enemies Marked by Supported Skills cause you to Leech Life equal to {0}% of Physical Attack Damage they take from your Hits"
 },
 {
-"uk": "Ти та союзники завдаєте на {0}% більше шкоди ближнього бою зброєю ближнього бою за кожен підтримуваний похований клинок у межах {1} м, до максимуму 5 клинків",
-"en": "You and Allies deal {0}% more Melee damage with Melee Weapons per Supported Buried Blade within {1} metre, up to a maximum of 5 Blades"
-},
-{
 "uk": "{1}% більше шкоди та {2}% більше\nшвидкості атаки під час бою зі зброєю в обох руках\nІнші модифікатори швидкості атаки також впливають на витрати цього уміння",
 "en": "{1}% more damage and {2}% more\nattack speed while Dual Wielding\nOther modifiers to Attack speed also affect this Skill's cost"
+},
+{
+"uk": "Ти та союзники завдаєте на {0}% більше шкоди ближнього бою зброєю ближнього бою за кожен підтримуваний похований клинок у межах {1} м, до максимуму 5 клинків",
+"en": "You and Allies deal {0}% more Melee damage with Melee Weapons per Supported Buried Blade within {1} metre, up to a maximum of 5 Blades"
 },
 {
 "uk": "Підтримані закляття отримують інтенсивність під час чарування, максимум до 3\nПідтримані уміння випускають на {0} снарядів менше за кожен рівень інтенсивності",
@@ -11722,6 +11790,10 @@
 {
 "uk": "Вороги, помічені підтримуваними уміннями, дозволяють тобі висмоктувати ману у розмірі {0}% від фізичної шкоди атаки, яку вони отримують від твоїх влучань",
 "en": "Enemies Marked by Supported Skills cause you to Leech Mana equal to {0}% of Physical Attack Damage they take from your Hits"
+},
+{
+"uk": "Ти та союзники завдаєте на {0}% більше шкоди ближнього бою зброєю ближнього бою за кожен підтримуваний Buried Blade у межах {1} м, до максимуму 5 клинків",
+"en": "You and Allies deal {0}% more Melee damage with Melee Weapons per Supported Buried Blade within {1} metre, up to a maximum of 5 Blades"
 },
 {
 "uk": "Витрати підтримуваних умінь становлять {0}% від максимального здоров'я за кожен раз, коли вони були використані або спрацювали нещодавно, максимум до 30%",
@@ -16369,7 +16441,7 @@
 "en": "{0}% chance to receive additional Metamorph items when opening a Reward Chest in a Heist"
 },
 {
-"uk": "У спопелілій мапі предмети поглинають на {0}% більше осквернення за кожен раз, коли мапа була трансформована",
+"uk": "У спопелілій мапі предмети поглинають на {0}% більше Осквернення за кожен раз, коли мапа була трансформована",
 "en": "While in a Scourged Map, Items absorb {0}% more Corruption for each time the Map has been transformed"
 },
 {
@@ -17717,12 +17789,12 @@
 "en": "Unstable Apparitions deal {0}% more damage per Power of the enemy they're drawn from"
 },
 {
-"uk": "Торнадо, випущені з того самого активації, можуть влучати в ту саму ціль не частіше одного разу на {0} с",
-"en": "Twisters fired from the same Trigger can Hit the same target no more than once per {0} second"
-},
-{
 "uk": "Пустули мають максимальний бонус до шкоди та радіуса, коли ціль отримає {0} загальної шкоди від отруєння",
 "en": "Pustules have maximum bonus to damage and radius once target has taken {0} total damage from Poison"
+},
+{
+"uk": "Торнадо, випущені з того самого активації, можуть влучати в ту саму ціль не частіше одного разу на {0} с",
+"en": "Twisters fired from the same Trigger can Hit the same target no more than once per {0} second"
 },
 {
 "uk": "{0}% шансу перевищення народити додатковий каталізатор того самого типу\nпід час народження каталізаторів",
@@ -17842,20 +17914,12 @@
 "en": "{0}% increased Attack Speed while a Rare or Unique Enemy is in your Presence"
 },
 {
-"uk": "Уміння мають {0}% шанс не забирати заряди шалу зарядів, але все одно вважатися такими, що їх споживають",
-"en": "Skills have {0}% chance to not remove Frenzy Charges but still count as consuming them"
-},
-{
 "uk": "{0}% шанс перевищення народити додатковий каталізатор того самого типу\nпід час народження каталізаторів",
 "en": "{0}% Surpassing chance to Birth an additional Catalyst of the same type\nwhen Birthing Catalysts"
 },
 {
 "uk": "Уміння, що залишають затримувальні леза, мають {0}% шанс залишити два затримувальні леза замість одного",
 "en": "Skills that leave Lingering Blades have {0}% chance to leave two Lingering Blades instead of one"
-},
-{
-"uk": "Мета-уміння отримують {0}% збільшення енергії за кожне критичне влучання, завданий закляттями нещодавно",
-"en": "Meta Skills gain {0}% increased Energy for each Critical Hit you've dealt with Spells Recently"
 },
 {
 "uk": "Ти отримуєш {0}% зменшення додаткової шкоди від критичних влучань, поки перебуваєш під дією «Рішучості»",
@@ -17920,11 +17984,6 @@
 {
 "uk": "Відновлюєш {0}% від максимального рунічного захисту, коли один із твоїх відроджуваних прислужників гине",
 "en": "Recover {0}% of maximum Runic Ward when one of your Reviving Minions is Killed"
-},
-{
-"uk": "Влучання по цілі з кровотечею розриває {0} с кровотечі, зменшується на {1}% при володінні двома зброями",
-"en": "Hitting a Bleeding target Ruptures {0} seconds of Bleeding, reduced by {1}% while dual wielding",
-"en_one": "Hitting a Bleeding target Ruptures {0} second of Bleeding, reduced by {1}% while dual wielding"
 },
 {
 "uk": "{0}% збільшення броні, ухилення та енергетичного щита від екіпірованого щита за кожні 25 одиниць данини",
@@ -18081,8 +18140,25 @@
 "en": "Creates an icy burst when you Hit with Unarmed Melee damage, no more than {0} time every {1} seconds"
 },
 {
+"uk": "Торнадо, випущені з тієї самої активації, можуть влучати в ту саму ціль не частіше одного разу на {0} с",
+"en": "Twisters fired from the same Trigger can Hit the same target no more than once per {0} second"
+},
+{
 "uk": "Накопичує {0}% пом'якшеної фізичної шкоди, до {1}\nДає захист, що дорівнює накопиченій пом'якшеній шкоді",
 "en": "Stores {0}% of mitigated Physical damage, up to {1}\nGain Guard equal to the stored mitigated damage"
+},
+{
+"uk": "Уміння мають {0}% шанс не забирати заряди шалу зарядів, але все одно вважатися такими, що їх споживають",
+"en": "Skills have {0}% chance to not remove Frenzy Charges but still count as consuming them"
+},
+{
+"uk": "Мета-уміння отримують {0}% збільшення енергії за кожне критичне влучання, завданий закляттями нещодавно",
+"en": "Meta Skills gain {0}% increased Energy for each Critical Hit you've dealt with Spells Recently"
+},
+{
+"uk": "Влучання по цілі з кровотечею розриває {0} с кровотечі, зменшується на {1}% при володінні двома зброями",
+"en": "Hitting a Bleeding target Ruptures {0} seconds of Bleeding, reduced by {1}% while dual wielding",
+"en_one": "Hitting a Bleeding target Ruptures {0} second of Bleeding, reduced by {1}% while dual wielding"
 },
 {
 "uk": "Рунічні монстри мають {0}% збільшення шансу випустити журнали Експедиції за кожний рунічний модифікатор",
@@ -18189,8 +18265,8 @@
 "en": "{0}% chance for Elemental Hit and Wild Strike Hits to inflict Scorch, Brittle and Sapped"
 },
 {
-"uk": "Мета-уміння отримують {0}% зменшення енергії за кожне критичне влучання, завданий закляттями нещодавно",
-"en": "Meta Skills gain {0}% reduced Energy for each Critical Hit you've dealt with Spells Recently"
+"uk": "Мета-уміння отримують {0}% збільшення енергії за кожне критичне влучання, завдане закляттями нещодавно",
+"en": "Meta Skills gain {0}% increased Energy for each Critical Hit you've dealt with Spells Recently"
 },
 {
 "uk": "{0}% зменшення броні, ухилення та енергетичного щита, поки твій супутник перебуває у твоїй присутності",
@@ -18378,6 +18454,10 @@
 "en": "Consumes Whirlwinds to create an additional twister and deal {0}% more damage per Whirlwind stage"
 },
 {
+"uk": "Мета-уміння отримують {0}% зменшення енергії за кожне критичне влучання, завданий закляттями нещодавно",
+"en": "Meta Skills gain {0}% reduced Energy for each Critical Hit you've dealt with Spells Recently"
+},
+{
 "uk": "Вороги, що перебувають у твоїй присутності, мають {0}% збільшення швидкості відновлення перезаряджання",
 "en": "Enemies in your Presence have {0}% increased Cooldown Recovery Rate"
 },
@@ -18521,6 +18601,10 @@
 {
 "uk": "Вороги, по яких нещодавно було завдано влучання, мають {0}% збільшення швидкості регенерації здоров'я",
 "en": "Enemies you've Hit Recently have {0}% increased Life Regeneration rate"
+},
+{
+"uk": "Мета-уміння отримують {0}% зменшення енергії за кожне критичне влучання, завдане закляттями нещодавно",
+"en": "Meta Skills gain {0}% reduced Energy for each Critical Hit you've dealt with Spells Recently"
 },
 {
 "uk": "{0}% збільшення швидкості перезаряджання енергетичного щита за кожні 5% втраченого енергетичного щита",
@@ -19014,10 +19098,6 @@
 "en": "When you Attack, take {0}% of Life as Physical Damage for\neach Warcry Empowering the Attack"
 },
 {
-"uk": "{0}% збільшення величини шоку, який ти накладаєш, за кожен похований клинок у твоїй зоні присутності",
-"en": "{0}% increased Magnitude of Shock you inflict per Buried Blade in your Presence"
-},
-{
 "uk": "Непотокові закляття мають {0}% зменшення величини станів на кожні 100 одиниць максимального здоров'я",
 "en": "Non-Channelling Spells have {0}% reduced Magnitude of Ailments per 100 maximum Life"
 },
@@ -19204,6 +19284,10 @@
 {
 "uk": "Помічена ціль отримує збільшену на {0}% шкоду за кожного свого ворога в радіусі 6 м від неї, до {1}%",
 "en": "Marked target takes {0}% increased damage for each of its enemies within 6 metres of it, up to {1}%"
+},
+{
+"uk": "{0}% збільшення величини шоку, який ти накладаєш, за кожен похований клинок у твоїй зоні присутності",
+"en": "{0}% increased Magnitude of Shock you inflict per Buried Blade in your Presence"
 },
 {
 "uk": "Боси мап у твоїх мапах Синтезу мають {0}% шанс випустити розколотий предмет із гарними властивостями",
@@ -19406,10 +19490,6 @@
 "en": "{0}% increased Recovery Rate of Life and Energy Shield per Minion, up to 20%"
 },
 {
-"uk": "{0}% збільшення шкоди від блискавки, поки у твоїй зоні присутності є щонайменше 5 похованих клинків",
-"en": "{0}% increased Lightning Damage while at least 5 Buried Blades are in your Presence"
-},
-{
 "uk": "При вбивстві рідкісного монстра випадковий пов'язаний прислужник отримує його модифікатори на {0} с",
 "en": "On Killing a Rare monster, a random Linked Minion gains its Modifiers for {0} seconds"
 },
@@ -19476,6 +19556,10 @@
 {
 "uk": "{0}% шанс перевищення, що уміння удару об землю, які ти використовуєш особисто, спричинять післяшок",
 "en": "{0}% Surpassing chance for Slam Skills you use yourself to cause an Aftershock"
+},
+{
+"uk": "Отримуй {0}% від максимального здоров'я та {1}% від максимального енергетичного щита як шкоду хаосу",
+"en": "Take {0}% of maximum Life and {1}% of maximum Energy Shield as Chaos Damage"
 },
 {
 "uk": "Члени Безсмертного синдикату у твоїх мапах мають {0}% шанс скинути додатковий завуальований предмет",
@@ -19628,6 +19712,10 @@
 {
 "uk": "Пустули мають максимальний бонус до шкоди та радіусу після отримання загалом {0} шкоди від отруєння",
 "en": "Pustules have maximum bonus to damage and radius after taking {0} total damage from Poison"
+},
+{
+"uk": "{0}% збільшення шкоди від блискавки, поки у твоїй зоні присутності є щонайменше 5 похованих клинків",
+"en": "{0}% increased Lightning Damage while at least 5 Buried Blades are in your Presence"
 },
 {
 "uk": "Уславлення {1} достойних пісень подвигів роду Медведа\nПасивні вміння в радіусі підкорені калгурцями",
@@ -19963,10 +20051,6 @@
 "en": "Leaves {0}% more Lingering Blades in the ground if you don't Cast this Spell yourself"
 },
 {
-"uk": "Отримуй {0}% від максимального здоров'я та {1}% від максимального енергетичного щита як хаос шкоду",
-"en": "Take {0}% of maximum Life and {1}% of maximum Energy Shield as Chaos Damage"
-},
-{
 "uk": "{0}% більше області дії за кожні 0,1 м\nвідштовхування, яке спричинило б влучання, що активує ефект",
 "en": "{0}% more Area of Effect per 0.1 metres of\nKnockback the triggering Hit would have caused"
 },
@@ -20143,6 +20227,10 @@
 {
 "uk": "Нестабільні розломи на мапі потребують {0} додаткових секунд для закриття після заповнення таймера",
 "en": "Unstable Breaches in Map take {0} additional seconds to collapse after timer is filled"
+},
+{
+"uk": "Отримуй {0}% від максимального здоров'я та {1}% від максимального енергетичного щита як хаос шкоду",
+"en": "Take {0}% of maximum Life and {1}% of maximum Energy Shield as Chaos Damage"
 },
 {
 "uk": "Сірус, пробуджувач світів, має {0}% збільшення шансу випустити унікальний слоновий вартовий камінь",
@@ -20468,6 +20556,11 @@
 {
 "uk": "{0}% шанс накласти прокляття у вигляді випадкового наврочення на непроклятих ворогів при влучанні",
 "en": "{0}% chance to Curse non-Cursed Enemies with a random Hex on Hit"
+},
+{
+"uk": "Влучання по цілі з кровотечею розриває {0} с кровотечі, на {1}% менше при володінні двома зброями",
+"en": "Hitting a Bleeding target Ruptures {0} seconds of Bleeding, reduced by {1}% while dual wielding",
+"en_one": "Hitting a Bleeding target Ruptures {0} second of Bleeding, reduced by {1}% while dual wielding"
 },
 {
 "uk": "Уміння із засідки, що поглинають темряву, вважаються такими, що поглинають на {0}% більше темряви",
@@ -20846,10 +20939,6 @@
 "en": "Off Hand attacks have Added Attack Damage equal to {0}% of the Damage of your Main Hand Weapon"
 },
 {
-"uk": "Стріла-блискавка та дзеркальна стріла мають {0}% збільшення швидкості відновлення перезаряджання",
-"en": "Blink Arrow and Mirror Arrow have {0}% increased Cooldown Recovery Rate"
-},
-{
 "uk": "{0}% шанс народити один додатковий предмет того самого типу під час народження королівських сфер",
 "en": "{0}% chance to Birth an additional item of the same type when Birthing Regal Orbs"
 },
@@ -20860,10 +20949,6 @@
 {
 "uk": "{0}% шанс отримати 1 Осквернителя при влучанні по рідкісній або унікальній цілі кістяним умінням",
 "en": "{0}% chance to gain 1 Defiler when you Hit a Rare or Unique target with a Bone Skill"
-},
-{
-"uk": "{0}% збільшення шкоди від холоду, доки у твоїй зоні присутності є щонайменше 5 похованих клинків",
-"en": "{0}% increased Cold Damage while at least 5 Buried Blades are in your Presence"
 },
 {
 "uk": "{0}% збільшення бонусу критичної шкоди по ворогах, які нещодавно вийшли з твоєї зони присутності",
@@ -21000,6 +21085,10 @@
 {
 "uk": "Атаки з лука, які приносять у жертву прислужника, завдають додатково {0}% шкоди як фізичну шкоду",
 "en": "Bow Attacks that Sacrifice a Minion Gain {0}% of Damage as Extra Physical Damage"
+},
+{
+"uk": "{0}% збільшення величини шоку, який ти накладаєш, за кожен Buried Blade у твоїй зоні присутності",
+"en": "{0}% increased Magnitude of Shock you inflict per Buried Blade in your Presence"
 },
 {
 "uk": "Прикликані скелети та святі реліквії перетворюють {0}% своєї фізичної шкоди у випадковий елемент",
@@ -21207,16 +21296,24 @@
 "en": "Blades Extracted from Poisoned targets Poison on\nHit, with {0}% more Magnitude"
 },
 {
-"uk": "Створює блискавку при влучанні беззбройною шкодою ближнього бою, не більше {0} разів кожні {1} с",
-"en": "Creates a bolt of lightning when you Hit with Unarmed Melee damage, no more than {0} times every {1} seconds"
-},
-{
 "uk": "Посилення змушує блискавкові закляття, що мають витрати мани, бити ланцюгом {0} додаткових разів",
 "en": "Buff causes Lightning Spells that cost Mana to Chain {0} additional times"
 },
 {
 "uk": "Прихильності, перероблено на ритуальних вівтарях на мапі, мають {0}% шансу не потребувати данини",
 "en": "Favours Rerolled at Ritual Altars in Map have {0}% chance to cost no Tribute"
+},
+{
+"uk": "Стріла-блискавка та дзеркальна стріла мають {0}% збільшення швидкості відновлення перезаряджання",
+"en": "Blink Arrow and Mirror Arrow have {0}% increased Cooldown Recovery Rate"
+},
+{
+"uk": "{0}% збільшення шкоди від холоду, доки у твоїй зоні присутності є щонайменше 5 похованих клинків",
+"en": "{0}% increased Cold Damage while at least 5 Buried Blades are in your Presence"
+},
+{
+"uk": "Створює блискавку при влучанні беззбройною шкодою ближнього бою, не більше {0} разів кожні {1} с",
+"en": "Creates a bolt of lightning when you Hit with Unarmed Melee damage, no more than {0} times every {1} seconds"
 },
 {
 "uk": "Фінальний бос мапи в кожній мапі має {0}% зменшення шансу випустити запрошення Мейвен (ранг 14+)",
@@ -21435,12 +21532,12 @@
 "en": "Attack Skills have Added Lightning Damage equal to {0}% of maximum Mana"
 },
 {
-"uk": "Прислужники, прикликані твоїми вежами-розвідниками, мають {0}% збільшення швидкості пересування",
-"en": "Minions summoned by Your Scout Towers have {0}% increased Movement Speed"
+"uk": "Уміння мають {0}% шанс не забирати заряди шалу, але все одно вважатися такими, що їх споживають",
+"en": "Skills have {0}% chance to not remove Frenzy Charges but still count as consuming them"
 },
 {
-"uk": "Стріла-блискавка та дзеркальна стріла мають {0}% зменшення швидкості відновлення перезаряджання",
-"en": "Blink Arrow and Mirror Arrow have {0}% reduced Cooldown Recovery Rate"
+"uk": "Прислужники, прикликані твоїми вежами-розвідниками, мають {0}% збільшення швидкості пересування",
+"en": "Minions summoned by Your Scout Towers have {0}% increased Movement Speed"
 },
 {
 "uk": "{0}% шанс, що при народженні уламків розлому народиться від 16 до 24 додаткових уламків розлому",
@@ -21511,10 +21608,6 @@
 "en": "{0}% increased Fire Damage if you've collected a Fire Infusion in the past 8 seconds"
 },
 {
-"uk": "{0}% збільшення шкоди від вогню, поки у твоїй зоні присутності є щонайменше 5 похованих клинків",
-"en": "{0}% increased Fire Damage while at least 5 Buried Blades are in your Presence"
-},
-{
 "uk": "{0}% зменшення кількості отриманих зарядів флаконів, якщо нещодавно завдано критичного влучання",
 "en": "{0}% reduced Flask Charges gained if you've dealt a Critical Hit Recently"
 },
@@ -21533,10 +21626,6 @@
 {
 "uk": "Отримано {0} фанатичних зарядів щосекунди, якщо протягом останньої секунди було здійснено атаку",
 "en": "Gain {0} Fanatic Charges every second if you've Attacked the past second"
-},
-{
-"uk": "Отримуй {0} люті при влучанні в ближньому бою, поки в твоїй зоні присутності є похований клинок",
-"en": "Gain {0} Rage on Melee Hit while a Buried Blade is in your Presence"
 },
 {
 "uk": "{0}% шанс отримати додаткові есенції під час відкриття скрині з нагородами під час пограбування",
@@ -21797,6 +21886,18 @@
 {
 "uk": "{0}% шанс отримати заряди флаконів та оберегів, як при вбивстві ворога під час поглинання трупа",
 "en": "{0}% chance to gain Flask and Charm charges as though killing the enemy on Corpse consumption"
+},
+{
+"uk": "Стріла-блискавка та дзеркальна стріла мають {0}% зменшення швидкості відновлення перезаряджання",
+"en": "Blink Arrow and Mirror Arrow have {0}% reduced Cooldown Recovery Rate"
+},
+{
+"uk": "{0}% збільшення шкоди від вогню, поки у твоїй зоні присутності є щонайменше 5 похованих клинків",
+"en": "{0}% increased Fire Damage while at least 5 Buried Blades are in your Presence"
+},
+{
+"uk": "Отримуй {0} люті при влучанні в ближньому бою, поки в твоїй зоні присутності є похований клинок",
+"en": "Gain {0} Rage on Melee Hit while a Buried Blade is in your Presence"
 },
 {
 "uk": "Фінальний бос Мапи у кожній Мапі має {0}% шанс випустити Мапу охоронця Формувальника (ранг 14+)",
@@ -22066,6 +22167,10 @@
 {
 "uk": "{0}% більше шкоди, поки один рідкісний або унікальний ворог перебуває у твоїй зоні присутності",
 "en": "{0}% more Damage while a single Rare or Unique enemy is in your Presence"
+},
+{
+"uk": "{0}% збільшення шкоди від блискавки, поки у твоїй зоні присутності є щонайменше 5 Buried Blade",
+"en": "{0}% increased Lightning Damage while at least 5 Buried Blades are in your Presence"
 },
 {
 "uk": "Якщо в гніздо вставлено самоцвіт «Око вбивці», влучання ближнього бою мають {0}% шанс зміцнити",
@@ -23924,6 +24029,10 @@
 "en": "Enemies Petrified by Your Stone Gaze Towers take {0}% increased Damage"
 },
 {
+"uk": "Blink Arrow та дзеркальна стріла мають {0}% збільшення швидкості відновлення перезаряджання",
+"en": "Blink Arrow and Mirror Arrow have {0}% increased Cooldown Recovery Rate"
+},
+{
 "uk": "{0}% шанс народити один додатковий предмет того самого типу під час народження сфер алхімії",
 "en": "{0}% chance to Birth an additional item of the same type when Birthing Orbs of Alchemy"
 },
@@ -23954,6 +24063,10 @@
 {
 "uk": "{0}% збільшення шкоди від холоду, якщо протягом останніх 8 с було зібрано крижане насичення",
 "en": "{0}% increased Cold Damage if you've collected a Cold Infusion in the past 8 seconds"
+},
+{
+"uk": "{0}% збільшення шкоди від холоду, доки у твоїй зоні присутності є щонайменше 5 Buried Blade",
+"en": "{0}% increased Cold Damage while at least 5 Buried Blades are in your Presence"
 },
 {
 "uk": "Супутники у твоїй зоні присутності завдають додатково {0}% шкоди як шкоду випадкової стихії",
@@ -24002,6 +24115,10 @@
 {
 "uk": "Втрата {0} заряду фанатизму щосекунди, якщо було здійснено атаку протягом останньої секунди",
 "en": "Lose {0} Fanatic Charge every second if you've Attacked the past second"
+},
+{
+"uk": "Отримуй {0} люті при влучанні в ближньому бою, поки в твоїй зоні присутності є Buried Blade",
+"en": "Gain {0} Rage on Melee Hit while a Buried Blade is in your Presence"
 },
 {
 "uk": "Гравці мають {0}% менше швидкості відновлення енергетичного щита за кожні 25% рівня тривоги",
@@ -24698,6 +24815,10 @@
 "en": "Slam Skills you use yourself cause {0} additional Aftershocks"
 },
 {
+"uk": "Blink Arrow та дзеркальна стріла мають {0}% зменшення швидкості відновлення перезаряджання",
+"en": "Blink Arrow and Mirror Arrow have {0}% reduced Cooldown Recovery Rate"
+},
+{
 "uk": "Нагрудна броня робить так, що влучання по тобі мають {0}% збільшений бонус критичної шкоди",
 "en": "Body Armour grants Hits against you have {0}% increased Critical Damage Bonus"
 },
@@ -24728,6 +24849,10 @@
 {
 "uk": "{0}% зменшення швидкості відновлення енергетичного щита, якщо по тобі не влучали нещодавно",
 "en": "{0}% reduced Energy Shield Recovery Rate if you haven't been Hit Recently"
+},
+{
+"uk": "{0}% збільшення шкоди від вогню, поки у твоїй зоні присутності є щонайменше 5 Buried Blade",
+"en": "{0}% increased Fire Damage while at least 5 Buried Blades are in your Presence"
 },
 {
 "uk": "Коли ти поглинаєш заряд, активується Elemental Surge, щоб отримати {0} блискавичний сплеск",
@@ -25750,6 +25875,10 @@
 "en": "Plants Harvested in your Maps have {0}% chance to give an additional Crafting option"
 },
 {
+"uk": "{0}% шанс, що унікальні монстри ваалських маяків скинуть додаткову випадкову валюту Храму",
+"en": "{0}% chance Vaal Beacon Unique Monsters drop an additional random Temple Currency"
+},
+{
 "uk": "Предмети, знайдені у твоїх Мапах Завойовника, мають {0}% зменшення шансу бути під впливом",
 "en": "Items found in your Conqueror Maps have {0}% reduced chance to be Influenced"
 },
@@ -26181,10 +26310,6 @@
 {
 "uk": "Завдавай додатково {0}% шкоди як фізичну шкоду за кожні десять відсотків відсутньої мани",
 "en": "Gain {0}% of Damage as Extra Physical Damage per ten percent missing Mana"
-},
-{
-"uk": "Завдавай додатково {0}% шкоди як шкоду від блискавки, поки тобі бракує рунічного захисту",
-"en": "Gain {0}% of Damage as Extra Lightning Damage while you are missing Runic Ward"
 },
 {
 "uk": "Влучання заклять завдають додатково {0}% шкоди як шкоду хаосу за кожне прокляття на цілі",
@@ -26864,6 +26989,10 @@
 "en": "Rerolling Favours at Ritual Altars in Map costs {0}% reduced Tribute"
 },
 {
+"uk": "Завдавай додатково {0}% шкоди як шкоду від блискавки, поки тобі бракує рунічного захисту",
+"en": "Gain {0}% of Damage as Extra Lightning Damage while you are missing Runic Ward"
+},
+{
 "uk": "Монстри під впливом на твоїх мапах мають {0}% шанс випустити додатковий камінь із якістю",
 "en": "Influenced Monsters in your Maps have {0}% chance to drop an additional Gem with Quality"
 },
@@ -27452,10 +27581,6 @@
 "en": "Restricted Rooms have {0}% chance to contain additional chests or drop additional items"
 },
 {
-"uk": "{0}% шанс, що Ваалські маяки унікальні монстри скинуть додаткову випадкову валюту Храму",
-"en": "{0}% chance Vaal Beacon Unique Monsters drop an additional random Temple Currency"
-},
-{
 "uk": "Зіткнення з Легіоном у твоїх мапах мають {0}% збільшення шансу включати армію маракетів",
 "en": "Legion Encounters in your Maps have {0}% increased chance to include a Maraketh army"
 },
@@ -27480,7 +27605,7 @@
 "en": "Monsters and Chests in your Maps have {0}% chance to drop Items with +1 to Item Level"
 },
 {
-"uk": "Мапи з біомом пустелі мають {0}% збільшення шансу скинути барій та написані ультиматуми",
+"uk": "Мапи з біомом пустелі мають {0}% збільшення шансу скинути барії та написані ультиматуми",
 "en": "Desert Biome Maps have {0}% increased chance to drop Baryas and Inscribed Ultimatums"
 },
 {
@@ -27632,6 +27757,10 @@
 "en": "{0}% of damage taken Recouped as Life while\nyou have Animus Sensitivity"
 },
 {
+"uk": "Створює блискавку при влучанні ближнього бою без зброї, не більше {0} разів кожні {1} с",
+"en": "Creates a bolt of lightning when you Hit with Unarmed Melee damage, no more than {0} times every {1} seconds"
+},
+{
 "uk": "{0}% більше області дії вибуху, якщо минуло щонайменше 50%\nтривалості знятого прокляття",
 "en": "{0}% more explosion area of effect if at least 50% of\nremoved Curse duration had expired"
 },
@@ -27646,6 +27775,14 @@
 {
 "uk": "{0}% зменшення шансу, що монстри Безодні на мапі матимуть модифікатори породжених лічем",
 "en": "{0}% reduced chance for Abyssal monsters in Map to have Lichborn Modifiers"
+},
+{
+"uk": "{0}% шанс, що Ваалські маяки унікальні монстри скинуть додаткову випадкову валюту Храму",
+"en": "{0}% chance Vaal Beacon Unique Monsters drop an additional random Temple Currency"
+},
+{
+"uk": "Мапи з біомом пустелі мають {0}% збільшення шансу скинути барій та написані ультиматуми",
+"en": "Desert Biome Maps have {0}% increased chance to drop Baryas and Inscribed Ultimatums"
 },
 {
 "uk": "Боси Мору у твоїх мапах випускають {0} додаткових помазаних предметів ювелірних виробів",
@@ -27933,7 +28070,7 @@
 "en": "Skills used by Totems have a {0}% chance to Taunt on Hit"
 },
 {
-"uk": "Вороги біля твоїх тотемів отримують збільшену на {0}% фізичну шкоду та шкоди від вогню",
+"uk": "Вороги біля твоїх тотемів отримують збільшену на {0}% фізичну шкоду та шкоду від вогню",
 "en": "Enemies near your Totems take {0}% increased Physical and Fire Damage"
 },
 {
@@ -28330,7 +28467,7 @@
 "en": "Legion Encounters in your Maps have {0}% reduced chance to include a Templar army"
 },
 {
-"uk": "Мапи з біомом пустелі мають {0}% зменшення шансу скинути барій та написані ультиматуми",
+"uk": "Мапи з біомом пустелі мають {0}% зменшення шансу скинути барії та написані ультиматуми",
 "en": "Desert Biome Maps have {0}% reduced chance to drop Baryas and Inscribed Ultimatums"
 },
 {
@@ -28523,6 +28660,10 @@
 "en": "{0}% chance to apply an additional Withered Debuff if you Cast this Spell yourself"
 },
 {
+"uk": "Посилена шкода від атаки як шкода від вогню за кожні 5 одиниць сили (макс)@{0}% ({1}%)",
+"en": "Empowered Attack Damage as Fire per 5 Power (max)@{0}% ({1}%)"
+},
+{
 "uk": "{0}% відновлення від твоїх флаконів також\nнадається союзникам у твоїй зоні присутності",
 "en": "{0}% of recovery from your Flasks is also\ngranted to Allies in your Presence"
 },
@@ -28545,6 +28686,14 @@
 {
 "uk": "Принесені в жертву монстри на ритуальних вівтарях на мапі дають {0}% збільшення данини",
 "en": "Monsters Sacrificed at Ritual Altars in Map grant {0}% increased Tribute"
+},
+{
+"uk": "Вороги біля твоїх тотемів отримують збільшену на {0}% фізичну шкоду та шкоди від вогню",
+"en": "Enemies near your Totems take {0}% increased Physical and Fire Damage"
+},
+{
+"uk": "Мапи з біомом пустелі мають {0}% зменшення шансу скинути барій та написані ультиматуми",
+"en": "Desert Biome Maps have {0}% reduced chance to drop Baryas and Inscribed Ultimatums"
 },
 {
 "uk": "Предмети, що випускають синтезовані магічні монстри, мають {0}% шанс бути оскверненими",
@@ -28723,10 +28872,6 @@
 "en": "Non-Aura Vaal Skills require {0}% reduced Souls Per Use during Effect"
 },
 {
-"uk": "Завдаєш додатково {0}% шкоди як шкоду від холоду, коли у тебе немає рунічного захисту",
-"en": "Gain {0}% of Damage as Extra Cold Damage while you are missing Runic Ward"
-},
-{
 "uk": "{0}% зарядів, витрачених використаними оберегами, передається твоїм флаконам здоров'я",
 "en": "{0}% of Charges consumed by used Charms are granted to your Life Flasks"
 },
@@ -28894,10 +29039,6 @@
 {
 "uk": "+{0}% до бонусу критичної шкоди, якщо було зачаровано Enfeeble протягом останніх 10 с",
 "en": "+{0}% to Critical Damage Bonus if you've cast Enfeeble in the past 10 seconds"
-},
-{
-"uk": "{0}% збільшення шкоди, поки у твоїй зоні присутності є щонайменше 5 похованих клинків",
-"en": "{0}% increased Damage while at least 5 Buried Blades are in your Presence"
 },
 {
 "uk": "{0}% шкоди від влучань віднімається від здоров'я твого найближчого тотема перед тобою",
@@ -29146,10 +29287,6 @@
 {
 "uk": "Боси Мору у твоїх мапах скидають {0} додаткових помазаних предметів ювелірних виробів",
 "en": "Blight Bosses in your Maps drop {0} additional Anointed Jewellery Items"
-},
-{
-"uk": "Скрині Мору у твоїх Мапах мають {0}% збільшення шансу містити заражені мапи або оливи",
-"en": "Blight Chests in your Maps have {0}% increased chance to contain Blighted Maps or Oils"
 },
 {
 "uk": "Фінальний бос Мапи у кожній Мапі має {0}% шанс скинути додаткові валютні предмети мап",
@@ -29404,6 +29541,18 @@
 "en": "Monsters Sacrificed at Ritual Altars in Map grant {0}% reduced Tribute"
 },
 {
+"uk": "Завдаєш додатково {0}% шкоди як шкоду від холоду, коли у тебе немає рунічного захисту",
+"en": "Gain {0}% of Damage as Extra Cold Damage while you are missing Runic Ward"
+},
+{
+"uk": "{0}% збільшення шкоди, поки у твоїй зоні присутності є щонайменше 5 похованих клинків",
+"en": "{0}% increased Damage while at least 5 Buried Blades are in your Presence"
+},
+{
+"uk": "Скрині Мору у твоїх Мапах мають {0}% збільшення шансу містити заражені мапи або оливи",
+"en": "Blight Chests in your Maps have {0}% increased chance to contain Blighted Maps or Oils"
+},
+{
 "uk": "{0}% шанс, що бос Занедбаного маєтку випустить додаткову підтримку роду мапи аномалії",
 "en": "{0}% chance for the Derelict Mansion Boss to drop an extra Anomaly Map Lineage Support"
 },
@@ -29646,10 +29795,6 @@
 {
 "uk": "Відновлюй {0}% від максимального енергетичного щита, коли вбиваєш ворога під час дії",
 "en": "Recover {0}% of maximum Energy Shield when you kill an enemy during Effect"
-},
-{
-"uk": "Завдаєш додатково {0}% шкоди як шкоду від вогню, коли у тебе немає рунічного захисту",
-"en": "Gain {0}% of Damage as Extra Fire Damage while you are missing Runic Ward"
 },
 {
 "uk": "{0}% швидший початок перезаряджання енергетичного щита, якщо тебе оглушено нещодавно",
@@ -29998,6 +30143,10 @@
 "en": "Beyond Portals in your Maps have {0}% chance to spawn an additional Beyond Demon"
 },
 {
+"uk": "Скрині Мору у твоїх Мапах мають {0}% збільшення шансу містити заражені мапи або олії",
+"en": "Blight Chests in your Maps have {0}% increased chance to contain Blighted Maps or Oils"
+},
+{
 "uk": "Фінальний бос Мапи у кожній Мапі має {0}% шанс скинути додатковий базовий тип Атласу",
 "en": "Final Map Boss in each Map has {0}% chance to drop an additional Atlas Base Type"
 },
@@ -30310,6 +30459,10 @@
 "en": "Deferring Favours at Ritual Altars in Map costs {0}% increased Tribute"
 },
 {
+"uk": "Завдаєш додатково {0}% шкоди як шкоду від вогню, коли у тебе немає рунічного захисту",
+"en": "Gain {0}% of Damage as Extra Fire Damage while you are missing Runic Ward"
+},
+{
 "uk": "Ти можеш вставити {0} додаткових копій кожного каменя підтримки лінії в різні уміння",
 "en": "You can Socket {0} additional copies of each Lineage Support Gem, in different Skills"
 },
@@ -30564,6 +30717,10 @@
 {
 "uk": "Вороги, яких підпалено тобою під час дії ефекту, отримують на {0}% збільшення шкоди",
 "en": "Enemies Ignited by you during Effect take {0}% increased Damage"
+},
+{
+"uk": "Завдавай додатково {0}% шкоди як шкоду від блискавки, поки рунічний захист неповний",
+"en": "Gain {0}% of Damage as Extra Lightning Damage while you are missing Runic Ward"
 },
 {
 "uk": "Завдавай додатково {0}% шкоди від холоду як шкоду від вогню проти заморожених цілей",
@@ -32677,6 +32834,10 @@
 "en": "Lightning Tendrils has {0}% reduced Area of Effect per Enemy Hit"
 },
 {
+"uk": "Кожні 10 с завдавай додатково {0}% фізичної шкоди\nяк шкоду від вогню протягом 4 с",
+"en": "Every 10 seconds, Gain {0}% of Physical Damage\nas Extra Fire Damage for 4 seconds"
+},
+{
 "uk": "Влучання цією зброєю мають від {0} до {1} доданої фізичної шкоди за кожні 10 духу",
 "en": "Hits with this weapon have {0} to {1} Added Physical Damage per 10 Spirit"
 },
@@ -33407,10 +33568,6 @@
 "en": "{0}% reduced Attack, Cast and Movement Speed during Effect"
 },
 {
-"uk": "Завдаєш додатково {0}% шкоди як шкоду хаосу, коли у тебе немає рунічного захисту",
-"en": "Gain {0}% of Damage as Extra Chaos Damage while you are missing Runic Ward"
-},
-{
 "uk": "Завдаєш додатково {0}% фізичної шкоди як шкоду кожної стихії за кожен заряд Духу",
 "en": "Gain {0}% of Physical Damage as Extra Damage of each Element per Spirit Charge"
 },
@@ -33637,6 +33794,10 @@
 {
 "uk": "{0}% збільшення шкоди, якщо за останні 8 секунд було використано флакон здоров'я",
 "en": "{0}% increased Damage if you've used a Life Flask in the past 8 seconds"
+},
+{
+"uk": "{0}% збільшення шкоди, поки у твоїй зоні присутності є щонайменше 5 Buried Blade",
+"en": "{0}% increased Damage while at least 5 Buried Blades are in your Presence"
 },
 {
 "uk": "{0}% зменшення броні, ухилення та енергетичного щита при низькому рівні здоров'я",
@@ -34269,6 +34430,10 @@
 "en": "{0}% reduced quantity of Expedition Artifacts dropped by Monsters in Map"
 },
 {
+"uk": "Завдаєш додатково {0}% шкоди як шкоду хаосу, коли у тебе немає рунічного захисту",
+"en": "Gain {0}% of Damage as Extra Chaos Damage while you are missing Runic Ward"
+},
+{
 "uk": "Перші 3 одержимі монстри мають {0}% шанс випустити додаткового іржавого скарабея",
 "en": "The First 3 Possessed Monsters have a {0}% chance to drop an additional Rusted Scarab"
 },
@@ -34576,6 +34741,10 @@
 {
 "uk": "Завдаєш додатково {0}% шкоди як шкоду від вогню, перебуваючи на запаленій землі",
 "en": "Gain {0}% of Damage as Extra Fire Damage while on Ignited Ground"
+},
+{
+"uk": "Завдаєш додатково {0}% шкоди як шкоду від холоду, поки рунічний захист неповний",
+"en": "Gain {0}% of Damage as Extra Cold Damage while you are missing Runic Ward"
 },
 {
 "uk": "{0}% збільшення шансу критичного влучання проти цілей з низьким рівнем здоров'я",
@@ -35821,6 +35990,10 @@
 "en": "Gain {0}% of Damage as Extra Damage of a random Element while Shapeshifted"
 },
 {
+"uk": "Завдаєш додатково {0}% шкоди як шкоду від вогню, поки рунічний захист неповний",
+"en": "Gain {0}% of Damage as Extra Fire Damage while you are missing Runic Ward"
+},
+{
 "uk": "Завдаєш додатково {0}% фізичної шкоди як шкоду від вогню за кожну одиницю люті",
 "en": "Gain {0}% of Physical Damage as Extra Fire Damage per Rage"
 },
@@ -36293,10 +36466,6 @@
 "en": "Projectiles deal {0}% increased Damage with Hits for each remaining Chain"
 },
 {
-"uk": "{0}% збільшення ефекту люті за кожен похований клинок у твоїй зоні присутності",
-"en": "{0}% increased Rage effect per Buried Blade in your Presence"
-},
-{
 "uk": "Відновлюєш {0}% від максимального здоров'я, коли витрачаєш щонайменше 10 комбо",
 "en": "Recover {0}% of Maximum Life when you expend at least 10 Combo"
 },
@@ -36684,6 +36853,10 @@
 {
 "uk": "{0}% зменшення шансу, що монстри Безодні на мапі матимуть модифікатори Безодні",
 "en": "{0}% reduced chance for Abyssal monsters in Map to have Abyssal Modifiers"
+},
+{
+"uk": "{0}% збільшення ефекту люті за кожен похований клинок у твоїй зоні присутності",
+"en": "{0}% increased Rage effect per Buried Blade in your Presence"
 },
 {
 "uk": "Синтезовані магічні монстри мають {0}% шанс випустити предмет з валютою якості",
@@ -37746,10 +37919,6 @@
 "en": "{0}% more movement speed penalty while using this skill"
 },
 {
-"uk": "Посилена шкода від атаки як вогонь за кожні 5 одиниць сили (макс)@{0}% ({1}%)",
-"en": "Empowered Attack Damage as Fire per 5 Power (max)@{0}% ({1}%)"
-},
-{
 "uk": "Ти та союзники отримуєте на {0}% більше рейтингу ухилення, перебуваючи в бурі",
 "en": "You and Allies get {0}% more Evasion Rating while in Storm"
 },
@@ -37784,6 +37953,10 @@
 {
 "uk": "Убивство рідкісних монстрів у мапі зупиняє таймер дзеркала деліріуму на {0} с",
 "en": "Slaying Rare Monsters in Map pauses the Delirium Mirror Timer for {0} seconds"
+},
+{
+"uk": "Посилена шкода від атаки як вогонь за кожні 5 одиниць сили (макс)@{0}% ({1}%)",
+"en": "Empowered Attack Damage as Fire per 5 Power (max)@{0}% ({1}%)"
 },
 {
 "uk": "Рідкісні монстри Скверни випускають {0} додатковий предмет оскверненої валюти",
@@ -39858,10 +40031,6 @@
 "en_one": "Chill Enemies for {0} second on Hit with this Weapon when in Off Hand"
 },
 {
-"uk": "Кожні 10 с завдавай додатково {0}% фізичної шкоди\nяк шкоду від вогню на 4 с",
-"en": "Every 10 seconds, Gain {0}% of Physical Damage\nas Extra Fire Damage for 4 seconds"
-},
-{
 "uk": "Підкорені малі пасивні уміння також дають {0}% зменшення енергетичного щита",
 "en": "Conquered Small Passive Skills also grant {0}% reduced Energy Shield"
 },
@@ -40508,6 +40677,10 @@
 "en": "Ritual Altars in Area offer {0}% increased number of Favours"
 },
 {
+"uk": "Кожні 10 с завдавай додатково {0}% фізичної шкоди\nяк шкоду від вогню на 4 с",
+"en": "Every 10 seconds, Gain {0}% of Physical Damage\nas Extra Fire Damage for 4 seconds"
+},
+{
 "uk": "Рідкісні монстри Розлому мають {0}% шанс випустити додатковий фрагмент мапи",
 "en": "Rare Breach Monsters have {0}% chance to drop an additional Map Fragment"
 },
@@ -40822,6 +40995,10 @@
 {
 "uk": "Атаки завдають додатково {0}% шкоди як шкоду від холоду, коли ти без зброї",
 "en": "Attacks Gain {0}% of Damage as Extra Cold Damage while Unarmed"
+},
+{
+"uk": "Завдаєш додатково {0}% шкоди як шкоду хаосу, поки рунічний захист неповний",
+"en": "Gain {0}% of Damage as Extra Chaos Damage while you are missing Runic Ward"
 },
 {
 "uk": "{0}% швидший початок перезаряджання енергетичного щита під дією Дисципліни",
@@ -41338,6 +41515,10 @@
 {
 "uk": "{0}% збільшення накопичення заморожування при використанні бойових посохів",
 "en": "{0}% increased Freeze Buildup with Quarterstaves"
+},
+{
+"uk": "{0}% збільшення ефекту люті за кожен Buried Blade у твоїй зоні присутності",
+"en": "{0}% increased Rage effect per Buried Blade in your Presence"
 },
 {
 "uk": "Відновлюєш {0}% від максимального здоров'я, коли вбиваєш проклятого ворога",
@@ -42279,10 +42460,6 @@
 "en": "Bear Trap has {0}% increased Cooldown Recovery Rate"
 },
 {
-"uk": "Стріла-блискавка має {0}% збільшення швидкості відновлення перезаряджання",
-"en": "Blink Arrow has {0}% increased Cooldown Recovery Rate"
-},
-{
 "uk": "«Крижана пастка» має {0}% збільшення швидкості відновлення перезаряджання",
 "en": "Ice Trap has {0}% increased Cooldown Recovery Rate"
 },
@@ -42541,6 +42718,10 @@
 {
 "uk": "{0}% збільшення шкоди від влучань за кожне різне уміння на перезаряджання",
 "en": "{0}% increased Damage with Hits per different Skill on Cooldown"
+},
+{
+"uk": "Прикликаний пекельний гончак прикликається знову через {0} с після смерті",
+"en": "Summoned Infernal Hound is Resummoned {0} seconds after being Killed"
 },
 {
 "uk": "Закляття втрачають інтенсивність із {0}% збільшеною частотою під час руху",
@@ -42903,7 +43084,7 @@
 "en": "{0}% reduced Rarity of Items Dropped by Rogue Exiles"
 },
 {
-"uk": "{0}% збільшення шансу знайти барій та написані ультиматуми на твоїх мапах",
+"uk": "{0}% збільшення шансу знайти барії та написані ультиматуми на твоїх мапах",
 "en": "{0}% increased chance to find Baryas and Inscribed Ultimatums in your Maps"
 },
 {
@@ -43285,6 +43466,14 @@
 {
 "uk": "Прихильності ритуалів на мапі мають {0}% збільшення шансу бути знаменнями",
 "en": "Ritual Favours in Map have {0}% increased chance to be Omens"
+},
+{
+"uk": "Стріла-блискавка має {0}% збільшення швидкості відновлення перезаряджання",
+"en": "Blink Arrow has {0}% increased Cooldown Recovery Rate"
+},
+{
+"uk": "{0}% збільшення шансу знайти барій та написані ультиматуми на твоїх мапах",
+"en": "{0}% increased chance to find Baryas and Inscribed Ultimatums in your Maps"
 },
 {
 "uk": "Синтезовані рідкісні монстри мають {0}% шанс випустити предмет Старійшини",
@@ -43715,10 +43904,6 @@
 "en": "Bear Trap has {0}% reduced Cooldown Recovery Rate"
 },
 {
-"uk": "Стріла-блискавка має {0}% зменшення швидкості відновлення перезаряджання",
-"en": "Blink Arrow has {0}% reduced Cooldown Recovery Rate"
-},
-{
 "uk": "«Крижана пастка» має {0}% зменшення швидкості відновлення перезаряджання",
 "en": "Ice Trap has {0}% reduced Cooldown Recovery Rate"
 },
@@ -43984,10 +44169,6 @@
 "en": "{0}% more Damage with Hits against targets within 2 metres affected by no Ailments"
 },
 {
-"uk": "Прикликаний пекельний гончак знову призивається через {0} с після смерті",
-"en": "Summoned Infernal Hound is Resummoned {0} seconds after being Killed"
-},
-{
 "uk": "Закляття втрачають інтенсивність із {0}% зменшеною частотою під час руху",
 "en": "Spells lose Intensity with {0}% reduced frequency while moving"
 },
@@ -44048,7 +44229,7 @@
 "en": "Delirious Monsters Killed in Area provide {0}% increased Reward Progress"
 },
 {
-"uk": "Коли згусток кровної лінії знищено, випадає {0} базових предметів валюти",
+"uk": "Коли знищено зграю кровних родичів, випадає {0} базових предметів валюти",
 "en": "When a Bloodline Pack is Slain, it drops {0} Basic Currency Items"
 },
 {
@@ -44316,7 +44497,7 @@
 "en": "Rite of the Nameless Map options have a {0}% chance to have an additional Modifier"
 },
 {
-"uk": "{0}% зменшення шансу знайти барій та написані ультиматуми на твоїх мапах",
+"uk": "{0}% зменшення шансу знайти барії та написані ультиматуми на твоїх мапах",
 "en": "{0}% reduced chance to find Baryas and Inscribed Ultimatums in your Maps"
 },
 {
@@ -44690,6 +44871,22 @@
 {
 "uk": "Прихильності ритуалів на мапі мають {0}% зменшення шансу бути знаменнями",
 "en": "Ritual Favours in Map have {0}% reduced chance to be Omens"
+},
+{
+"uk": "Стріла-блискавка має {0}% зменшення швидкості відновлення перезаряджання",
+"en": "Blink Arrow has {0}% reduced Cooldown Recovery Rate"
+},
+{
+"uk": "Прикликаний пекельний гончак знову призивається через {0} с після смерті",
+"en": "Summoned Infernal Hound is Resummoned {0} seconds after being Killed"
+},
+{
+"uk": "Коли згусток кровної лінії знищено, випадає {0} базових предметів валюти",
+"en": "When a Bloodline Pack is Slain, it drops {0} Basic Currency Items"
+},
+{
+"uk": "{0}% зменшення шансу знайти барій та написані ультиматуми на твоїх мапах",
+"en": "{0}% reduced chance to find Baryas and Inscribed Ultimatums in your Maps"
 },
 {
 "uk": "Вставлені камені підтримуються Пробудженим «Відлунням заклять» рівня {0}",
@@ -45316,10 +45513,6 @@
 {
 "uk": "{0}% збільшення шкоди, якщо за останні 8 секунд було використано флакон",
 "en": "{0}% increased Damage if you've used a Flask in the past 8 seconds"
-},
-{
-"uk": "{0}% збільшення шкоди, поки у твоїй зоні присутності є похований клинок",
-"en": "{0}% increased Damage while a Buried Blade is in your Presence"
 },
 {
 "uk": "Вороги під дією твоїх павучих павутин завдають збільшеної на {0}% шкоди",
@@ -46020,6 +46213,10 @@
 {
 "uk": "Прогнозована шкода від отруєння для приманювання змії@{0}% порогу стану",
 "en": "Predicted Poison damage to lure serpent@{0}% Ailment Threshold"
+},
+{
+"uk": "{0}% збільшення шкоди, поки у твоїй зоні присутності є похований клинок",
+"en": "{0}% increased Damage while a Buried Blade is in your Presence"
 },
 {
 "uk": "Вставлені камені підтримуються Пробудженим «Каскадом заклять» рівня {0}",
@@ -46981,10 +47178,6 @@
 "en": "Monsters gain {0}% reduced Armour each time they are Revived"
 },
 {
-"uk": "На {0}% більше шансу накласти стихійні стани, перебуваючи у звільненні",
-"en": "{0}% more chance to inflict Elemental Ailments while Unbound"
-},
-{
 "uk": "Уміння завдають {0}% більше шкоди за кожен бойовий клич, що їх посилює",
 "en": "Skills deal {0}% more Damage for each Warcry Empowering them"
 },
@@ -47457,6 +47650,10 @@
 {
 "uk": "Монстри Безодні мають {0}% зменшення ефективності за кожну закриту яму",
 "en": "Abyssal Monsters have {0}% reduced Effectiveness for each closed Pit"
+},
+{
+"uk": "На {0}% більше шансу накласти стихійні стани, перебуваючи у звільненні",
+"en": "{0}% more chance to inflict Elemental Ailments while Unbound"
 },
 {
 "uk": "Рідкісні монстри з розломів мають {0}% шанс випустити перстень розлому",
@@ -48650,10 +48847,6 @@
 "en": "{0}% reduced Area of Effect while wielding a Two Handed Melee Weapon"
 },
 {
-"uk": "На {0}% менше шансу накласти стихійні стани, перебуваючи у звільненні",
-"en": "{0}% less chance to inflict Elemental Ailments while Unbound"
-},
-{
 "uk": "Уміння завдають {0}% менше шкоди за кожен бойовий клич, що їх посилює",
 "en": "Skills deal {0}% less Damage for each Warcry Empowering them"
 },
@@ -49246,6 +49439,10 @@
 "en": "Delirium Encounters in Map are {0}% more likely to spawn Unique Bosses"
 },
 {
+"uk": "На {0}% менше шансу накласти стихійні стани, перебуваючи у звільненні",
+"en": "{0}% less chance to inflict Elemental Ailments while Unbound"
+},
+{
 "uk": "Вставлені камені підтримуються {0} рівнем Посиленого відлуння заклять",
 "en": "Socketed Gems are Supported by Level {0} Greater Spell Echo"
 },
@@ -49749,6 +49946,10 @@
 {
 "uk": "«Споганення» має {0}% зменшення швидкості відновлення перезаряджання",
 "en": "Desecrate has {0}% reduced Cooldown Recovery Rate"
+},
+{
+"uk": "Blink Arrow має {0}% збільшення швидкості відновлення перезаряджання",
+"en": "Blink Arrow has {0}% increased Cooldown Recovery Rate"
 },
 {
 "uk": "Стійкий клич має {0}% зменшення швидкості відновлення перезаряджання",
@@ -51293,6 +51494,10 @@
 "en": "Flame Dash has {0}% increased Cooldown Recovery Rate"
 },
 {
+"uk": "Blink Arrow має {0}% зменшення швидкості відновлення перезаряджання",
+"en": "Blink Arrow has {0}% reduced Cooldown Recovery Rate"
+},
+{
 "uk": "Frost Bomb має {0}% збільшення швидкості відновлення перезаряджання",
 "en": "Frost Bomb has {0}% increased Cooldown Recovery Rate"
 },
@@ -51537,6 +51742,10 @@
 "en": "{0}% increased Damage against Immobilised Enemies while Shapeshifted"
 },
 {
+"uk": "{0}% збільшення шкоди, поки у твоїй зоні присутності є Buried Blade",
+"en": "{0}% increased Damage while a Buried Blade is in your Presence"
+},
+{
 "uk": "{0}% зменшення шкоди, якщо нещодавно використано уміння переміщення",
 "en": "{0}% reduced Damage if you've used a Travel Skill Recently"
 },
@@ -51685,7 +51894,7 @@
 "en": "Abyss Pits have {0}% chance to spawn all Monsters as at least Magic"
 },
 {
-"uk": "Коли згусток кровної лінії знищено, випадає {0} рідкісних предметів",
+"uk": "Коли знищено зграю кровних родичів, випадає {0} рідкісних предметів",
 "en": "When a Bloodline Pack is Slain, it drops {0} Rare Items"
 },
 {
@@ -52377,6 +52586,10 @@
 "en": "{0}% increased Quantity of Wombgifts found in Map"
 },
 {
+"uk": "Коли згусток кровної лінії знищено, випадає {0} рідкісних предметів",
+"en": "When a Bloodline Pack is Slain, it drops {0} Rare Items"
+},
+{
 "uk": "Вставлені камені підтримуються {0} рівнем Підтримки стихійної армії",
 "en": "Socketed Gems are Supported by Level {0} Elemental Army Support"
 },
@@ -52971,10 +53184,6 @@
 {
 "uk": "{0}% збільшення тривалості кровотечі за кожні 12 одиниць інтелекту",
 "en": "{0}% increased Bleeding Duration per 12 Intelligence"
-},
-{
-"uk": "Стріла-блискавка та її клони мають {0}% збільшення швидкості атаки",
-"en": "Blink Arrow and Blink Arrow Clones have {0}% increased Attack Speed"
 },
 {
 "uk": "Fire Trap має {0}% збільшення швидкості відновлення перезаряджання",
@@ -53927,6 +54136,10 @@
 "en": "Performs {0} additional Hits while Dual Wielding"
 },
 {
+"uk": "Післяшок завдає від {0} до {1} додаткової фізичної шкоди від атаки",
+"en": "Aftershock deals {0} to {1} Added Attack Physical Damage"
+},
+{
 "uk": "Славне божевілля кожні {0} с накладає випадкове послаблення дотику",
 "en": "Glorious Madness inflicts a random Touched Debuff every {0} seconds"
 },
@@ -54041,6 +54254,10 @@
 {
 "uk": "{0}% зменшення кількості дарунків утроби, що зустрічаються на мапі",
 "en": "{0}% reduced Quantity of Wombgifts found in Map"
+},
+{
+"uk": "Стріла-блискавка та її клони мають {0}% збільшення швидкості атаки",
+"en": "Blink Arrow and Blink Arrow Clones have {0}% increased Attack Speed"
 },
 {
 "uk": "Вісники мають {0}% збільшення швидкості відновлення перезаряджання",
@@ -54464,6 +54681,10 @@
 "en": "Area contains {0} additional Monster possessed by an Ancient Talisman"
 },
 {
+"uk": "{0}% фізичної шкоди монстрів перетворюється у шкоду від блискавки",
+"en": "{0}% of Monster Physical Damage is Converted to Lightning"
+},
+{
 "uk": "Монстри завдають {0}% фізичної шкоди як додаткову шкоду від вогню",
 "en": "Monsters deal {0}% of Physical Damage as Extra Fire"
 },
@@ -54582,10 +54803,6 @@
 {
 "uk": "{0}% зменшення тривалості кровотечі за кожні 12 одиниць інтелекту",
 "en": "{0}% reduced Bleeding Duration per 12 Intelligence"
-},
-{
-"uk": "Стріла-блискавка та її клони мають {0}% зменшення швидкості атаки",
-"en": "Blink Arrow and Blink Arrow Clones have {0}% reduced Attack Speed"
 },
 {
 "uk": "Cold Snap має {0}% зменшення швидкості відновлення перезаряджання",
@@ -55000,6 +55217,10 @@
 "en": "Adds {0} to {1} Chaos Damage to Attacks per 80 Strength"
 },
 {
+"uk": "Максимальне здоров'я, отримане як шкода від вогню за секунду@{0}%",
+"en": "Maximum Life taken as Fire damage per second@{0}%"
+},
+{
 "uk": "Прислужники завдають додатково {0}% фізичної шкоди як шкоду хаосу",
 "en": "Minions Gain {0}% of Physical Damage as Chaos Damage"
 },
@@ -55098,6 +55319,10 @@
 {
 "uk": "Уміння, що кидають пастки, мають +{0} використання перезаряджання",
 "en": "Skills which Throw Traps have +{0} Cooldown Use"
+},
+{
+"uk": "На {0}% більше шансу накласти стихійні стани у стані нестримності",
+"en": "{0}% more chance to inflict Elemental Ailments while Unbound"
 },
 {
 "uk": "Перетворює {0}% шкоди від вогню умінь булавою на шкоду від холоду",
@@ -55670,6 +55895,10 @@
 {
 "uk": "{0}% збільшення кількості путівних каменів, що знаходяться в мапі",
 "en": "{0}% increased Quantity of Waystones found in Map"
+},
+{
+"uk": "Стріла-блискавка та її клони мають {0}% зменшення швидкості атаки",
+"en": "Blink Arrow and Blink Arrow Clones have {0}% reduced Attack Speed"
 },
 {
 "uk": "Вісники мають {0}% зменшення швидкості відновлення перезаряджання",
@@ -56719,10 +56948,6 @@
 "en": "Minions Break Armour equal to {0}% of Physical damage dealt"
 },
 {
-"uk": "Максимальне здоров'я отримується як вогонь шкоди на секунду@{0}%",
-"en": "Maximum Life taken as Fire damage per second@{0}%"
-},
-{
 "uk": "Прислужники отримують {0}% фізичної шкоди як шкоду від блискавки",
 "en": "Minions take {0}% of Physical Damage as Lightning Damage"
 },
@@ -56821,6 +57046,10 @@
 {
 "uk": "Підтримувані уміння мають {0}% більше швидкості переміщення бурі",
 "en": "Supported Skills have {0}% more Storm travel speed"
+},
+{
+"uk": "На {0}% менше шансу накласти стихійні стани у стані нестримності",
+"en": "{0}% less chance to inflict Elemental Ailments while Unbound"
 },
 {
 "uk": "{0}% зменшення загальної сили, що накопичується бойовими кличами",
@@ -57240,6 +57469,10 @@
 "en": "Enemy Power required per Empowered Attack (max)@{0} ({1})"
 },
 {
+"uk": "Шкода непотокового закляття отримана як шкода від блискавки@{0}%",
+"en": "Non-Channelling Spell damage Gained as Lightning@{0}%"
+},
+{
 "uk": "Примарні клинки завдають додатково {0}% від шкоди як шкоду хаосу",
 "en": "Spectral blades Gain {0}% of damage as Chaos damage"
 },
@@ -57266,10 +57499,6 @@
 {
 "uk": "Завдавай {0}% менше шкоди від заклять за кожне демонічне полум'я",
 "en": "Deal {0}% less Spell damage per Demonflame"
-},
-{
-"uk": "Прокляття змушує унікальних цілей завдавати на {0}% більше шкоди",
-"en": "Curse makes Unique targets deal {0}% more Damage"
 },
 {
 "uk": "Ти можеш зберегти до {0} одиниць зібраного здоров'я прислужників",
@@ -57323,6 +57552,14 @@
 {
 "uk": "{0}% шанс отримати додатковий кристал із ваалських маяків у мапі",
 "en": "{0}% chance to gain an additional Crystal from Vaal Beacons in Map"
+},
+{
+"uk": "Максимальне здоров'я отримується як вогонь шкоди на секунду@{0}%",
+"en": "Maximum Life taken as Fire damage per second@{0}%"
+},
+{
+"uk": "Прокляття змушує унікальних цілей завдавати на {0}% більше шкоди",
+"en": "Curse makes Unique targets deal {0}% more Damage"
 },
 {
 "uk": "Рідкісні монстри Скверни випускають {0} додаткових каталізаторів",
@@ -57961,6 +58198,10 @@
 {
 "uk": "{0}% до шансу критичного влучання атаки ближнього бою без зброї",
 "en": "{0}% to Unarmed Melee Attack Critical Hit Chance"
+},
+{
+"uk": "Кожні 10 с отримуй {0}% збільшення стихійної шкоди протягом 4 с",
+"en": "Every 10 seconds, gain {0}% increased Elemental Damage for 4 seconds"
 },
 {
 "uk": "Прислужники завдають від {0} до {1} додаткової шкоди від холоду",
@@ -58958,6 +59199,10 @@
 "en": "Empowered Spells Gain {0}% of damage as Cold Damage"
 },
 {
+"uk": "Шкода отримана як шкода від вогню проти підпалених ворогів@{0}%",
+"en": "Damage Gained as Fire vs Ignited enemies@{0}%"
+},
+{
 "uk": "Ти маєш {0}% збільшення швидкості пересування під час зараження",
 "en": "You have {0}% increased Movement Speed while Infecting"
 },
@@ -59004,10 +59249,6 @@
 {
 "uk": "Надає {0} зарядів шалу при поглинанні послаблення «Парируваний»",
 "en": "Grants {0} Frenzy Charges on Parried Consumption"
-},
-{
-"uk": "Прокляття змушує унікальних цілей завдавати на {0}% менше шкоди",
-"en": "Curse makes Unique targets deal {0}% less Damage"
 },
 {
 "uk": "Уламки завдають до {0}% менше шкоди через {2} с після активації",
@@ -59073,6 +59314,10 @@
 {
 "uk": "{0}% збільшення дальності розміщення вибухів експедиції на мапі",
 "en": "{0}% increased Expedition Explosive Placement Range in Map"
+},
+{
+"uk": "Прокляття змушує унікальних цілей завдавати на {0}% менше шкоди",
+"en": "Curse makes Unique targets deal {0}% less Damage"
 },
 {
 "uk": "Рідкісні монстри Скверни випускають предмети на {0} рівень вище",
@@ -59541,6 +59786,10 @@
 "en": "Encounters have {0}% chance to contain an extra Reward Chest"
 },
 {
+"uk": "{0}% фізичної шкоди монстрів перетворюється у шкоду від холоду",
+"en": "{0}% of Monster Physical Damage is Converted to Cold"
+},
+{
 "uk": "{0}% фізичної шкоди від влучань отримується як шкода від вогню",
 "en": "{0}% of Physical Damage from Hits taken as Fire Damage"
 },
@@ -59639,6 +59888,10 @@
 {
 "uk": "{0}% зменшення швидкості атаки, якщо нещодавно була твоя атака",
 "en": "{0}% reduced Attack Speed if you've Attacked Recently"
+},
+{
+"uk": "Кожні 10 с отримуй {0}% зменшення стихійної шкоди протягом 4 с",
+"en": "Every 10 seconds, gain {0}% reduced Elemental Damage for 4 seconds"
 },
 {
 "uk": "Прикликані вартові панування завдають збільшеної на {0}% шкоди",
@@ -59759,6 +60012,10 @@
 {
 "uk": "{0}% збільшення області дії атак за кожні 10 одиниць інтелекту",
 "en": "{0}% increased Area of Effect for Attacks per 10 Intelligence"
+},
+{
+"uk": "{0}% збільшення швидкості атаки, поки рунічний захист неповний",
+"en": "{0}% increased Attack Speed while missing Runic Ward"
 },
 {
 "uk": "{0}% збільшення швидкості атаки за кожні 10 одиниць спритності",
@@ -60722,10 +60979,6 @@
 "en": "{2}% more attack speed while Dual Wielding"
 },
 {
-"uk": "Післяшок завдає від {0} до {1} додаткової атаки фізичної шкоди",
-"en": "Aftershock deals {0} to {1} Added Attack Physical Damage"
-},
-{
 "uk": "Снаряди отримують {0}% збільшення швидкості снаряда за секунду",
 "en": "Projectiles gain {0}% increased Projectile Speed per second"
 },
@@ -60777,6 +61030,10 @@
 {
 "uk": "Цілі з прикріпленими стрижнями отримують {0}% збільшення шкоди",
 "en": "Targets with attached Rods take {0}% increased damage"
+},
+{
+"uk": "Прокляття змушує унікальні цілі завдавати на {0}% більше шкоди",
+"en": "Curse makes Unique targets deal {0}% more Damage"
 },
 {
 "uk": "Необхідна сила ворога на одну активацію (макс. сила)@{0} ({1})",
@@ -60846,6 +61103,10 @@
 {
 "uk": "{0}% збільшення кількості рідкісних монстрів експедицій у мапі",
 "en": "{0}% increased number of Rare Expedition Monsters in Map"
+},
+{
+"uk": "Післяшок завдає від {0} до {1} додаткової атаки фізичної шкоди",
+"en": "Aftershock deals {0} to {1} Added Attack Physical Damage"
 },
 {
 "uk": "Рідкісні монстри Скверни випускають {0} додатковий каталізатор",
@@ -61249,11 +61510,7 @@
 "en": "Monsters in Nightmare have {0}% more Maximum Life"
 },
 {
-"uk": "З рідкісних монстрів Скверни випадає {0} додаткова олива Мору",
-"en": "Rare Scourge Monsters drop {0} additional Blight Oil"
-},
-{
-"uk": "З рідкісних монстрів Скверни випадає {0} додаткових олив Мору",
+"uk": "З рідкісних монстрів Скверни випадає {0} додаткових олій Мору",
 "en": "Rare Scourge Monsters drop {0} additional Blight Oils"
 },
 {
@@ -61356,6 +61613,10 @@
 {
 "uk": "{0}% збільшення отриманої шкоди, коли енергетичний щит повний",
 "en": "{0}% increased Damage taken while on Full Energy Shield"
+},
+{
+"uk": "{0}% фізичної шкоди монстрів перетворюється у шкоду від вогню",
+"en": "{0}% of Monster Physical Damage is Converted to Fire"
 },
 {
 "uk": "Монстри завдають {0}% фізичної шкоди як додаткову шкоду хаосу",
@@ -61494,6 +61755,10 @@
 "en": "Minions deal {0} to {1} additional Physical Damage"
 },
 {
+"uk": "Blink Arrow та її клони мають {0}% збільшення швидкості атаки",
+"en": "Blink Arrow and Blink Arrow Clones have {0}% increased Attack Speed"
+},
+{
 "uk": "{0}% збільшення шкоди, якщо нещодавно вбито проклятого ворога",
 "en": "{0}% increased Damage if you've Killed a Cursed Enemy Recently"
 },
@@ -61566,8 +61831,8 @@
 "en": "{0}% increased Attack Damage while you have an Ally in your Presence"
 },
 {
-"uk": "{0}% збільшення швидкості атаки поки рунічний захист неповний",
-"en": "{0}% increased Attack Speed while missing Runic Ward"
+"uk": "{0}% зменшення швидкості атаки, поки рунічний захист неповний",
+"en": "{0}% reduced Attack Speed while missing Runic Ward"
 },
 {
 "uk": "{0}% зменшення швидкості атаки за кожні 10 одиниць спритності",
@@ -62070,6 +62335,14 @@
 "en": "Totems Regenerate {0}% of maximum Life per second"
 },
 {
+"uk": "Швидше накопичення стихійного стану у стані нестримності@{0}%",
+"en": "More Elemental Ailment buildup while Unbound@{0}%"
+},
+{
+"uk": "{0}% більше накопичення стихійного стану у стані нестримності",
+"en": "{0}% more Elemental Ailment Buildup while Unbound"
+},
+{
 "uk": "{0}% зменшення шкоди жезлами, якщо критично влучено нещодавно",
 "en": "{0}% reduced Damage with Wands if you've dealt a Critical Hit Recently"
 },
@@ -62511,10 +62784,6 @@
 "en": "{2}% less attack speed while Dual Wielding"
 },
 {
-"uk": "{0} до ліміту для Похованого клинка, активованого таким чином",
-"en": "{0} to Limit for Buried Blade Triggered this way"
-},
-{
 "uk": "Заплутані вороги отримують на {0}% зменшену шкоду від заклять",
 "en": "Ensnared Enemies take {0}% reduced Spell Damage"
 },
@@ -62576,6 +62845,10 @@
 "en": "Targets with attached Rods take {0}% reduced damage"
 },
 {
+"uk": "Прокляття змушує унікальні цілі завдавати на {0}% менше шкоди",
+"en": "Curse makes Unique targets deal {0}% less Damage"
+},
+{
 "uk": "Захист, наданий за кожні 5 сили ворога (макс. сила)@{0} ({1})",
 "en": "Guard granted per 5 enemy Power (max Power)@{0} ({1})"
 },
@@ -62619,6 +62892,22 @@
 {
 "uk": "Мапа має {0}% збільшення шансу містити вигнанців-відступників",
 "en": "Map has {0}% increased chance to contain Rogue Exiles"
+},
+{
+"uk": "З рідкісних монстрів Скверни випадає {0} додаткова олива Мору",
+"en": "Rare Scourge Monsters drop {0} additional Blight Oil"
+},
+{
+"uk": "З рідкісних монстрів Скверни випадає {0} додаткових олив Мору",
+"en": "Rare Scourge Monsters drop {0} additional Blight Oils"
+},
+{
+"uk": "{0}% збільшення швидкості атаки поки рунічний захист неповний",
+"en": "{0}% increased Attack Speed while missing Runic Ward"
+},
+{
+"uk": "{0} до ліміту для Похованого клинка, активованого таким чином",
+"en": "{0} to Limit for Buried Blade Triggered this way"
 },
 {
 "uk": "Вставлені камені підтримуються цвітінням наврочення {0} рівня",
@@ -63042,6 +63331,10 @@
 "en": "Players have {0}% increased Movement Speed while in Nightmare"
 },
 {
+"uk": "З рідкісних монстрів Скверни випадає {0} додаткова олія Мору",
+"en": "Rare Scourge Monsters drop {0} additional Blight Oil"
+},
+{
 "uk": "Рідкісні монстри Скверни скидають {0} додатковий каталізатор",
 "en": "Rare Scourge Monsters drop {0} additional Catalyst"
 },
@@ -63214,6 +63507,10 @@
 "en": "Ancestral Protector Totem deals {0}% reduced Damage"
 },
 {
+"uk": "Blink Arrow та її клони мають {0}% зменшення швидкості атаки",
+"en": "Blink Arrow and Blink Arrow Clones have {0}% reduced Attack Speed"
+},
+{
 "uk": "Тотем святого полум'я має {0}% збільшення швидкості снарядів",
 "en": "Holy Flame Totem has {0}% increased Projectile Speed"
 },
@@ -63305,10 +63602,6 @@
 {
 "uk": "{0}% зменшення броні за кожне червоне гніздо в основній руці",
 "en": "{0}% reduced Armour per Red Socket on Main Hand Weapon"
-},
-{
-"uk": "{0}% зменшення швидкості атаки поки рунічний захист неповний",
-"en": "{0}% reduced Attack Speed while missing Runic Ward"
 },
 {
 "uk": "{0}% збільшення швидкості атаки, якщо нещодавно когось убито",
@@ -63849,6 +64142,10 @@
 "en_one": "Adds a Mirror of Delirium to a Map\n{0} use remaining"
 },
 {
+"uk": "{0}% менше накопичення стихійного стану у стані нестримності",
+"en": "{0}% less Elemental Ailment Buildup while Unbound"
+},
+{
 "uk": "Уміння мечів перетворюють {0}% фізичної шкоди на шкоду хаосу",
 "en": "Sword Skills Convert {0}% of Physical Damage to Chaos Damage"
 },
@@ -64273,6 +64570,10 @@
 "en": "{0}% increased Movement Speed Penalty while moving"
 },
 {
+"uk": "Шкода посилених заклять отримана як шкода від блискавки@{0}%",
+"en": "Empowered Spell damage Gained as Lightning@{0}%"
+},
+{
 "uk": "Колапс завдає на {0}% більше шкоди за кожну додаткову стадію",
 "en": "Collapse deals {0}% more damage per additional stage"
 },
@@ -64377,6 +64678,10 @@
 {
 "uk": "Розломи на мапі відкриваються та закриваються на {0}% швидше",
 "en": "Breaches in Map open and close {0}% faster"
+},
+{
+"uk": "{0}% зменшення швидкості атаки поки рунічний захист неповний",
+"en": "{0}% reduced Attack Speed while missing Runic Ward"
 },
 {
 "uk": "Вставлені камені підтримуються {0} рівнем Неминучої загибелі",
@@ -64952,6 +65257,10 @@
 {
 "uk": "{0}% зменшення шкоди големів за кожного прикликаного голема",
 "en": "{0}% reduced Golem Damage per Summoned Golem"
+},
+{
+"uk": "Кожні 10 с отримуй {0}% збільшення області дії протягом 4 с",
+"en": "Every 10 seconds, gain {0}% increased Area of Effect for 4 seconds"
 },
 {
 "uk": "Від {0} до {1} доданої шкоди від холоду за кожен заряд шалу",
@@ -65553,14 +65862,6 @@
 "en_one": "Adds Ritual Altars to a Map\n{0} use remaining"
 },
 {
-"uk": "Швидше накопичення стихійного стану під час звільнення@{0}%",
-"en": "More Elemental Ailment buildup while Unbound@{0}%"
-},
-{
-"uk": "{0}% більше накопичення стихійного стану під час звільнення",
-"en": "{0}% more Elemental Ailment Buildup while Unbound"
-},
-{
 "uk": "{0}% більше отримуваної періодичної шкоди під дією отруєння",
 "en": "{0}% more Damage over Time taken while Poisoned"
 },
@@ -66035,6 +66336,10 @@
 "en_one": "Squall can Hit each target no more than\nonce every {0} second"
 },
 {
+"uk": "Шкода непотокових заклять, отримана як шкода від вогню@{0}%",
+"en": "Non-Channelling Spell damage Gained as Fire@{0}%"
+},
+{
 "uk": "Випускає на {0}% більше стріл, якщо заряд шалу було спожито",
 "en": "Fires {0}% more Arrows if a Frenzy Charge was consumed"
 },
@@ -66078,6 +66383,14 @@
 {
 "uk": "Розломи на мапі створюють {0} додаткових рідкісних монстрів",
 "en": "Breaches in Map spawn {0} additional Rare Monsters"
+},
+{
+"uk": "Швидше накопичення стихійного стану під час звільнення@{0}%",
+"en": "More Elemental Ailment buildup while Unbound@{0}%"
+},
+{
+"uk": "{0}% більше накопичення стихійного стану під час звільнення",
+"en": "{0}% more Elemental Ailment Buildup while Unbound"
 },
 {
 "uk": "Синтезовані монстри мають {0}% шанс випустити уламок валюти",
@@ -66654,10 +66967,6 @@
 "en": "Summoned Raging Spirits deal {0}% reduced Damage"
 },
 {
-"uk": "«Стріла-блискавка» та її клони мають {0}% збільшення шкоди",
-"en": "Blink Arrow and Blink Arrow Clones have {0}% increased Damage"
-},
-{
 "uk": "Прислужники завдають від {0} до {1} додаткової шкоди хаосу",
 "en": "Minions deal {0} to {1} additional Chaos Damage"
 },
@@ -66684,6 +66993,10 @@
 {
 "uk": "{0}% шанс, що використані флакони не споживатимуть зарядів",
 "en": "{0}% chance for Flasks you use to not consume Charges"
+},
+{
+"uk": "Кожні 10 с отримуй {0}% зменшення області дії протягом 4 с",
+"en": "Every 10 seconds, gain {0}% reduced Area of Effect for 4 seconds"
 },
 {
 "uk": "{0}% зменшення стихійної шкоди за кожен божественний заряд",
@@ -67240,10 +67553,6 @@
 "en": "Triggered Spells deal {0}% increased Spell Damage"
 },
 {
-"uk": "{0}% менше накопичення стихійного стану під час звільнення",
-"en": "{0}% less Elemental Ailment Buildup while Unbound"
-},
-{
 "uk": "Максимальна кількість дозволених зон проклятого ґрунту@{0}",
 "en": "Maximum Cursed Ground areas allowed@{0}"
 },
@@ -67758,6 +68067,14 @@
 "en": "Map has {0}% reduced chance to contain Rogue Exiles"
 },
 {
+"uk": "«Стріла-блискавка» та її клони мають {0}% збільшення шкоди",
+"en": "Blink Arrow and Blink Arrow Clones have {0}% increased Damage"
+},
+{
+"uk": "{0}% менше накопичення стихійного стану під час звільнення",
+"en": "{0}% less Elemental Ailment Buildup while Unbound"
+},
+{
 "uk": "Вставлені камені підтримуються {0} рівнем Відлуння заклять",
 "en": "Socketed Gems are Supported by Level {0} Spell Echo"
 },
@@ -68206,6 +68523,10 @@
 "en": "Mark Skills have {0}% increased Use Speed"
 },
 {
+"uk": "{0}% фізичної шкоди монстрів перетворюється у шкоду хаосу",
+"en": "{0}% of Monster Physical Damage is Converted to Chaos"
+},
+{
 "uk": "Монстри завдають {0}% шкоди як додаткову шкоду від холоду",
 "en": "Monsters deal {0}% of Damage as Extra Cold"
 },
@@ -68308,14 +68629,6 @@
 {
 "uk": "{0}% зменшення броні, коли тебе охолоджено або заморожено",
 "en": "{0}% reduced Armour while Chilled or Frozen"
-},
-{
-"uk": "Кожні 10 с отримуй {0}% збільшення стихійної шкоди на 4 с",
-"en": "Every 10 seconds, gain {0}% increased Elemental Damage for 4 seconds"
-},
-{
-"uk": "«Стріла-блискавка» та її клони мають {0}% зменшення шкоди",
-"en": "Blink Arrow and Blink Arrow Clones have {0}% reduced Damage"
 },
 {
 "uk": "Vigilant Strike має {0}% збільшення тривалості укріплення",
@@ -69475,6 +69788,14 @@
 "en": "{0}% increased Rarity of Items found in Map"
 },
 {
+"uk": "Кожні 10 с отримуй {0}% збільшення стихійної шкоди на 4 с",
+"en": "Every 10 seconds, gain {0}% increased Elemental Damage for 4 seconds"
+},
+{
+"uk": "«Стріла-блискавка» та її клони мають {0}% зменшення шкоди",
+"en": "Blink Arrow and Blink Arrow Clones have {0}% reduced Damage"
+},
+{
 "uk": "Вставлені камені підтримуються {0} рівнем Каскаду заклять",
 "en": "Socketed Gems are Supported by Level {0} Spell Cascade"
 },
@@ -70155,10 +70476,6 @@
 "en": "Auras from your Skills have {0}% increased effect on you"
 },
 {
-"uk": "Кожні 10 с отримуй {0}% зменшення стихійної шкоди на 4 с",
-"en": "Every 10 seconds, gain {0}% reduced Elemental Damage for 4 seconds"
-},
-{
 "uk": "{0}% більше шкоди тотемів за кожного прикликаного тотема",
 "en": "{0}% more Totem Damage per Summoned Totem"
 },
@@ -70213,6 +70530,10 @@
 {
 "uk": "{0}% менше стихійної шкоди, поки ти в стані нестримності",
 "en": "{0}% less Elemental Damage while Unbound"
+},
+{
+"uk": "Парирування накладає {0} накопичення критичної слабкості",
+"en": "Parrying applies {0} Stack of Critical Weakness"
 },
 {
 "uk": "{0}% зменшення шкоди по області за кожні 12 одиниць сили",
@@ -70741,6 +71062,10 @@
 "en_one": "Adds Vaal Beacons to a Map\n{0} use remaining"
 },
 {
+"uk": "Більше шансу на стихійний стан у стані нестримності@{0}%",
+"en": "More Elemental Ailment chance while Unbound@{0}%"
+},
+{
 "uk": "{0}% менше накопичення оглушення від шкоди від блискавки",
 "en": "{0}% less Stun Buildup with Lightning Damage"
 },
@@ -71193,6 +71518,10 @@
 "en": "{0}% more Damage with Hits per Intensity"
 },
 {
+"uk": "{0} до ліміту для Buried Blade, активованого таким чином",
+"en": "{0} to Limit for Buried Blade Triggered this way"
+},
+{
 "uk": "Початковий удар об землю має {0}% збільшення області дії",
 "en": "Initial Slam has {0}% increased Area of Effect"
 },
@@ -71368,6 +71697,10 @@
 {
 "uk": "На мапі з'являється додатковий вигнанець-відступник: {0}",
 "en": "Map is inhabited by {0} additional Rogue Exile"
+},
+{
+"uk": "Кожні 10 с отримуй {0}% зменшення стихійної шкоди на 4 с",
+"en": "Every 10 seconds, gain {0}% reduced Elemental Damage for 4 seconds"
 },
 {
 "uk": "Рідкісні монстри Скверни випускають {0} додаткову колоду",
@@ -71942,10 +72275,6 @@
 "en": "Monsters have {0}% increased Critical Hit Chance"
 },
 {
-"uk": "{0}% фізичної шкоди монстрів перетворюється у блискавку",
-"en": "{0}% of Monster Physical Damage is Converted to Lightning"
-},
-{
 "uk": "{0}% шкоди від вогню отримується як шкода від блискавки",
 "en": "{0}% of Fire Damage taken as Lightning Damage"
 },
@@ -72097,6 +72426,10 @@
 {
 "uk": "Лють має {0}% збільшення ефективності резервування мани",
 "en": "Anger has {0}% increased Mana Reservation Efficiency"
+},
+{
+"uk": "Парирування накладає {0} накопичень критичної слабкості",
+"en": "Parrying applies {0} Stacks of Critical Weakness"
 },
 {
 "uk": "Накладає переслідування на {0} с при засліпленні ворога",
@@ -73243,6 +73576,10 @@
 {
 "uk": "На мапі з'являються додаткові вигнанці-відступники: {0}",
 "en": "Map is inhabited by {0} additional Rogue Exiles"
+},
+{
+"uk": "{0}% фізичної шкоди монстрів перетворюється у блискавку",
+"en": "{0}% of Monster Physical Damage is Converted to Lightning"
 },
 {
 "uk": "{0}% збільшення шкоди від холоду від булав або скіптрів",
@@ -74395,10 +74732,6 @@
 "en": "{0}% reduced Reservation Efficiency of Totem Skills"
 },
 {
-"uk": "Більше шансу на стихійний стан під час звільнення@{0}%",
-"en": "More Elemental Ailment chance while Unbound@{0}%"
-},
-{
 "uk": "Вороги, знерухомлені тобою, отримують {0}% менше шкоди",
 "en": "Enemies Immobilised by you take {0}% less Damage"
 },
@@ -74727,10 +75060,6 @@
 "en": "{0}% reduced Magnitude of Non-Damaging Ailments inflicted"
 },
 {
-"uk": "Шкода отримана як вогонь проти підпалених ворогів@{0}%",
-"en": "Damage Gained as Fire vs Ignited enemies@{0}%"
-},
-{
 "uk": "Б'є ланцюгом {0} разів після влучання по отруєній цілі",
 "en": "Chains {0} times after Hitting a Poisoned target",
 "en_one": "Chains {0} time after Hitting a Poisoned target"
@@ -74790,10 +75119,6 @@
 {
 "uk": "Посилення має {0}% більше ефекту на твоїх прислужників",
 "en": "Buff has {0}% more Effect on your Minions"
-},
-{
-"uk": "Шкода непотокового закляття отримана як блискавка@{0}%",
-"en": "Non-Channelling Spell damage Gained as Lightning@{0}%"
 },
 {
 "uk": "Більше шансу на критичне влучання із зарядом сили@{0}%",
@@ -74906,6 +75231,18 @@
 {
 "uk": "{0}% зменшення кількості золота, що знаходиться в мапі",
 "en": "{0}% reduced Gold found in Map"
+},
+{
+"uk": "Більше шансу на стихійний стан під час звільнення@{0}%",
+"en": "More Elemental Ailment chance while Unbound@{0}%"
+},
+{
+"uk": "Шкода отримана як вогонь проти підпалених ворогів@{0}%",
+"en": "Damage Gained as Fire vs Ignited enemies@{0}%"
+},
+{
+"uk": "Шкода непотокового закляття отримана як блискавка@{0}%",
+"en": "Non-Channelling Spell damage Gained as Lightning@{0}%"
 },
 {
 "uk": "{0}% збільшення шкоди від вогню від булав або скіптрів",
@@ -75579,10 +75916,6 @@
 {
 "uk": "{0}% зменшення області дії тотема Предківського вождя",
 "en": "{0}% reduced Ancestral Warchief Totem Area of Effect"
-},
-{
-"uk": "Кожні 10 с отримуй {0}% збільшення області дії на 4 с",
-"en": "Every 10 seconds, gain {0}% increased Area of Effect for 4 seconds"
 },
 {
 "uk": "{0}% зменшення шансу критичного влучання з арбалетами",
@@ -76611,6 +76944,10 @@
 "en": "Map has {0}% increased chance to contain a Summoning Circle"
 },
 {
+"uk": "Кожні 10 с отримуй {0}% збільшення області дії на 4 с",
+"en": "Every 10 seconds, gain {0}% increased Area of Effect for 4 seconds"
+},
+{
 "uk": "{0}% збільшення фізичної шкоди від булав або скіптрів",
 "en": "{0}% increased Physical Damage with Maces or Sceptres"
 },
@@ -77199,10 +77536,6 @@
 "en": "Players and Monsters fire {0} additional Projectiles"
 },
 {
-"uk": "{0}% фізичної шкоди монстрів перетворюється у вогонь",
-"en": "{0}% of Monster Physical Damage is Converted to Fire"
-},
-{
 "uk": "Монстри завдають {0}% шкоди як додаткову шкоду хаосу",
 "en": "Monsters deal {0}% of Damage as Extra Chaos"
 },
@@ -77375,10 +77708,6 @@
 {
 "uk": "Прилеглі вороги отримують {0} шкоди хаосу за секунду",
 "en": "Nearby Enemies take {0} Chaos Damage per second"
-},
-{
-"uk": "Кожні 10 с отримуй {0}% зменшення області дії на 4 с",
-"en": "Every 10 seconds, gain {0}% reduced Area of Effect for 4 seconds"
 },
 {
 "uk": "{0}% збільшення шкоди, якщо нещодавно поглинуто труп",
@@ -78517,6 +78846,10 @@
 "en": "Shock has {0}% reduced effect on Marked enemy"
 },
 {
+"uk": "Посилена шкода, отримана як шкода від блискавки@{0}%",
+"en": "Empowered damage Gained as Lightning@{0}%"
+},
+{
 "uk": "Витрати люті за секунду, коли посилено@на {0}% менше",
 "en": "Empowered Rage per second cost@{0}% less"
 },
@@ -78531,6 +78864,14 @@
 {
 "uk": "Шанс появи кола прикликання на мапі зменшено на {0}%",
 "en": "Map has {0}% reduced chance to contain a Summoning Circle"
+},
+{
+"uk": "{0}% фізичної шкоди монстрів перетворюється у вогонь",
+"en": "{0}% of Monster Physical Damage is Converted to Fire"
+},
+{
+"uk": "Кожні 10 с отримуй {0}% зменшення області дії на 4 с",
+"en": "Every 10 seconds, gain {0}% reduced Area of Effect for 4 seconds"
 },
 {
 "uk": "{0}% зменшення фізичної шкоди від булав або скіптрів",
@@ -78996,10 +79337,6 @@
 "en": "Unique Boss drops {0} additional Fossils"
 },
 {
-"uk": "{0}% фізичної шкоди монстрів перетворюється у холод",
-"en": "{0}% of Monster Physical Damage is Converted to Cold"
-},
-{
 "uk": "Уміння монстрів б'ють ланцюгом {0} додаткових разів",
 "en": "Monsters' skills Chain {0} additional times"
 },
@@ -79116,6 +79453,10 @@
 "en": "Animated Guardians deal {0}% reduced Damage"
 },
 {
+"uk": "Blink Arrow та її клони мають {0}% збільшення шкоди",
+"en": "Blink Arrow and Blink Arrow Clones have {0}% increased Damage"
+},
+{
 "uk": "{0}% збільшення шкоди, поки ти не маєш зарядів шалу",
 "en": "{0}% increased Damage while you have no Frenzy Charges"
 },
@@ -79230,10 +79571,6 @@
 {
 "uk": "{0}% до всіх максимальних опорів, поки тебе отруєно",
 "en": "{0}% to all maximum Resistances while Poisoned"
-},
-{
-"uk": "Парирування накладає {0} стаків критичної слабкості",
-"en": "Parrying applies {0} Stacks of Critical Weakness"
 },
 {
 "uk": "Арканний сплеск надає тобі {0}% менше шкоди заклять",
@@ -80236,6 +80573,10 @@
 "en": "{0}% less Stun Threshold while Buff is active"
 },
 {
+"uk": "Фізична шкода, отримана як шкода від блискавки@{0}%",
+"en": "Physical damage Gained as Lightning@{0}%"
+},
+{
 "uk": "Відновлення {0}% від максимальної мани протягом 2 с",
 "en": "Recover {0}% of maximum Mana over 2 seconds"
 },
@@ -80266,6 +80607,14 @@
 {
 "uk": "Мапа має {0}% збільшення шансу містити духів Азмері",
 "en": "Map has {0}% increased chance to contain Azmeri Spirits"
+},
+{
+"uk": "{0}% фізичної шкоди монстрів перетворюється у холод",
+"en": "{0}% of Monster Physical Damage is Converted to Cold"
+},
+{
+"uk": "Парирування накладає {0} стаків критичної слабкості",
+"en": "Parrying applies {0} Stacks of Critical Weakness"
 },
 {
 "uk": "Союзники у твоїй присутності отримують {0} до броні",
@@ -80685,10 +81034,6 @@
 "en": "Monsters have {0}% chance to Avoid Elemental Ailments"
 },
 {
-"uk": "{0}% фізичної шкоди монстрів перетворюється у хаос",
-"en": "{0}% of Monster Physical Damage is Converted to Chaos"
-},
-{
 "uk": "{0}% фізичної шкоди отримується як шкода від вогню",
 "en": "{0}% of Physical Damage taken as Fire Damage"
 },
@@ -80767,6 +81112,10 @@
 {
 "uk": "{0}% шанс активувати Заповідь полум'я при влучанні",
 "en": "{0}% chance to Trigger Commandment of Flames on Hit"
+},
+{
+"uk": "Blink Arrow та її клони мають {0}% зменшення шкоди",
+"en": "Blink Arrow and Blink Arrow Clones have {0}% reduced Damage"
 },
 {
 "uk": "{0}% зменшення шкоди, поки ти не маєш зарядів шалу",
@@ -81663,10 +82012,6 @@
 "en": "+{0} to maximum Verisium Infusions"
 },
 {
-"uk": "Шкода посилених заклять отримана як блискавка@{0}%",
-"en": "Empowered Spell damage Gained as Lightning@{0}%"
-},
-{
 "uk": "Перетворює {0}% фізичної шкоди на випадкову стихію",
 "en": "Converts {0}% of Physical Damage to a random Element"
 },
@@ -81816,10 +82161,6 @@
 "en": "Maximum more explosion damage from Poison@{0}%"
 },
 {
-"uk": "Шкода непотокових заклять, отримана як вогонь@{0}%",
-"en": "Non-Channelling Spell damage Gained as Fire@{0}%"
-},
-{
 "uk": "Застосовано збільшення бонусу критичної шкоди@{0}%",
 "en": "Increased Critical Damage Bonus applied@{0}%"
 },
@@ -81855,6 +82196,18 @@
 {
 "uk": "Мапа має {0}% зменшення шансу містити духів Азмері",
 "en": "Map has {0}% reduced chance to contain Azmeri Spirits"
+},
+{
+"uk": "{0}% фізичної шкоди монстрів перетворюється у хаос",
+"en": "{0}% of Monster Physical Damage is Converted to Chaos"
+},
+{
+"uk": "Шкода посилених заклять отримана як блискавка@{0}%",
+"en": "Empowered Spell damage Gained as Lightning@{0}%"
+},
+{
+"uk": "Шкода непотокових заклять, отримана як вогонь@{0}%",
+"en": "Non-Channelling Spell damage Gained as Fire@{0}%"
 },
 {
 "uk": "{0}% брони також застосовується до стихійної шкоди",
@@ -82383,10 +82736,6 @@
 {
 "uk": "Анімований охоронець отримує на {0}% більше шкоди",
 "en": "Animated Guardian takes {0}% more Damage"
-},
-{
-"uk": "Парирування накладає {0} стак критичної слабкості",
-"en": "Parrying applies {0} Stack of Critical Weakness"
 },
 {
 "uk": "Уміння вісників мають {0}% збільшення області дії",
@@ -83474,6 +83823,10 @@
 "en": "{0}% increased Effect of Expedition Remnants in Map"
 },
 {
+"uk": "Парирування накладає {0} стак критичної слабкості",
+"en": "Parrying applies {0} Stack of Critical Weakness"
+},
+{
 "uk": "Статичні шоки пульсують у напрямку до {0} ворогів",
 "en": "Static Shocks pulses towards up to {0} enemies"
 },
@@ -84544,7 +84897,7 @@
 "en": "Monsters have {0}% increased Ignite Duration"
 },
 {
-"uk": "У зоні міститься {0} зграй Носіїв крові вартових",
+"uk": "У зоні міститься {0} зграй Носіїв крові охоронця",
 "en": "Area contains {0} Bearers of the Guardian Bloodline Packs"
 },
 {
@@ -85319,6 +85672,10 @@
 {
 "uk": "Мапа має {0}% збільшення шансу містити святилища",
 "en": "Map has {0}% increased chance to contain Shrines"
+},
+{
+"uk": "У зоні міститься {0} зграй Носіїв крові вартових",
+"en": "Area contains {0} Bearers of the Guardian Bloodline Packs"
 },
 {
 "uk": "Старійшина має {0}% шанс випустити Око вартового",
@@ -90375,7 +90732,7 @@
 "en": "{0}% more Attack damage while on Low Mana"
 },
 {
-"uk": "{0} до рівня всіх блискавичних заклять-умінь",
+"uk": "{0} до рівня всіх умінь блискавичних заклять",
 "en": "{0} to Level of all Lightning Spell Skills"
 },
 {
@@ -91644,6 +92001,10 @@
 {
 "uk": "Мапа має {0}% зменшення шансу містити скрині",
 "en": "Map has {0}% reduced chance to contain Strongboxes"
+},
+{
+"uk": "{0} до рівня всіх блискавичних заклять-умінь",
+"en": "{0} to Level of all Lightning Spell Skills"
 },
 {
 "uk": "Палаючий залп завдає на {0}% зменшення шкоди",
@@ -93038,6 +93399,10 @@
 {
 "uk": "Рунічний захист, відновлений за залишок@{0}",
 "en": "Runic Ward recovered per Remnant@{0}"
+},
+{
+"uk": "Шкода, отримана як шкода від блискавки@{0}%",
+"en": "Damage Gained as Lightning@{0}%"
 },
 {
 "uk": "{0}% менше броні за кожну Scavenged Plating",
@@ -94925,10 +95290,6 @@
 "en": "{0}% reduced Flask Effect Duration"
 },
 {
-"uk": "{0} до рівня всіх хаотичних заклять-умінь",
-"en": "{0} to Level of all Chaos Spell Skills"
-},
-{
 "uk": "{0}% зменшення шансу на критичне влучання",
 "en": "{0}% reduced Critical Hit Chance"
 },
@@ -96308,10 +96669,6 @@
 "en": "More Damage per Swarm's Advance@{0}%"
 },
 {
-"uk": "Фізична шкода, отримана як блискавка@{0}%",
-"en": "Physical damage Gained as Lightning@{0}%"
-},
-{
 "uk": "Посилення дає натиск та {0}% більше шкоди",
 "en": "Buff grants Onslaught and {0}% more damage"
 },
@@ -96371,6 +96728,14 @@
 {
 "uk": "Додаткова шкода хаосу посилених атак@{0}%",
 "en": "Empowered Attack extra damage Gained as Chaos@{0}%"
+},
+{
+"uk": "{0} до рівня всіх хаотичних заклять-умінь",
+"en": "{0} to Level of all Chaos Spell Skills"
+},
+{
+"uk": "Фізична шкода, отримана як блискавка@{0}%",
+"en": "Physical damage Gained as Lightning@{0}%"
 },
 {
 "uk": "У зоні міститься {0} порталів Предвісника",
@@ -96569,11 +96934,11 @@
 "en": "{0}% increased Reload speed"
 },
 {
-"uk": "{0} до рівня всіх вогняних заклять-умінь",
+"uk": "{0} до рівня всіх умінь вогняних заклять",
 "en": "{0} to Level of all Fire Spell Skills"
 },
 {
-"uk": "{0} до рівня всіх крижаних заклять-умінь",
+"uk": "{0} до рівня всіх умінь крижаних заклять",
 "en": "{0} to Level of all Cold Spell Skills"
 },
 {
@@ -97914,6 +98279,14 @@
 {
 "uk": "{0}% збільшення отримання досвіду в мапі",
 "en": "{0}% increased Experience gain in Map"
+},
+{
+"uk": "{0} до рівня всіх вогняних заклять-умінь",
+"en": "{0} to Level of all Fire Spell Skills"
+},
+{
+"uk": "{0} до рівня всіх крижаних заклять-умінь",
+"en": "{0} to Level of all Cold Spell Skills"
 },
 {
 "uk": "{0}% зменшення резервації здоров'я умінь",
@@ -99434,6 +99807,11 @@
 "uk": "Імпульси накладають сковування на {0} с",
 "en": "Pulses apply Hinder for {0} seconds",
 "en_one": "Pulses apply Hinder for {0} second"
+},
+{
+"uk": "Тривалість нестримності становить {0} с",
+"en": "Unbound duration is {0} seconds",
+"en_one": "Unbound duration is {0} second"
 },
 {
 "uk": "Метеори між кожним великим метеором@{0}",
@@ -101134,6 +101512,10 @@
 "en": "{0}% reduced Attribute Requirements"
 },
 {
+"uk": "{0} до рівня всіх умінь заклять хаосу",
+"en": "{0} to Level of all Chaos Spell Skills"
+},
+{
 "uk": "{0} до рівня всіх умінь ближнього бою",
 "en": "{0} to Level of all Melee Skills"
 },
@@ -102169,11 +102551,6 @@
 "en": "Creates Shocked Ground with a {1} second duration"
 },
 {
-"uk": "Тривалість звільнення становить {0} с",
-"en": "Unbound duration is {0} seconds",
-"en_one": "Unbound duration is {0} second"
-},
-{
 "uk": "Може цілити у ворогів у радіусі {0} м",
 "en": "Can target Enemies within {0} metres",
 "en_one": "Can target Enemies within {0} metre"
@@ -102201,6 +102578,11 @@
 {
 "uk": "Надана збільшена швидкість атаки@{0}%",
 "en": "Increased Attack speed granted@{0}%"
+},
+{
+"uk": "Тривалість звільнення становить {0} с",
+"en": "Unbound duration is {0} seconds",
+"en_one": "Unbound duration is {0} second"
 },
 {
 "uk": "Боси мап випускають {0}% менше золота",
@@ -106419,10 +106801,6 @@
 "en": "More Stun buildup taken@{0}%"
 },
 {
-"uk": "Шкода, отримана як блискавка@{0}%",
-"en": "Damage Gained as Lightning@{0}%"
-},
-{
 "uk": "Тривалість випуску джерелець@{0}с",
 "en": "Wellsprite launch duration@{0}s"
 },
@@ -106493,6 +106871,10 @@
 "uk": "Радіус спопелення становить {0} м",
 "en": "Immolation radius is {0} metres",
 "en_one": "Immolation radius is {0} metre"
+},
+{
+"uk": "Шкода, отримана як блискавка@{0}%",
+"en": "Damage Gained as Lightning@{0}%"
 },
 {
 "uk": "{0}% збільшення брони під час дії",
@@ -107130,10 +107512,6 @@
 "en": "Fissures branch {0} times"
 },
 {
-"uk": "Максимум {0} прикликаного Ефігія",
-"en": "Maximum {0} Summoned Effigy"
-},
-{
 "uk": "Тотемів за одне використання@{0}",
 "en": "Totems placed per use@{0}"
 },
@@ -107454,6 +107832,10 @@
 "en": "Meteor Trigger interval@{0}s"
 },
 {
+"uk": "Максимум {0} прикликаного Ефігія",
+"en": "Maximum {0} Summoned Effigy"
+},
+{
 "uk": "{0} до рівня всіх вогняних умінь",
 "en": "{0} to Level of all Fire Skills"
 },
@@ -107728,10 +108110,6 @@
 "en": "{0} to maximum Fortification"
 },
 {
-"uk": "{0} до ліміту похованих клинків",
-"en": "{0} to Buried Blade Limit"
-},
-{
 "uk": "Вежі завдають {0}% більше шкоди",
 "en": "Towers deal {0}% more Damage"
 },
@@ -107995,6 +108373,10 @@
 {
 "uk": "Максимум {0} спійманих снарядів",
 "en": "Maximum {0} caught Projectiles"
+},
+{
+"uk": "Максимум {0} прикликаної ефігії",
+"en": "Maximum {0} Summoned Effigy"
 },
 {
 "uk": "Максимальне здоров'я тотема@{0}",
@@ -108262,6 +108644,10 @@
 "uk": "Тривалість піщаної бурі — {0} с",
 "en": "Sandstorm duration is {0} seconds",
 "en_one": "Sandstorm duration is {0} second"
+},
+{
+"uk": "{0} до ліміту похованих клинків",
+"en": "{0} to Buried Blade Limit"
 },
 {
 "uk": "Тривалість статичних шоків@{0}с",
@@ -110568,6 +110954,10 @@
 "en_one": "Creates {0} Skittering Stone"
 },
 {
+"uk": "Тривалість нестримності@{0}с",
+"en": "Unbound duration@{0}s"
+},
+{
 "uk": "Радіус укусу становить {0} м",
 "en": "Bite radius is {0} metres",
 "en_one": "Bite radius is {0} metre"
@@ -111397,6 +111787,10 @@
 "en": "{0} to Deflection Rating"
 },
 {
+"uk": "{0} до ліміту Buried Blade",
+"en": "{0} to Buried Blade Limit"
+},
+{
 "uk": "+{0}% опору хаосу монстрів",
 "en": "+{0}% Monster Chaos Resistance"
 },
@@ -111824,10 +112218,6 @@
 "en": "Shocking Rift Limit@{0}"
 },
 {
-"uk": "Тривалість звільнення@{0}с",
-"en": "Unbound duration@{0}s"
-},
-{
 "uk": "Тривалість рослини — {0} с",
 "en": "Plant duration is {0} seconds",
 "en_one": "Plant duration is {0} second"
@@ -111847,6 +112237,10 @@
 {
 "uk": "Більше шкоди від атак@{0}%",
 "en": "More Attack damage granted@{0}%"
+},
+{
+"uk": "Тривалість звільнення@{0}с",
+"en": "Unbound duration@{0}s"
 },
 {
 "uk": "Максимум духів Нгамаху@{0}",
