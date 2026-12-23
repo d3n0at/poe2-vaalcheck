@@ -2684,7 +2684,7 @@
 "Програма розведення: вишуканий плід": "Breeding Program: Ornate Fruit",
 "Програма розведення: смугастий плід": "Breeding Program: Banded Fruit",
 "Програма розведення: печатний плід": "Breeding Program: Signet Fruit",
-"Шанс на щоденник": "Logbook Chance",
+"Шанс на журнал": "Logbook Chance",
 "Обробка моря": "Cultivate the Sea",
 "Обробка моря: вода": "Cultivate the Sea: Water",
 "Обробка моря: гора": "Cultivate the Sea: Mountain",
@@ -3010,9 +3010,9 @@
 "Помста воєначальника": "Warlord's Vendetta",
 "Приведи мені свого лідера": "Bring Me Your Leader",
 "Ремісники гільдії": "Guild Craftsmen",
-"Історія Фарідунів": "History of the Faridun",
-"Історія Фарідунів: біди Вастірі": "History of the Faridun: Vastiri Woes",
-"Історія Фарідунів: Альянс Німого Вітру": "History of the Faridun: Mutewind Alliance",
+"Історія фарідунів": "History of the Faridun",
+"Історія фарідунів: біди Вастірі": "History of the Faridun: Vastiri Woes",
+"Історія фарідунів: Альянс Німого Вітру": "History of the Faridun: Mutewind Alliance",
 "Історія езомітів": "History of the Ezomytes",
 "Історія езомітів: Східний Фааріл": "History of the Ezomytes: Eastern Phaaryl",
 "Історія езомітів: Північний Езомір": "History of the Ezomytes: Northern Ezomyr",
@@ -3466,6 +3466,10 @@
 "Дар Ворани": "Vorana's Boon",
 "Дар Утреда": "Uhtred's Boon",
 "Дар Медведа": "Medved's Boon",
+"Шанс на щоденник": "Logbook Chance",
+"Історія Фарідунів": "History of the Faridun",
+"Історія Фарідунів: біди Вастірі": "History of the Faridun: Vastiri Woes",
+"Історія Фарідунів: Альянс Німого Вітру": "History of the Faridun: Mutewind Alliance",
 "Шкода при володінні двома зброями": "Dual Wielding Damage",
 "Точність при володінні двома зброями": "Dual Wielding Accuracy",
 "Швидкість при володінні двома зброями": "Dual Wielding Speed",
@@ -82681,7 +82685,7 @@
 "en": "{0} Physical damage taken from Projectile Attacks"
 },
 {
-"uk": "У зоні є {0} додаткових зграй монстрів Фарідунів",
+"uk": "У зоні є {0} додаткових зграй монстрів фарідунів",
 "en": "Area contains {0} additional packs of Faridun Monsters"
 },
 {
