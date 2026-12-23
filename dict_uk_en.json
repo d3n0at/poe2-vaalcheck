@@ -908,7 +908,7 @@
 "Магічний клинок": "Spellblade",
 "Закляття": "Spells",
 "Шкода заклять та прислужників": "Spell and Minion Damage",
-"Надихаюче керівництво": "Emboldening Lead",
+"Підбадьорливий провід": "Emboldening Lead",
 "Підсилюючі останки": "Empowering Remains",
 "Шкода ближнього бою": "Melee Damage",
 "Швидкість атаки ближнього бою": "Melee Attack Speed",
@@ -1226,7 +1226,7 @@
 "Провісник загибелі": "Doomsayer",
 "Болісне лихо": "Agonising Calamity",
 "Ефект аури": "Aura Effect",
-"Надихаючий": "Inspirational",
+"Натхненний": "Inspirational",
 "Огортальна присутність": "Enveloping Presence",
 "Підбадьорлива присутність": "Bolstering Presence",
 "Профанований командир": "Profane Commander",
@@ -1293,7 +1293,7 @@
 "Благо звіра": "Boon of the Beast",
 "Шкода атак при перевтіленні": "Shapeshifting Attack Damage",
 "Рев ведмедя": "Bear's Roar",
-"Подих виверни": "Wyvern's Breath",
+"Подих віверни": "Wyvern's Breath",
 "Кіготь вовка": "Wolf's Claw",
 "Шанс накладання стихійного негативного ефекту у перевтіленій формі": "Shapeshifting Elemental Ailment Chance",
 "Накопичення оглушення при перевтіленні": "Shapeshifting Stun Buildup",
@@ -1317,8 +1317,8 @@
 "Нищівні кігті": "Shattering Claws",
 "Замерзлий кіготь": "Frozen Claw",
 "Величина шоку на тобі у перевтіленій формі": "Shock Magnitude on You while Shapeshifted",
-"Луска виверни": "Scales of the Wyvern",
-"Дух виверни": "Spirit of the Wyvern",
+"Луска віверни": "Scales of the Wyvern",
+"Дух віверни": "Spirit of the Wyvern",
 "Рейтинг точності у перевтіленій формі": "Shapeshifted Accuracy Rating",
 "Перезаряджання енергетичного щита у перевтіленій формі": "Shapeshifted Energy Shield Recharge",
 "Затримка відновлення енергетичного щита у перевтіленій формі": "Shapeshifted Energy Shield Delay",
@@ -1479,7 +1479,7 @@
 "Ефект аури прапора": "Banner Aura Effect",
 "Тривалість прапора": "Banner Duration",
 "Прапоносець": "Bannerman",
-"Надихаючий лідер": "Inspiring Leader",
+"Лідер, що надихає": "Inspiring Leader",
 "Символ непокори": "Symbol of Defiance",
 "Посилений збір": "Reinforced Rallying",
 "Ікона збору": "Rallying Icon",
@@ -1596,7 +1596,7 @@
 "Критичне перевантаження": "Critical Overload",
 "Керування магією": "Controlling Magic",
 "Шкода від атак та заклять": "Attack and Spell Damage",
-"Надихаючі закляття": "Emboldening Casts",
+"Підбадьорливі закляття": "Emboldening Casts",
 "Посилення атак": "Enhancing Attacks",
 "Рівновага": "Equilibrium",
 "Відштовхування та накопичення оглушення": "Knockback and Stun Buildup",
@@ -1710,7 +1710,7 @@
 "Шанс активації оберега": "Charm Activation Chance",
 "Заряди оберега": "Charm Charges",
 "Легкість бути": "Easy Going",
-"Надихаючий союзник": "Inspiring Ally",
+"Союзник, що надихає": "Inspiring Ally",
 "Турботливий охоронець": "Nurturing Guardian",
 "Заворожливо товариство": "Captivating Companionship",
 "Стосунки на відстані": "Long Distance Relationship",
@@ -2070,7 +2070,7 @@
 "Благодать предків": "Grace of the Ancestors",
 "Парагон": "Paragon",
 "Повелитель шквалу": "Lord of the Squall",
-"Зростальна небезпека": "Growing Peril",
+"Небезпека наростає": "Growing Peril",
 "Темна ентропія": "Dark Entropy",
 "Дар Зароха": "Zarokh's Gift",
 "Покращена плоть": "Augmented Flesh",
@@ -2214,7 +2214,7 @@
 "Священні ритуали": "Sacred Rituals",
 "Четверте вчення": "The Fourth Teaching",
 "Інтуїція Варашти": "Varashta's Intuition",
-"Налаштування Жінки-оповідачки": "Tale Woman's Attunement",
+"Налаштування Оповідачки": "Tale Woman's Attunement",
 "Інструменти сили": "Instruments of Power",
 "Барійні лей-лінії": "Baryanic Leylines",
 "Барія Навіри": "Barya of Navira",
@@ -2263,7 +2263,7 @@
 "Удари блискавки": "Lightning Strikes",
 "Володар бурі": "The Storm Lord",
 "Благословення Цоати": "Tsoatha's Blessing",
-"Артефакти Ваала": "Vaal Artefacts",
+"Артефакти ваалів": "Vaal Artefacts",
 "Майстерність зброї: Злоба": "Weapon Mastery: Malice",
 "Тауматургія ваал": "Vaal Thaumaturgy",
 "Артефакти маракетів": "Maraketh Artefacts",
@@ -2610,6 +2610,7 @@
 "Заможні цілі": "Wealthy Targets",
 "Вбивчі бандити": "Murderous Bandits",
 "Обачні мандрівники": "Wary Travellers",
+"Зростальна небезпека": "Rising Danger",
 "Орди, що розширюються": "Expanding Hordes",
 "Цінні крадіжки": "High-Value Thefts",
 "Обраний учень": "Favoured Disciple",
@@ -2653,7 +2654,7 @@
 "Кількість дарів утроби": "Wombgift Quantity",
 "Кількість крові вулика": "Hiveblood Quantity",
 "Реактивне засівання вулика": "Reactive Hiveseeding",
-"Зростальний статок": "Growing Wealth",
+"Статки ростуть": "Growing Wealth",
 "Перенесення есенції": "Essence Transference",
 "Вишуканий дизайн": "Exquisite Design",
 "Розірвати розлом": "Tear Open the Rift",
@@ -3368,7 +3369,7 @@
 "Лоно каблучки": "Ring Womb",
 "Лоно каменю розлому": "Breachstone Womb",
 "Спогади Ваал": "Memories of the Vaal",
-"Спогади Маракет": "Memories of the Maraketh",
+"Спогади маракетів": "Memories of the Maraketh",
 "Спогади Езомітів": "Memories of the Ezomytes",
 "Спогади Каруї": "Memories of the Karui",
 "Вершинні хижаки": "Apex Predators",
@@ -3460,6 +3461,18 @@
 "Дар Ворани": "Vorana's Boon",
 "Дар Утреда": "Uhtred's Boon",
 "Дар Медведа": "Medved's Boon",
+"Надихаюче керівництво": "Emboldening Lead",
+"Надихаючий": "Inspirational",
+"Подих виверни": "Wyvern's Breath",
+"Луска виверни": "Scales of the Wyvern",
+"Дух виверни": "Spirit of the Wyvern",
+"Надихаючий лідер": "Inspiring Leader",
+"Надихаючі закляття": "Emboldening Casts",
+"Надихаючий союзник": "Inspiring Ally",
+"Налаштування Жінки-оповідачки": "Tale Woman's Attunement",
+"Артефакти Ваала": "Vaal Artefacts",
+"Зростальний статок": "Growing Wealth",
+"Спогади Маракет": "Memories of the Maraketh",
 "Резонуючий удар": "Resonating Impact",
 "Лицар Читуса": "Knight of Chitus",
 "Слизький лід": "Slippery Ice",
@@ -3803,7 +3816,7 @@
 "30% збільшення глобального шансу критичного влучання": "30% increased Global Critical Hit Chance",
 "40% збільшення глобального шансу критичного влучання": "40% increased Global Critical Hit Chance",
 "50% збільшення глобального шансу критичного влучання": "50% increased Global Critical Hit Chance",
-"60% збільшення глобального шансу критичного влучання, якщо нещодавно призвано тотем": "60% increased Global Critical Hit Chance if you've Summoned a Totem Recently",
+"60% збільшення глобального шансу критичного влучання, якщо нещодавно прикликано тотем": "60% increased Global Critical Hit Chance if you've Summoned a Totem Recently",
 "Влучання цією зброєю не мають бонусу критичної шкоди": "Hits with this Weapon have no Critical Damage Bonus",
 "Ти не маєш бонуса критичної шкоди": "You have no Critical Damage Bonus",
 "Відштовхує ворогів при влучанні": "Knocks Enemies Back on Hit",
@@ -4529,7 +4542,7 @@
 "Твої критичні влучання атаками калічать ворогів": "Your Critical Hits with Attacks Maim Enemies",
 "Ти маєш стан Натиску, коли маєш максимальну кількість зарядів шалу": "You have Onslaught while on full Frenzy Charges",
 "Твої стихійні големи імунні до стихійної шкоди": "Your Elemental Golems are Immune to Elemental Damage",
-"Призвані големи імунні до стихійної шкоди": "Summoned Golems are Immune to Elemental Damage",
+"Прикликані големи імунні до стихійної шкоди": "Summoned Golems are Immune to Elemental Damage",
 "Імунітет до шкоди холодом": "Immune to Cold Damage",
 "Імунітет до шкоди блискавкою": "Immune to Lightning Damage",
 "Скований": "Hindered",
@@ -4603,7 +4616,7 @@
 "Стріли, випущені з других точок стрільби, розгалужуються": "Arrows fired from the second firing points Fork",
 "Стріли, випущені з третіх точок стрільби, повертаються до тебе": "Arrows fired from the third firing points Return to you",
 "Накладає стан В'янення на 2 с при влучанні цією зброєю": "Inflict Withered for 2 seconds on Hit with this Weapon",
-"Призвані воїни-скелети та солдати-скелети використовують цю зброю, якщо вона у твоїй основній руці": "Summoned Skeleton Warriors and Soldiers wield this Weapon while in your Main Hand",
+"Прикликані воїни-скелети та солдати-скелети використовують цю зброю, якщо вона у твоїй основній руці": "Summoned Skeleton Warriors and Soldiers wield this Weapon while in your Main Hand",
 "Закликані воїни-скелети та солдати завдають потрійної шкоди цією\nзброєю, якщо нещодавно завдано влучання цією зброєю": "Summoned Skeleton Warriors and Soldiers deal Triple Damage with this\nWeapon if you've Hit with this Weapon Recently",
 "Примарні лучники не прив'язані до тебе": "Mirage Archers are not attached to you",
 "Неможливо прикликати примарних лучників, перебуваючи поруч із власними примарними лучниками": "Cannot Summon Mirage Archers while near your Mirage Archers",
@@ -4949,7 +4962,7 @@
 "Не можеш адаптуватися до шкоди від блискавки": "Cannot Adapt to Lightning Damage",
 "Не можеш бути засліплений під дією Точності": "Cannot be Blinded while affected by Precision",
 "Не можеш бути засліплений, поки маєш повне Здоров'я": "Cannot be Blinded while on Full Life",
-"Тебе неможливо охолодити або заморозити, поки призвано крижаного голема": "You cannot be Chilled or Frozen while you have an Ice Golem Summoned",
+"Тебе неможливо охолодити або заморозити, поки прикликано крижаного голема": "You cannot be Chilled or Frozen while you have an Ice Golem Summoned",
 "Не можеш бути охолодженим або замороженим під час руху": "Cannot be Chilled or Frozen while moving",
 "Не можеш бути охолодженим, маючи максимальну кількість Зарядів шалу": "Cannot be Chilled while at maximum Frenzy Charges",
 "Не можеш бути охолодженим під час горіння": "Cannot be Chilled while Burning",
@@ -5312,7 +5325,7 @@
 "Стихійна шкода від влучань є щасливою, поки ти перебуваєш у стані шоку": "Elemental Damage with Hits is Lucky while you are Shocked",
 "Рейтинг ухилення також дає зменшення стихійної шкоди": "Evasion Rating also grants Elemental Damage reduction",
 "Стихійна шкода від твоїх влучань стримується найнижчим опором стихії ворога": "Elemental Damage from your Hits is Resisted by the enemy's lowest Elemental Resistance",
-"Максимальне здоров'я призваних стихійних големів подвоюється": "Maximum Life of Summoned Elemental Golems is Doubled",
+"Максимальне здоров'я прикликаних стихійних големів подвоюється": "Maximum Life of Summoned Elemental Golems is Doubled",
 "Завжди спричиняй обпікання, крихкість та виснаження влучаннями «Стихійним ударом» та Wild Strike": "Always inflict Scorch, Brittle and Sapped with Elemental Hit and Wild Strike Hits",
 "Призматичні уміння не можуть обирати холод": "Prismatic Skills cannot choose Cold",
 "Призматичні уміння не можуть обирати вогонь": "Prismatic Skills cannot choose Fire",
@@ -5415,7 +5428,7 @@
 "На опір вогню не впливають штрафи за зону": "Fire Resistance is unaffected by Area Penalties",
 "Модифікатори кількості снарядів не застосовуються до Fireball та Rolling Magma": "Modifiers to number of Projectiles do not apply to Fireball and Rolling Magma",
 "Fireball не може спричинити підпал": "Fireball cannot Ignite",
-"Перший призваний прислужник не має базового резервування духу": "First minion summoned have no base spirit reservation",
+"Перший прикликаний прислужник не має базового резервування духу": "First minion summoned have no base spirit reservation",
 "Риба гниє після вилову": "Fish Rot upon being Caught",
 "Можна використовувати приманки бестіарію в рибних місцях": "Can use Bestiary Lures at Fishing Holes",
 "Ти можеш виловити божественну рибу": "You can catch Divine Fish",
@@ -5556,7 +5569,7 @@
 "Твій ліміт проклять дорівнює твоїй максимальній кількості зарядів сили": "Your Curse Limit is equal to your maximum Power Charges",
 "У тебе є Кат": "You have Executioner",
 "Модифікатори тривалості підпалу на тобі застосовуються до всіх стихійних станів": "Modifiers to Ignite Duration on you apply to all Elemental Ailments",
-"Ти маєш Натиск, якщо нещодавно призвано тотем": "You have Onslaught if you've Summoned a Totem Recently",
+"Ти маєш Натиск, якщо нещодавно прикликано тотем": "You have Onslaught if you've Summoned a Totem Recently",
 "Одержимість Духом вепра": "Possessed by Spirit Of The Boar",
 "Неможливо бути оглушеним, якщо було оглушення під час дії ефекту": "Cannot be Stunned if you've been Stunned during Effect",
 "Ти маєш посилення святилища меншої жорстокості": "You have Lesser Brutal Shrine Buff",
@@ -5627,7 +5640,7 @@
 "Відкриває можливість розкриття креслення після завершення місії за контрактом на пограбування": "Discovers a Blueprint Reveal upon completion of a Heist Contract Mission",
 "Є могутнім бійцем і надає сильні Посилення союзникам": "Is a powerful Combatant and provides strong Buffs to Allies",
 "Резервація мани для умінь вісників завжди становить 45%": "Mana Reservation of Herald Skills is always 45%",
-"Призвані вартові використовують Удар хрестоносця": "Summoned Sentinels use Crusade Slam",
+"Прикликані вартові використовують Удар хрестоносця": "Summoned Sentinels use Crusade Slam",
 "Ти маєш імунітет до наврочень, якщо в правому слоті одягнено магічний перстень": "You are Hexproof if you have a Magic Ring in right slot",
 "Отримуй максимальне здоров'я та енергетичний щит як шкоду від вогню, коли пекельне полум'я досягає максимуму": "Take maximum Life and Energy Shield as Fire Damage when Infernal Flame reaches maximum",
 "Твої влучання не можуть бути ухилені засліпленими ворогами": "Your Hits can't be Evaded by Blinded Enemies",
@@ -5938,7 +5951,7 @@
 "Втрачаєш увесь попутний вітер при влучанні": "Lose all Tailwind when Hit",
 "Втрата 1 осквернителя при отриманні фізичної шкоди від влучання": "Lose 1 Defiler when you take Physical Damage from a Hit",
 "Втрачаєш поглинуту душу щосекунди, поки поруч немає унікального ворога": "Lose an Eaten Soul every second while no Unique Enemy is in your Presence",
-"Lunar Blessing залишається активним у формах ведмедя та виверни": "Lunar Blessing remains active in Bear and Wyvern Forms",
+"Lunar Blessing залишається активним у формах ведмедя та віверни": "Lunar Blessing remains active in Bear and Wyvern Forms",
 "Rolling Magma випускає додатковий снаряд": "Rolling Magma fires an additional Projectile",
 "Вороги, яким було повністю розбито броню, отримують скалічення": "Enemies you Fully Armour Break are Maimed",
 "Атаки завжди калічать при влучанні": "Attacks always Maim on Hit",
@@ -6083,7 +6096,7 @@
 "У зоні є додаткові хвилі оріатських зомбі": "Area contains additional waves of Oriathan Zombies",
 "У зоні є додаткові хвилі фантомів": "Area contains additional waves of Phantasms",
 "У зоні є додаткові хвилі Raging Spirits": "Area contains additional waves of Raging Spirits",
-"У зоні є додаткові хвилі кістяних роас": "Area contains additional waves of Bone Rhoas",
+"У зоні є додаткові хвилі кістяних роа": "Area contains additional waves of Bone Rhoas",
 "У зоні є додаткові хвилі пащ-руйнівників": "Area contains additional waves of Ravager Maws",
 "У зоні є додаткові хвилі зомбі": "Area contains additional waves of Zombies",
 "Унікальний бос скидає додатковий предмет валюти": "Unique Boss drops an additional Currency Item",
@@ -6289,7 +6302,7 @@
 "Гравці та їхні прислужники не можуть отримувати відбиту шкоду": "Players and their Minions cannot take Reflected Damage",
 "Коли гравці вбивають рідкісного монстра, вони отримують один із його модифікаторів на 20 с": "When Players Kill a Rare Monster they will gain 1 of its Modifiers for 20 seconds",
 "Гравці мають Натиск під час використання флаконів": "Players have Onslaught while using Flasks",
-"Гравці в зоні мають Зростальну жадібність": "Players in area have Mounting Greed",
+"Гравці в зоні мають Дедалі більшу жадібність": "Players in area have Mounting Greed",
 "Гравці мають ефект «Впритул»": "Players have Point Blank",
 "Гравці не можуть відновлювати здоров'я, ману або енергетичний щит": "Players cannot Regenerate Life, Mana or Energy Shield",
 "Зона дозволяє необмежену кількість відроджень": "Area allows unlimited Revivals",
@@ -6537,8 +6550,8 @@
 "Уміння випускають додатковий снаряд, якщо по тобі нещодавно було завдано влучання": "Skills fire an additional Projectile if you've been Hit Recently",
 "Уміння випускають додатковий снаряд, якщо нещодавно використано уміння переміщення": "Skills fire an additional Projectile if you've used a Movement Skill Recently",
 "Отримуй заряд витривалості кожні 4 с, поки стоїш на місці": "Gain an Endurance Charge every 4 seconds while Stationary",
-"Максимальна кількість призваних Raging Spirits — 3": "Maximum number of Summoned Raging Spirits is 3",
-"Максимальна кількість призваних фантомів — 3": "Maximum number of Summoned Phantasms is 3",
+"Максимальна кількість прикликаних Raging Spirits — 3": "Maximum number of Summoned Raging Spirits is 3",
+"Максимальна кількість прикликаних фантомів — 3": "Maximum number of Summoned Phantasms is 3",
 "Точність другої руки дорівнює точності основної руки під час використання меча": "Off Hand Accuracy is equal to Main Hand Accuracy while wielding a Sword",
 "Приношення не можуть отримати шкоду, якщо вони були створені нещодавно": "Offerings cannot be damaged if they have been created Recently",
 "Ефекти при вбивстві спрацьовують двічі": "On-Kill Effects happen twice",
@@ -6559,7 +6572,7 @@
 "Кількість монет Перандуса, що випадають у цій зоні, подвоюється": "Number of Perandus Coins dropped in this Area is Doubled",
 "Отримуй заряд витривалості щосекунди під час потоку": "Gain an Endurance Charge each second while Channelling",
 "Назавжди залякуй ворогів при блоці": "Permanently Intimidate enemies on Block",
-"Призвані фантоми оновлюють свою тривалість, коли вони влучають в унікального ворога": "Summoned Phantasms refresh their Duration when they Hit a Unique Enemy",
+"Прикликані фантоми оновлюють свою тривалість, коли вони влучають в унікального ворога": "Summoned Phantasms refresh their Duration when they Hit a Unique Enemy",
 "Фазовий біг не замінює посилення, коли ти використовуєш уміння": "Phase Run does not replace the Buff when you use a Skill",
 "Ти отримуєш Фазування, якщо нещодавно заблоковано удар": "You have Phasing if you have Blocked Recently",
 "Seismic Trap випускає додаткову хвилю": "Seismic Trap releases an additional Wave",
@@ -6616,9 +6629,9 @@
 "Лють, яку ти отримуєш, також надається союзникам у твоїй зоні присутності": "Rage you gain is also granted to Allies in your Presence",
 "Лють надає шкоду заклять замість шкоди атак": "Rage grants Spell damage instead of Attack damage",
 "Внутрішня втрата люті починається на 1 секунду пізніше": "Inherent Rage loss starts 1 second later",
-"Влучання призваних Raging Spirits завжди викликають підпал": "Summoned Raging Spirits' Hits always Ignite",
-"Призвані Raging Spirits оновлюють свою тривалість, коли вони завдають влучання унікальному ворогу": "Summoned Raging Spirits refresh their Duration when they Hit a Unique Enemy",
-"Призвані Raging Spirits оновлюють свою тривалість, коли вони вбивають підпаленого ворога": "Summoned Raging Spirits refresh their Duration when they Kill an Ignited Enemy",
+"Влучання прикликаних Raging Spirits завжди викликають підпал": "Summoned Raging Spirits' Hits always Ignite",
+"Прикликані Raging Spirits оновлюють свою тривалість, коли вони завдають влучання унікальному ворогу": "Summoned Raging Spirits refresh their Duration when they Hit a Unique Enemy",
+"Прикликані Raging Spirits оновлюють свою тривалість, коли вони вбивають підпаленого ворога": "Summoned Raging Spirits refresh their Duration when they Kill an Ignited Enemy",
 "Уміння зливи випускають додатковий снаряд": "Rain Skills fire an additional Projectile",
 "Raise Shield накладає Парируваний при влучанні": "Raise Shield inflicts Parried on Hit",
 "Raise Zombie не поглинає труп або заряд сили": "Raise Zombie does not Consume a Corpse or Power Charge",
@@ -6745,7 +6758,7 @@
 "Split Arrow випускає снаряди паралельно": "Split Arrow fires Projectiles in Parallel",
 "Твій енергетичний щит починається з нуля": "Your Energy Shield starts at zero",
 "Перезаряджання енергетичного щита починається, коли ти використовуєш флакон мани": "Energy Shield Recharge starts when you use a Mana Flask",
-"Клейма «Шторм» та «Армагеддон» можна прикріпити до твого призваного Жнеця": "Storm and Armageddon Brands can be attached to your Summoned Reaper",
+"Клейма «Шторм» та «Армагеддон» можна прикріпити до твого прикликаного Жнеця": "Storm and Armageddon Brands can be attached to your Summoned Reaper",
 "Грозовий спалах має 15% шанс створити додаткову сферу": "Storm Burst has a 15% chance to create an additional Orb",
 "Грозовий спалах випускає один додатковий снаряд": "Storm Burst fires an additional Projectile",
 "Storm Rain випускає додаткову стрілу": "Storm Rain fires an additional Arrow",
@@ -6840,7 +6853,7 @@
 "Отримати Нестабільність, коли тебе оглушено": "Gain Volatility when you are Stunned",
 "Volcanic Fissure випускає додатковий снаряд": "Volcanic Fissure fires an additional Projectile",
 "Vulnerability не має резервації, якщо застосована як Аура": "Vulnerability has no Reservation if Cast as an Aura",
-"Walking Calamity залишається активним у формах перевертня та виверни": "Walking Calamity remains active in Werewolf and Wyvern Forms",
+"Walking Calamity залишається активним у формах перевертня та віверни": "Walking Calamity remains active in Werewolf and Wyvern Forms",
 "Ти можеш пробити броню ворога до значення нижче 0": "You can Break Enemy Armour to below 0",
 "Бойові кличі викликають викриття вогню": "Warcries inflict Fire Exposure",
 "Бойові кличі не витрачають своє перезаряджання при використанні": "Warcries do not expend their Cooldown when used",
@@ -6932,7 +6945,7 @@
 "Виявлення слабкостей проти рідкісних і унікальних ворогів": "Reveal Weaknesses against Rare and Unique enemies",
 "Виявлення слабкостей проти рідкісних та унікальних ворогів": "Reveal Weaknesses against Rare and Unique enemies",
 "Поглинь душу, коли ти влучаєш у ворога з відкритою слабкістю": "Eat a Soul when you Hit an enemy with an Open Weakness",
-"Призвані големи агресивні": "Summoned Golems are Aggressive",
+"Прикликані големи агресивні": "Summoned Golems are Aggressive",
 "Прислужники агресивні": "Minions are Aggressive",
 "Влучання ближнім боєм вважаються вбивствами для Буйства\nБуйство": "Melee Hits count as Rampage Kills\nRampage",
 "Буйство": "Rampage",
@@ -7008,7 +7021,7 @@
 "Далекий постріл": "Far Shot",
 "Рішуча техніка": "Resolute Technique",
 "Ватажок зграї": "Packleader",
-"Призвані скелети мають Аватара вогню": "Summoned Skeletons have Avatar of Fire",
+"Прикликані скелети мають Аватара вогню": "Summoned Skeletons have Avatar of Fire",
 "Атаки мають витрати здоров'я замість мани": "Attacks Cost Life instead of Mana",
 "Ти маєш Багряний танець, якщо критично влучено нещодавно": "You have Crimson Dance if you have dealt a Critical Hit Recently",
 "Ти маєш Багряний танець, поки маєш Котяче скрадання": "You have Crimson Dance while you have Cat's Stealth",
@@ -7155,9 +7168,9 @@
 "До 1 Предвісника у твоїх мапах приєднуються підкріплення": "Up to 1 Harbinger in your Maps is joined by reinforcements",
 "25% шанс, що Глибини Безодні у зонах 78+ рівня міститимуть боса\n25% шанс, що яма Уламана біля боса мапи міститиме Королеву-інкубатора": "25% chance for Abyssal Depths in Level 78+ Areas to contain a Boss\n25% chance for an Ulaman pit near the Map Boss to have the Incubator Queen",
 "Скарби в Глибинах Безодні у твоїх мапах дають додаткові базові валютні предмети": "Hoards in Abyssal Depths in your Maps drop additional Basic Currency Items",
-"Безодні монстри вірні Аманаму": "Abyssal monsters are loyal to Amanamu",
-"Безодні монстри вірні Кургалу": "Abyssal monsters are loyal to Kurgal",
-"Безодні монстри вірні Уламану": "Abyssal monsters are loyal to Ulaman",
+"Монстри Безодні вірні Аманаму": "Abyssal monsters are loyal to Amanamu",
+"Монстри Безодні вірні Кургалу": "Abyssal monsters are loyal to Kurgal",
+"Монстри Безодні вірні Уламану": "Abyssal monsters are loyal to Ulaman",
 "Фракції Безодні тепер мають лише різні типи скринь:\n- Уламан може мати скрині з валютою\n- Кургал може мати скрині зі зброєю\n- Аманаму може мати скрині з бронею\n- Будь-яка фракція може мати базові скрині та скрині з прикрасами": "Abyssal Factions now only have different types of chests:\n- Ulaman may have Currency Chests\n- Kurgal may have Weapons Chests\n- Amanamu may have Armour Chests\n- Any Faction may have Basic and Jewellery Chests",
 "Великі скрині Безодні з ям Безодні замінено на скриню Безодні": "Large Abyssal Chests from Abyss Pits are instead an Abyssal Strongbox",
 "Безодні у твоїх мапах, що не ведуть до Глибин Безодні, ведуть до Стигійського шпиля": "Abysses in your Maps that do not lead to an Abyssal Depths lead to a Stygian Spire",
@@ -7201,7 +7214,7 @@
 "Чоботи можуть бути знайдені як виняткові предмети": "Boots may be found as Exceptional Items",
 "Босів Мап супроводжують охоронці": "Map Bosses are accompanied by Bodyguards",
 "Босів Мап супроводжує таємничий Вісник": "Map Bosses are accompanied by a mysterious Harbinger",
-"Зони з потужними босами мап містять Скверну": "Areas with Powerful Map Bosses contain Corruption",
+"Зони з потужними босами мап містять Осквернення": "Areas with Powerful Map Bosses contain Corruption",
 "Духи Азмері можуть опосісти босів мап": "Azmeri Spirits may Possess Map Bosses",
 "Фінальний бос мапи в кожній мапі випускає додатковий базовий предмет валюти": "Final Map Boss in each Map drops an additional Basic Currency Item",
 "Боси мап випускають додаткові осколки валюти": "Map Bosses drop additional Currency Shards",
@@ -7239,7 +7252,7 @@
 "Тул, Повзуча Лавина, на твоїх Мапах продубльований": "Tul, Creeping Avalanche in your Maps is Duplicated",
 "Уул-Нетол, Звільнена Плоть, на твоїх Мапах продубльований": "Uul-Netol, Unburdened Flesh in your Maps is Duplicated",
 "Ксоф, Темні Жари, на твоїх Мапах продубльований": "Xoph, Dark Embers in your Maps is Duplicated",
-"Скверна забруднює стародавню умовність": "Corruption contaminates an ancient contingency",
+"Осквернення забруднює стародавню умовність": "Corruption contaminates an ancient contingency",
 "Міста езомітів міст містять коло прикликання": "Ezomyte Cities contain a Summoning Circle",
 "Міста езомітів також вважаються зонами трав": "Ezomyte Cities are also considered Grass Areas",
 "Міста езомітів також вважаються зонами болот": "Ezomyte Cities are also considered Swamp Areas",
@@ -7892,7 +7905,7 @@
 "Отримуй заряд сили при витрачанні комбо з\nпідтримуваними уміннями": "Gain a Power Charge when expending Combo with\nSupported Skills",
 "Переваги від споживання зарядів для підтримуваного уміння подвоюються": "Benefits from consuming Charges for Supported Skill Skill are doubled",
 "Отримуй властивість монстра Безодні на 20 с, коли підтримувані уміння добивають ворога\nМаксимум 1 властивість монстра Безодні, отримана таким чином": "Gain an Abyssal Monster Modifier for 20 seconds when Supported Skills Cull an Enemy\nMaximum 1 Abyssal Monster Modifiers gained this way",
-"Отримай модифікатор безоднього монстра на 20 с, коли прислужник від підтримуваних умінь гине\nМаксимум 3 модифікатори безоднього монстра, отримані таким чином": "Gain an Abyssal Monster Modifier for 20 Seconds when a Minion from Supported Skills dies\nMaximum 3 Abyssal Monster Modifiers gained this way",
+"Отримай модифікатор монстра Безодні на 20 с, коли прислужник від підтримуваних умінь гине\nМаксимум 3 модифікатори монстра Безодні, отримані таким чином": "Gain an Abyssal Monster Modifier for 20 Seconds when a Minion from Supported Skills dies\nMaximum 3 Abyssal Monster Modifiers gained this way",
 "Отримай Вогняного архонта при підпалі ворога підтримуваними уміннями": "Gain Flame Archon on Igniting an Enemy with Supported Skills",
 "Підтримані уміння розгалужуються при влучанні в заморожених ворогів": "Supported Skills Fork when hitting Frozen Enemies",
 "Ближній бій від підтримуваних умінь зміцнює": "Melee Hits from Supported Skills Fortify",
@@ -7968,7 +7981,7 @@
 "Небезпеки, створені підтримуваними уміннями, не можуть бути активовані ворогами, якщо тільки вони не спрацьовують одразу після створення\nНебезпеки, створені підтримуваними уміннями, спрацьовують на\nзакінченні своєї тривалості": "Hazards created by Supported Skills cannot be triggered by enemies unless triggered immediately on creation\nHazards created by Supported Skills trigger at\nthe end of their duration",
 "Шкода від влучань підтримуваних умінь не\nзнімає осквернену кров": "Hit Damage from Supported Skills does not\nremove Corrupted Blood",
 "Влучання від підтримуваних умінь ігнорують опір вогню ворога": "Hits from Supported Skills ignore enemy Fire Resistance",
-"Кристали льоду, створені підтримуваними уміннями, можуть проштрикувати шкодою від холоду влучання, якби це була фізична шкода": "Ice Crystals created by Supported Skills can Impale with Cold Damage as though it was Physical",
+"Кристали льоду, створені підтримуваними уміннями, можуть проштрикувати холодною шкодою так, ніби вона фізична": "Ice Crystals created by Supported Skills can Impale with Cold Damage as though it was Physical",
 "Кристали льоду, створені підтримуваними уміннями, проштрикують при влучанні": "Ice Crystals created by Supported Skills Impale on Hit",
 "Підтримувані уміння проштрикують при влучанні": "Supported Skills Impale on Hit",
 "Підтримувані уміння надають нестабільність при критичному влучанні": "Supported Skills grant Volatility on Critical Hit",
@@ -8446,7 +8459,7 @@
 "на 40% більше шкоди від атаки, якщо рейтинг точності вищий за максимальне здоров'я\nНіколи не завдавай критичних влучань": "40% more Attack Damage if Accuracy Rating is higher than Maximum Life\nNever deal Critical Hits",
 "+100% броні застосовується до стихійної шкоди\nБроня не застосовується до фізичної шкоди\n-15% до всього максимального опору стихіям": "+100% of Armour applies to Elemental Damage\nArmour does not apply to Physical Damage\n-15% to all maximum Elemental Resistances",
 "На 3% більше шкоди від заклять за кожен заряд сили\nОтримуй заряди сили замість зарядів шалу": "3% more Spell Damage per Power Charge\nGain Power Charges instead of Frenzy Charges",
-"-1 до максимальної кількості призваних тотемів\nТи можеш мати додатковий знак, прикріплений до ворога": "-1 to maximum number of Summoned Totems\nYou can have an additional Brand Attached to an Enemy",
+"-1 до максимальної кількості прикликаних тотемів\nТи можеш мати додатковий знак, прикріплений до ворога": "-1 to maximum number of Summoned Totems\nYou can have an additional Brand Attached to an Enemy",
 "100% шанс захиститися 200% броні\nМаксимальне зменшення будь-якого типу шкоди становить 50%": "100% chance to Defend with 200% of Armour\nMaximum Damage Reduction for any Damage Type is 50%",
 "Неможливо викликати підпал, охолодження, заморожування або шок\nКритичні влучання викликають обпікання, крихкість і виснаження": "Cannot Ignite, Chill, Freeze or Shock\nCritical Hits inflict Scorch, Brittle and Sapped",
 "Неможливо використовувати шоломи\nТвій шанс критичного влучання є щасливим\nТвоя шкода від критичних влучань є щасливою\nШкода від критичних влучань ворогів проти тебе є щасливою": "Can't use Helmets\nYour Critical Hit Chance is Lucky\nYour Damage with Critical Hits is Lucky\nEnemies' Damage with Critical Hits against you is Lucky",
@@ -8456,7 +8469,7 @@
 "Ти можеш використовувати уміння гранат із будь-якою бойовою зброєю в основній руці\nУміння гранат вимагають витрати 10 зарядів флакона мани": "You can use Grenade Skills with any Main Hand Martial Weapon\nGrenade Skills require consuming 10 Mana Flask charges",
 "Снаряди випадковим чином роблять одне з наступного:\n• Розгалужуються додатковий раз\n• Б'ють ланцюгом додатковий раз\n• Б'ють ланцюгом від місцевості додатковий раз\n• Не можуть стикатися з цілями": "Projectiles do one of the following at random:\n• Fork an additional time\n• Chain an additional time\n• Chain from Terrain an additional time\n• Cannot collide with targets",
 "-25% до максимального шансу блокувати шкоду від атак\n-25% до максимального шансу блокувати шкоду від заклять\n+2% шансу блокувати шкоду від заклять за кожен 1% надлишкового шансу блокувати шкоду від атак": "-25% to maximum Chance to Block Attack Damage\n-25% to maximum Chance to Block Spell Damage\n+2% Chance to Block Spell Damage for each 1% Overcapped Chance to Block Attack Damage",
-"+10% до всього опору стихіям та максимального опору стихіям, поки діє уміння захисту, що не є умінням Ваал\n20% додаткового зменшення фізичної шкоди, поки діє уміння захисту, що не є умінням Ваал\nна 20% більше отриманої шкоди, якщо посилення, що не є Охороною Ваала, було втрачено нещодавно": "+10% to all Elemental Resistances and maximum Elemental Resistances while affected by a Non-Vaal Guard Skill\n20% additional Physical Damage Reduction while affected by a Non-Vaal Guard Skill\n20% more Damage taken if a Non-Vaal Guard Buff was lost Recently",
+"+10% до всього опору стихіям та максимального опору стихіям, поки діє уміння захисту, що не є умінням Ваал\n20% додаткового зменшення фізичної шкоди, поки діє уміння захисту, що не є умінням Ваал\nна 20% більше отриманої шкоди, якщо посилення, що не є Охороною ваалів, було втрачено нещодавно": "+10% to all Elemental Resistances and maximum Elemental Resistances while affected by a Non-Vaal Guard Skill\n20% additional Physical Damage Reduction while affected by a Non-Vaal Guard Skill\n20% more Damage taken if a Non-Vaal Guard Buff was lost Recently",
 "Закляття бурі й рослин:\n• завдають на 50% більше шкоди\n• мають на 50% менші витрати\n• мають на 75% меншу тривалість": "Storm and Plant Spells:\n• deal 50% more damage\n• cost 50% less\n• have 75% less duration",
 "''Еша''": "''of Esh''",
 "''Уул-Нетола''": "''Uul-Netol`s''",
@@ -8653,7 +8666,7 @@
 "Неможливо накласти стихійні стани": "Cannot inflict Elemental Ailments",
 "Витрачай здоров'я замість мани для ефектів цього уміння": "Spend Life instead of Mana for effects of this Skill",
 "Це закляття отримує інтенсивність, коли ти його застосовуєш": "This Spell gains Intensity when you Cast it",
-"Тотеми, призвані цим умінням, не можуть ухилятися": "Totems Summoned by this Skill cannot Evade",
+"Тотеми, прикликані цим умінням, не можуть ухилятися": "Totems Summoned by this Skill cannot Evade",
 "Засліплення ворогів при влучанні": "Blind enemies on Hit",
 "Використовує твоє здоров'я, якщо прислужників немає в радіусі дії": "Uses your life if no Minion in range",
 "Уміння ближнього бою завдають сплескової шкоди цілям навколо": "Melee Strike Skills deal Splash Damage to surrounding targets",
@@ -8728,7 +8741,7 @@
 "Поглинає Шок при Влучанні": "Consume Shock on Hit",
 "Не завдає шкоди хаосу": "Deals no Chaos Damage",
 "Накладає вогняне Викриття при Влучанні": "Inflict Fire Exposure on Hit",
-"Максимум 1 призваного Фантома": "Maximum 1 Summoned Phantasm",
+"Максимум 1 прикликаного Фантома": "Maximum 1 Summoned Phantasm",
 "Не може бити ланцюгом": "Cannot Chain",
 "Накладає парируваний при влучанні": "Inflicts Parried on Hit",
 "Не витрачає перезарядку при використанні": "Does not expend Cooldown when used",
@@ -8896,13 +8909,13 @@
 "Випускає стрілу-заряд у повітря\nСнаряди вилітають з місця приземлення стріли-заряду": "Fires a Payload Arrow into the air\nProjectiles Fire from where the Payload Arrow lands",
 "Також створює освячену землю навколо тебе": "Also create Consecrated Ground around you",
 "Можна виконати двічі поспіль": "Can be performed twice in succession",
-"Поглинає один заряд перезарядження за кожну призвану статую": "Consumes one Cooldown Use per Statue Summoned",
+"Поглинає один заряд перезарядження за кожну прикликану статую": "Consumes one Cooldown Use per Statue Summoned",
 "Руни можна покращити один раз": "Runes can be improved once",
 "Диски влучають раз на секунду": "Disks Hit once per second",
 "Поділити заряди з союзниками, що перебувають поруч": "Share Charges with Allies in your Presence",
 "Смертельні удари розбивають ворогів, наче вони заморожені": "Killing Blows Shatter enemies as though Frozen",
 "Кільце завжди викликає шок": "Ring always Shocks",
-"Можна прикріпити до твого призваного Жнеця": "Can be attached to your Summoned Reaper",
+"Можна прикріпити до твого прикликаного Жнеця": "Can be attached to your Summoned Reaper",
 "Розсіює жмут шипів, коли ти ухиляєшся або використовуєш уміння переміщення": "Scatters a burst of caltrops when you dodge or use a Travel Skill",
 "Неможливо отримати Лють під час використання цього уміння": "Cannot gain Rage while using this Skill",
 "Надає невловимість при використанні": "Grants Elusive when Used",
@@ -9221,7 +9234,7 @@
 "Активує виверження клинка за кожні 2,5 кв. м\nобласті удару об землю, до 5 клинків": "Triggers a Blade eruption per 2.5 square metres of\nSlam area, up to 5 Blades",
 "Колапс завдає шкоди ближнього бою": "Collapse deals Melee damage",
 "Накладає В'янення на ворогів у твоїй Присутності щосекунди": "Withers enemies in your Presence every second",
-"Безодні монстри на мапі мають збільшену складність і нагороду за кожну закриту яму": "Abyssal Monsters in Map have increased Difficulty and Reward for each closed Pit",
+"Монстри Безодні на мапі мають збільшену складність і нагороду за кожну закриту яму": "Abyssal Monsters in Map have increased Difficulty and Reward for each closed Pit",
 "Ями Безодні на мапі вдвічі частіше мають нагороди": "Abyss Pits in Map are twice as likely to have Rewards",
 "Ями Безодні на мапі завжди мають нагороди": "Abyss Pits in Map always have Rewards",
 "Мапа містить додаткову безодню": "Map contains an additional Abyss",
@@ -9276,6 +9289,41 @@
 "Споганений префікс": "Desecrated Prefix",
 "Споганений суфікс": "Desecrated Suffix",
 "Ти не можеш використовувати цей предмет. Його характеристики будуть ігноруватися": "You cannot use this item. Its stats will be ignored",
+"60% збільшення глобального шансу критичного влучання, якщо нещодавно призвано тотем": "60% increased Global Critical Hit Chance if you've Summoned a Totem Recently",
+"Призвані големи імунні до стихійної шкоди": "Summoned Golems are Immune to Elemental Damage",
+"Призвані воїни-скелети та солдати-скелети використовують цю зброю, якщо вона у твоїй основній руці": "Summoned Skeleton Warriors and Soldiers wield this Weapon while in your Main Hand",
+"Тебе неможливо охолодити або заморозити, поки призвано крижаного голема": "You cannot be Chilled or Frozen while you have an Ice Golem Summoned",
+"Максимальне здоров'я призваних стихійних големів подвоюється": "Maximum Life of Summoned Elemental Golems is Doubled",
+"Перший призваний прислужник не має базового резервування духу": "First minion summoned have no base spirit reservation",
+"Ти маєш Натиск, якщо нещодавно призвано тотем": "You have Onslaught if you've Summoned a Totem Recently",
+"Призвані вартові використовують Удар хрестоносця": "Summoned Sentinels use Crusade Slam",
+"Lunar Blessing залишається активним у формах ведмедя та виверни": "Lunar Blessing remains active in Bear and Wyvern Forms",
+"У зоні є додаткові хвилі кістяних роас": "Area contains additional waves of Bone Rhoas",
+"Гравці в зоні мають Зростальну жадібність": "Players in area have Mounting Greed",
+"Максимальна кількість призваних Raging Spirits — 3": "Maximum number of Summoned Raging Spirits is 3",
+"Максимальна кількість призваних фантомів — 3": "Maximum number of Summoned Phantasms is 3",
+"Призвані фантоми оновлюють свою тривалість, коли вони влучають в унікального ворога": "Summoned Phantasms refresh their Duration when they Hit a Unique Enemy",
+"Влучання призваних Raging Spirits завжди викликають підпал": "Summoned Raging Spirits' Hits always Ignite",
+"Призвані Raging Spirits оновлюють свою тривалість, коли вони завдають влучання унікальному ворогу": "Summoned Raging Spirits refresh their Duration when they Hit a Unique Enemy",
+"Призвані Raging Spirits оновлюють свою тривалість, коли вони вбивають підпаленого ворога": "Summoned Raging Spirits refresh their Duration when they Kill an Ignited Enemy",
+"Клейма «Шторм» та «Армагеддон» можна прикріпити до твого призваного Жнеця": "Storm and Armageddon Brands can be attached to your Summoned Reaper",
+"Walking Calamity залишається активним у формах перевертня та виверни": "Walking Calamity remains active in Werewolf and Wyvern Forms",
+"Призвані големи агресивні": "Summoned Golems are Aggressive",
+"Призвані скелети мають Аватара вогню": "Summoned Skeletons have Avatar of Fire",
+"Безодні монстри вірні Аманаму": "Abyssal monsters are loyal to Amanamu",
+"Безодні монстри вірні Кургалу": "Abyssal monsters are loyal to Kurgal",
+"Безодні монстри вірні Уламану": "Abyssal monsters are loyal to Ulaman",
+"Зони з потужними босами мап містять Скверну": "Areas with Powerful Map Bosses contain Corruption",
+"Скверна забруднює стародавню умовність": "Corruption contaminates an ancient contingency",
+"Отримай модифікатор безоднього монстра на 20 с, коли прислужник від підтримуваних умінь гине\nМаксимум 3 модифікатори безоднього монстра, отримані таким чином": "Gain an Abyssal Monster Modifier for 20 Seconds when a Minion from Supported Skills dies\nMaximum 3 Abyssal Monster Modifiers gained this way",
+"Кристали льоду, створені підтримуваними уміннями, можуть проштрикувати шкодою від холоду влучання, якби це була фізична шкода": "Ice Crystals created by Supported Skills can Impale with Cold Damage as though it was Physical",
+"-1 до максимальної кількості призваних тотемів\nТи можеш мати додатковий знак, прикріплений до ворога": "-1 to maximum number of Summoned Totems\nYou can have an additional Brand Attached to an Enemy",
+"+10% до всього опору стихіям та максимального опору стихіям, поки діє уміння захисту, що не є умінням Ваал\n20% додаткового зменшення фізичної шкоди, поки діє уміння захисту, що не є умінням Ваал\nна 20% більше отриманої шкоди, якщо посилення, що не є Охороною Ваала, було втрачено нещодавно": "+10% to all Elemental Resistances and maximum Elemental Resistances while affected by a Non-Vaal Guard Skill\n20% additional Physical Damage Reduction while affected by a Non-Vaal Guard Skill\n20% more Damage taken if a Non-Vaal Guard Buff was lost Recently",
+"Тотеми, призвані цим умінням, не можуть ухилятися": "Totems Summoned by this Skill cannot Evade",
+"Максимум 1 призваного Фантома": "Maximum 1 Summoned Phantasm",
+"Поглинає один заряд перезарядження за кожну призвану статую": "Consumes one Cooldown Use per Statue Summoned",
+"Можна прикріпити до твого призваного Жнеця": "Can be attached to your Summoned Reaper",
+"Безодні монстри на мапі мають збільшену складність і нагороду за кожну закриту яму": "Abyssal Monsters in Map have increased Difficulty and Reward for each closed Pit",
 "Значення власних модифікаторів подвоюються": "Implicit Modifier magnitudes are doubled",
 "Значення власних модифікаторів потроєно": "Implicit Modifier magnitudes are tripled",
 "Вставлені спрацьовані уміння завдають подвійну шкоду": "Socketed Triggered Skills deal Double Damage",
@@ -9849,12 +9897,20 @@
 "en": "{0}% reduced Movement Speed while area is not in Lockdown\nPlayers have {0}% reduced Movement Speed while area is not in Lockdown"
 },
 {
+"uk": "Максимум {0} прикликаних примар-стрільців\nПризиває {0} примар-стрільців, які використовують це уміння\nПримари-стрільці стріляють у твою ціль, коли ти використовуєш Ice Shot",
+"en": "Maximum {0} Summoned Mirage Sharpshooters\nSummons {0} Mirage Sharpshooters which use this Skill\nMirage Sharpshooters fire at your target when you use Ice Shot"
+},
+{
 "uk": "{0}% шанс при вбивстві обпаленого ворога підпалити кожного навколишнього\nворога на 4 с, завдаючи 8% від максимального здоров'я вбитого ворога як шкоди від вогню за секунду",
 "en": "{0}% chance when you Kill a Scorched Enemy to Burn Each surrounding\nEnemy for 4 seconds, dealing 8% of the Killed Enemy's maximum Life as Fire Damage per second"
 },
 {
 "uk": "Уміння вітру, які можуть бути посилені стихійними поверхнями землі, мають:\n{0}% шанс вважатися посиленими шоковою землею,\n{1}% шанс вважатися посиленими охолодженою землею",
 "en": "Wind Skills which can be boosted by Elemental Ground Surfaces have:\n{0}% chance to count as being boosted by Shocked Ground,\n{1}% chance to count as being boosted by Chilled Ground"
+},
+{
+"uk": "Максимум {0} прикликаних примар-стрільців\nПризиває {0} примару-стрільця, який використовує це уміння\nПримари-стрільці стріляють у твою ціль, коли ти використовуєш Ice Shot",
+"en": "Maximum {0} Summoned Mirage Sharpshooter\nSummons {0} Mirage Sharpshooter which uses this Skill\nMirage Sharpshooters fire at your target when you use Ice Shot"
 },
 {
 "uk": "{0}% шкоди від влучань поглинається посиленням перед твоїм здоров'ям або енергетичним щитом\nПосилення може отримати шкоду в розмірі {1}% від твоєї броні, але не більше {2}",
@@ -9886,12 +9942,12 @@
 "en": "Next Area will contain 3 additional Magic Packs which\nhave {0}% increased Attack, Cast and Movement Speed, and drop {1}% more Items"
 },
 {
-"uk": "Максимум {0} призваних примар-стрільців\nПризиває {0} примару-стрільця, який використовує це уміння\nПримари-стрільці стріляють у твою ціль, коли ти використовуєш Ice Shot",
-"en": "Maximum {0} Summoned Mirage Sharpshooter\nSummons {0} Mirage Sharpshooter which uses this Skill\nMirage Sharpshooters fire at your target when you use Ice Shot"
-},
-{
 "uk": "Посилення робить так, що збільшення та зменшення шкоди заклять також застосовуються до атак у розмірі {0}% від їхнього значення за кожні 5 одиниць сили, максимум до 150%",
 "en": "Buff makes Increases and Reductions to Spell Damage also apply to Attacks at {0}% of their value per 5 power, up to a maximum of 150%"
+},
+{
+"uk": "Максимум {0} призваних примар-стрільців\nПризиває {0} примару-стрільця, який використовує це уміння\nПримари-стрільці стріляють у твою ціль, коли ти використовуєш Ice Shot",
+"en": "Maximum {0} Summoned Mirage Sharpshooter\nSummons {0} Mirage Sharpshooter which uses this Skill\nMirage Sharpshooters fire at your target when you use Ice Shot"
 },
 {
 "uk": "Наступна зона міститиме 3 додаткові магічні групи ворогів, які\nмають {0}% збільшення швидкості атаки, застосування заклинань і пересування, а також {1}% більше предметів",
@@ -9997,6 +10053,10 @@
 {
 "uk": "Випадково зустріті майстри у твоїх мапах мають {0}% збільшення шансу бути Альвою\nМісії майстрів після завершення твоїх мап мають {0}% збільшення шансу бути Альвою",
 "en": "Randomly encountered Masters in your Maps have {0}% increased chance to be Alva\nMaster Missions from completing your Maps have {0}% increased chance to be Alva"
+},
+{
+"uk": "{0}% шанс отримати модифікатор монстра Безодні на 20 с, коли прислужник від підтримуваних умінь гине\nМаксимум 3 модифікатори монстра Безодні, отримані таким чином",
+"en": "{0}% chance to gain an Abyssal Monster Modifier for 20 seconds when a Minion from Supported Skills dies\nMaximum 3 Abyssal Monster Modifiers gained this way"
 },
 {
 "uk": "{0}% шкоди, яку ти або союзники в зоні отримуєте від влучань ворогів у зоні, віднімається від здоров'я крижаного щита перед твоїм здоров'ям або енергетичним щитом",
@@ -11643,6 +11703,10 @@
 "en": "Enemies your Undead Minions Critically Hit have {0}% reduced Life Regeneration Rate for 4 seconds"
 },
 {
+"uk": "{0} до максимальної кількості прикликаних големів, якщо у тебе є 3 примордіальні предмети, вставлені в гнізда або екіпіровані",
+"en": "{0} to maximum number of Summoned Golems if you have 3 Primordial Items Socketed or Equipped"
+},
+{
 "uk": "{0}% шансу, що боси аномальної мапи випустять додатковий камінь підтримки родоводу, який можна знайти в іншій аномальній мапі",
 "en": "{0}% chance Anomaly Map Bosses drop an extra Lineage Support found in a different Anomaly Map"
 },
@@ -11779,10 +11843,6 @@
 "en": "Minions take Chaos Damage equal to {0}% of their maximum Life over one second when Created"
 },
 {
-"uk": "{0} до максимальної кількості призваних големів, якщо у тебе є 3 примордіальні предмети, вставлені в гнізда або екіпіровані",
-"en": "{0} to maximum number of Summoned Golems if you have 3 Primordial Items Socketed or Equipped"
-},
-{
 "uk": "Вороги назавжди отримують {0}% збільшення шкоди за кожну секунду, протягом якої вони були охолоджені тобою, максимум до 10%",
 "en": "Enemies permanently take {0}% increased Damage for each second they've ever been Chilled by you, up to a maximum of 10%"
 },
@@ -11845,6 +11905,10 @@
 {
 "uk": "Шкода від хаосу, отримана пов'язаною ціллю, змушує інші пов'язані цілі втрачати здоров'я в розмірі {0}% від отриманої шкоди",
 "en": "Chaos damage taken by a linked target causes other linked targets to lose Life equal to {0}% of damage taken"
+},
+{
+"uk": "{0} до максимальної кількості призваних големів, якщо у тебе є 3 примордіальні предмети, вставлені в гнізда або екіпіровані",
+"en": "{0} to maximum number of Summoned Golems if you have 3 Primordial Items Socketed or Equipped"
 },
 {
 "uk": "{0}% зменшення швидкості відновлення здоров'я та енергетичного щита, якщо ти нещодавно перестав отримувати періодичну шкоду",
@@ -12661,6 +12725,10 @@
 "en": "Bleeding Enemies you Kill Explode, dealing {0}% of\ntheir Maximum Life as Physical Damage"
 },
 {
+"uk": "{0} до максимальної кількості прикликаних тотемів, якщо ти або твої тотеми здійснили вбивство протягом останніх 8 с",
+"en": "{0} to maximum number of Summoned Totems if you or your Totems have Killed in the past 8 seconds"
+},
+{
 "uk": "Модифікатори кількості предметів впливають на кількість нагород, що випадають із боса, на {0}% від їхнього значення",
 "en": "Modifiers to Item Quantity affect the amount of rewards dropped by the boss by {0}% of their value"
 },
@@ -12890,10 +12958,6 @@
 "en": "With at least 40 Intelligence in Radius, Fireball Projectiles gain Radius as they travel farther, up to {0} Radius"
 },
 {
-"uk": "{0} до максимальної кількості призваних тотемів, якщо ти або твої тотеми здійснили вбивство протягом останніх 8 с",
-"en": "{0} to maximum number of Summoned Totems if you or your Totems have Killed in the past 8 seconds"
-},
-{
 "uk": "{0}% шанс того, що замість отримання одного крабового бар'єра ти отримаєш\nмаксимальну кількість крабових бар'єрів",
 "en": "{0}% chance that if you would gain a Crab Barrier, you instead gain up to\nyour maximum number of Crab Barriers"
 },
@@ -12940,6 +13004,10 @@
 {
 "uk": "{0}% до шансу критичного влучання з другорядної руки за кожні 10 одиниць максимального енергетичного щита на щиті",
 "en": "{0}% to Off Hand Critical Hit Chance per 10 Maximum Energy Shield on Shield"
+},
+{
+"uk": "Прикликані Raging Spirits мають {0}% шанс оновити свою тривалість, коли вони завдають влучання унікальному ворогу",
+"en": "Summoned Raging Spirits have {0}% chance to refresh their Duration when they Hit a Unique Enemy"
 },
 {
 "uk": "Збільшення та зменшення швидкості чарування застосовуються до швидкості атаки у розмірі {0}% від їхнього значення",
@@ -13032,6 +13100,10 @@
 {
 "uk": "Вороги в твоїй присутності отримують {0}% від твого максимального здоров'я у вигляді оскверненої крові на секунду",
 "en": "Enemies in your Presence gain {0}% of your maximum Life as Corrupted Blood per second"
+},
+{
+"uk": "{0} до максимальної кількості призваних тотемів, якщо ти або твої тотеми здійснили вбивство протягом останніх 8 с",
+"en": "{0} to maximum number of Summoned Totems if you or your Totems have Killed in the past 8 seconds"
 },
 {
 "uk": "Уміння, що не є потоковими, завдають на {0}% більше шкоди від заклять за кожні 100 одиниць максимального здоров'я",
@@ -13271,10 +13343,6 @@
 "en": "Quarterstaff Skills that consume Power Charges count as consuming {0} additional Power Charges"
 },
 {
-"uk": "Призвані Raging Spirits мають {0}% шанс оновити свою тривалість, коли вони завдають влучання унікальному ворогу",
-"en": "Summoned Raging Spirits have {0}% chance to refresh their Duration when they Hit a Unique Enemy"
-},
-{
 "uk": "Пожертвуй {0}% від максимального здоров'я, щоб отримати половину цієї кількості рунічного захисту під час атаки",
 "en": "Sacrifice {0}% of maximum Life to gain half that much Runic Ward when you Attack"
 },
@@ -13361,6 +13429,10 @@
 {
 "uk": "{0}% більше накопичення електризації за кожен 1% порогу стану ворога, завданого відповідним підпалом за секунду",
 "en": "{0}% more Electrocute Buildup for each 1% of enemy's Ailment Threshold dealt by the affected Ignite per second"
+},
+{
+"uk": "Призвані Raging Spirits мають {0}% шанс оновити свою тривалість, коли вони завдають влучання унікальному ворогу",
+"en": "Summoned Raging Spirits have {0}% chance to refresh their Duration when they Hit a Unique Enemy"
 },
 {
 "uk": "{0}% зменшення швидкості атаки, застосування заклять та пересування, якщо ти нещодавно отримав нищівне влучання",
@@ -15607,8 +15679,16 @@
 "en": "Ancestral Blademaster Totem grants {0}% of Physical Damage as Extra Fire Damage while Active"
 },
 {
+"uk": "Атаки, що використовуються тотемами, мають {0}% збільшення швидкості атаки за кожен прикликаний тотем",
+"en": "Attacks used by Totems have {0}% increased Attack Speed per Summoned Totem"
+},
+{
 "uk": "{0}% шанс, що замість отримання зарядів витривалості ти отримаєш їх до максимуму зарядів витривалості",
 "en": "{0}% chance that if you would gain Endurance Charges, you instead gain up to maximum Endurance Charges"
+},
+{
+"uk": "{0}% збільшення швидкості атаки облогових та осколкових баліст за кожен максимально прикликаний тотем",
+"en": "{0}% increased Siege and Shrapnel Ballista attack speed per maximum Summoned Totem"
 },
 {
 "uk": "Снаряди від атак мають {0}% шансу викликати кровотечу при влучанні, поки\nу тебе є звірячий прислужник",
@@ -15918,6 +15998,14 @@
 {
 "uk": "{0} до максимальної мани за кожні 10 одиниць Спритності на нерозподілених пасивних вміннях у радіусі",
 "en": "{0} to Maximum Mana per 10 Dexterity on Unallocated Passives in Radius"
+},
+{
+"uk": "Атаки, що використовуються тотемами, мають {0}% зменшення швидкості атаки за кожен прикликаний тотем",
+"en": "Attacks used by Totems have {0}% reduced Attack Speed per Summoned Totem"
+},
+{
+"uk": "{0}% зменшення швидкості атаки облогових та осколкових баліст за кожен максимально прикликаний тотем",
+"en": "{0}% reduced Siege and Shrapnel Ballista attack speed per maximum Summoned Totem"
 },
 {
 "uk": "Снаряди від атак мають {0}% шансу викликати отруєння при влучанні, поки\nу тебе є звірячий прислужник",
@@ -16284,14 +16372,6 @@
 "en": "Fire Damage is increased by 1% per {0} Intelligence from Allocated Passives in Radius"
 },
 {
-"uk": "Атаки, що використовуються тотемами, мають {0}% збільшення швидкості атаки за кожен призваний тотем",
-"en": "Attacks used by Totems have {0}% increased Attack Speed per Summoned Totem"
-},
-{
-"uk": "{0}% збільшення швидкості атаки облогових та осколкових баліст за кожен максимально призваний тотем",
-"en": "{0}% increased Siege and Shrapnel Ballista attack speed per maximum Summoned Totem"
-},
-{
 "uk": "Критичні влучання цією зброєю накладають Осквернену кров при\nвлучанні силою {0}% від завданої шкоди",
 "en": "Critical Hits with this weapon inflicts Corrupted Blood on\nHit equal to {0}% of Damage Dealt"
 },
@@ -16400,6 +16480,10 @@
 "en": "Successfully Parrying a Projectile Hit grants {0}% increased Damage to your next Melee Attack"
 },
 {
+"uk": "Прикликані фантоми мають {0}% шанс оновити свою тривалість, коли вони влучають в унікального ворога",
+"en": "Summoned Phantasms have {0}% chance to refresh their Duration when they Hit a Unique Enemy"
+},
+{
 "uk": "Отруєння, які ти завдаєш під час дії будь-якого флакона, мають {0}% шанс мати на 100% більше ефекту",
 "en": "Poisons you inflict during any Flask Effect have {0}% chance to have 100% more Effect"
 },
@@ -16422,6 +16506,10 @@
 {
 "uk": "Вороги, прокляті тобою, отримують зменшену на {0}% шкоду, якщо закінчилося 75% тривалості прокляття",
 "en": "Enemies Cursed by you take {0}% reduced Damage if 75% of Curse Duration expired"
+},
+{
+"uk": "Ти та твої тотеми відновлюєте {0}% від максимального здоров'я за секунду за кожен прикликаний тотем",
+"en": "You and your Totems Regenerate {0}% of maximum Life per second for each Summoned Totem"
 },
 {
 "uk": "{0}% шанс перевищення, що уміння удару об землю, які ти використовуєш особисто, спричинять післяшок",
@@ -16577,6 +16665,14 @@
 "en": "Pustules have maximum bonus to damage and radius after taking {0} total damage from Poison"
 },
 {
+"uk": "Атаки, що використовуються тотемами, мають {0}% збільшення швидкості атаки за кожен призваний тотем",
+"en": "Attacks used by Totems have {0}% increased Attack Speed per Summoned Totem"
+},
+{
+"uk": "{0}% збільшення швидкості атаки облогових та осколкових баліст за кожен максимально призваний тотем",
+"en": "{0}% increased Siege and Shrapnel Ballista attack speed per maximum Summoned Totem"
+},
+{
 "uk": "Прислужники завдають на {0}% збільшення шкоди, якщо ти нещодавно використовував уміння прислужників",
 "en": "Minions deal {0}% increased Damage if you've used a Minion Skill Recently"
 },
@@ -16659,14 +16755,6 @@
 {
 "uk": "Ти та найближчі союзники отримуєте від {0} до {1} додаткової холодної шкоди за кожне зелене гніздо",
 "en": "You and Nearby Allies have {0} to {1} added Cold Damage per Green Socket"
-},
-{
-"uk": "Атаки, що використовуються тотемами, мають {0}% зменшення швидкості атаки за кожен призваний тотем",
-"en": "Attacks used by Totems have {0}% reduced Attack Speed per Summoned Totem"
-},
-{
-"uk": "{0}% зменшення швидкості атаки облогових та осколкових баліст за кожен максимально призваний тотем",
-"en": "{0}% reduced Siege and Shrapnel Ballista attack speed per maximum Summoned Totem"
 },
 {
 "uk": "Залишає палаючу землю під час пересування, що завдає {0} шкоди від вогню на секунду протягом {1} с",
@@ -16817,6 +16905,10 @@
 "en": "{0}% increased Minion Damage per different Command Skill used in the past 15 seconds"
 },
 {
+"uk": "Прикликані Raging Spirits щосекунди отримують {0}% від свого максимального здоров'я як шкоду хаосу",
+"en": "Summoned Raging Spirits take {0}% of their Maximum Life per second as Chaos Damage"
+},
+{
 "uk": "{0}% збільшення швидкості пересування, якщо всі споряджені предмети броні надають рейтинг ухилення",
 "en": "{0}% increased Movement Speed if all Equipped Armour Items grant Evasion Rating"
 },
@@ -16883,10 +16975,6 @@
 {
 "uk": "{0}% зменшення рідкості предметів, що випадають із магічних монстрів, за кожен модифікатор монстра",
 "en": "{0}% reduced Rarity of Items Dropped by Magic Monsters per Monster Modifier"
-},
-{
-"uk": "Таблички Безодні також дають {0}% збільшення рідкості предметів, що випадають із безодніх монстрів",
-"en": "Abyss Tablets also provide {0}% increased Rarity of Items Dropped by Abyssal Monsters"
 },
 {
 "uk": "Таблички Храму також дають {0}% збільшення рідкості предметів, що випадають із монстрів маяка Ваал",
@@ -17040,6 +17128,18 @@
 {
 "uk": "Нестабільні розломи на мапі потребують {0} додаткових секунд для закриття після заповнення таймера",
 "en": "Unstable Breaches in Map take {0} additional seconds to collapse after timer is filled"
+},
+{
+"uk": "Атаки, що використовуються тотемами, мають {0}% зменшення швидкості атаки за кожен призваний тотем",
+"en": "Attacks used by Totems have {0}% reduced Attack Speed per Summoned Totem"
+},
+{
+"uk": "{0}% зменшення швидкості атаки облогових та осколкових баліст за кожен максимально призваний тотем",
+"en": "{0}% reduced Siege and Shrapnel Ballista attack speed per maximum Summoned Totem"
+},
+{
+"uk": "Таблички Безодні також дають {0}% збільшення рідкості предметів, що випадають із безодніх монстрів",
+"en": "Abyss Tablets also provide {0}% increased Rarity of Items Dropped by Abyssal Monsters"
 },
 {
 "uk": "Прислужники завдають на {0}% зменшеної шкоди, якщо ти нещодавно використовував уміння прислужників",
@@ -17234,10 +17334,6 @@
 "en": "Modifiers to Fire Resistance also grant Cold and Lightning Resistance at {0}% of their value"
 },
 {
-"uk": "Призвані фантоми мають {0}% шанс оновити свою тривалість, коли вони влучають в унікального ворога",
-"en": "Summoned Phantasms have {0}% chance to refresh their Duration when they Hit a Unique Enemy"
-},
-{
 "uk": "{0}% шанс накласти прокляття у вигляді випадкового наврочення на непроклятих ворогів при влучанні",
 "en": "{0}% chance to Curse non-Cursed Enemies with a random Hex on Hit"
 },
@@ -17260,10 +17356,6 @@
 {
 "uk": "Ти та союзники у твоїй зоні присутності маєте {0}% зменшення швидкості відновлення перезаряджання",
 "en": "You and Allies in your Presence have {0}% reduced Cooldown Recovery Rate"
-},
-{
-"uk": "Ти та твої тотеми відновлюєте {0}% від максимального здоров'я за секунду за кожен призваний тотем",
-"en": "You and your Totems Regenerate {0}% of maximum Life per second for each Summoned Totem"
 },
 {
 "uk": "Уміння удару об землю, які ти використовуєш особисто, мають {0}% збільшення області дії післяшоку",
@@ -17314,8 +17406,8 @@
 "en": "Heist Contracts found in your Maps are {0}% less likely to target Precious Targets"
 },
 {
-"uk": "Таблички Безодні також дають {0}% зменшення рідкості предметів, що випадають із безодніх монстрів",
-"en": "Abyss Tablets also provide {0}% reduced Rarity of Items Dropped by Abyssal Monsters"
+"uk": "Таблички Безодні також дають {0}% збільшення рідкості предметів, що випадають із монстрів Безодні",
+"en": "Abyss Tablets also provide {0}% increased Rarity of Items Dropped by Abyssal Monsters"
 },
 {
 "uk": "Таблички Розлому також дають {0}% збільшення рідкості предметів, що випадають із монстрів Розлому",
@@ -17432,6 +17524,18 @@
 {
 "uk": "Поглинає {0} насиченого часом піску при використанні для активації Halt the Flow, якщо це можливо",
 "en": "Consumes {0} Time-Infused Sand when used to Trigger Halt the Flow, if possible"
+},
+{
+"uk": "Призвані фантоми мають {0}% шанс оновити свою тривалість, коли вони влучають в унікального ворога",
+"en": "Summoned Phantasms have {0}% chance to refresh their Duration when they Hit a Unique Enemy"
+},
+{
+"uk": "Ти та твої тотеми відновлюєте {0}% від максимального здоров'я за секунду за кожен призваний тотем",
+"en": "You and your Totems Regenerate {0}% of maximum Life per second for each Summoned Totem"
+},
+{
+"uk": "Таблички Безодні також дають {0}% зменшення рідкості предметів, що випадають із безодніх монстрів",
+"en": "Abyss Tablets also provide {0}% reduced Rarity of Items Dropped by Abyssal Monsters"
 },
 {
 "uk": "{0}% збільшення швидкості чарування за кожне різні миттєве закляття, що було зачаровано нещодавно",
@@ -17642,10 +17746,6 @@
 "en": "Minions have {0}% reduced Critical Hit Chance per Maximum Power Charge you have"
 },
 {
-"uk": "Призвані Raging Spirits щосекунди отримують {0}% від свого максимального здоров'я як шкоду хаосу",
-"en": "Summoned Raging Spirits take {0}% of their Maximum Life per second as Chaos Damage"
-},
-{
 "uk": "Ухильність також надає {0}% до бонусу критичної шкоди для умінь, що підтримуються Нічним клинком",
 "en": "Elusive also grants {0}% to Critical Damage Bonus for Skills Supported by Nightblade"
 },
@@ -17764,6 +17864,10 @@
 {
 "uk": "Контракти на пограбування, знайдені у твоїх мапах, на {0}% частіше мають цілі з високою цінністю",
 "en": "Heist Contracts found in your Maps are {0}% more likely to target High Value Targets"
+},
+{
+"uk": "Таблички Безодні також дають {0}% зменшення рідкості предметів, що випадають із монстрів Безодні",
+"en": "Abyss Tablets also provide {0}% reduced Rarity of Items Dropped by Abyssal Monsters"
 },
 {
 "uk": "Таблички Розлому також дають {0}% зменшення рідкості предметів, що випадають із монстрів Розлому",
@@ -17901,6 +18005,10 @@
 {
 "uk": "Прихильності, перероблено на ритуальних вівтарях на мапі, мають {0}% шансу не потребувати данини",
 "en": "Favours Rerolled at Ritual Altars in Map have {0}% chance to cost no Tribute"
+},
+{
+"uk": "Призвані Raging Spirits щосекунди отримують {0}% від свого максимального здоров'я як шкоду хаосу",
+"en": "Summoned Raging Spirits take {0}% of their Maximum Life per second as Chaos Damage"
 },
 {
 "uk": "За кожну секунду чарування Морової виразки її область дії збільшується на {0}%, максимум до 200%",
@@ -18247,10 +18355,6 @@
 "en": "Possessed Beasts in Forest Areas have {0}% chance per empowerment to Release Spirits on death"
 },
 {
-"uk": "{0}% збільшення стійкості безодніх монстрів із безодень, що з'являються випадково у твоїх мапах",
-"en": "{0}% increased Toughness of Abyssal Monsters from randomly appearing Abysses in your Maps"
-},
-{
 "uk": "Твої Мапи мають {0}% зменшення розміру зграй за кожне розподілене помітне пасивне уміння Атласу",
 "en": "Your Maps have {0}% reduced Pack Size per Allocated Notable Atlas Passive Skill"
 },
@@ -18394,6 +18498,10 @@
 {
 "uk": "Непотокові закляття завдають додатково {0}% шкоди як шкоду від вогню за кожні 100 поточної мани",
 "en": "Non-Channelling Spells Gain {0}% of Damage as extra Fire damage for each 100 current Mana you have"
+},
+{
+"uk": "{0}% збільшення стійкості безодніх монстрів із безодень, що з'являються випадково у твоїх мапах",
+"en": "{0}% increased Toughness of Abyssal Monsters from randomly appearing Abysses in your Maps"
 },
 {
 "uk": "Відновлення {0}% від максимального енергетичного щита за секунду, якщо ти нещодавно вбив ворога",
@@ -18697,8 +18805,8 @@
 "en": "Heist Contracts found in your Maps are {0}% less likely to target High Value Targets"
 },
 {
-"uk": "{0}% зменшення стійкості безодніх монстрів із безодень, що з'являються випадково у твоїх мапах",
-"en": "{0}% reduced Toughness of Abyssal Monsters from randomly appearing Abysses in your Maps"
+"uk": "{0}% збільшення стійкості монстрів Безодні із безодень, що з'являються випадково у твоїх мапах",
+"en": "{0}% increased Toughness of Abyssal Monsters from randomly appearing Abysses in your Maps"
 },
 {
 "uk": "Посилення духом Азмері також дає {0}% збільшення ефективності одержимим монстрам у твоїх мапах",
@@ -18893,6 +19001,10 @@
 "en": "Calls down a Moonbeam on the target Hit and up to {0} other target within {1} metres"
 },
 {
+"uk": "{0}% зменшення стійкості безодніх монстрів із безодень, що з'являються випадково у твоїх мапах",
+"en": "{0}% reduced Toughness of Abyssal Monsters from randomly appearing Abysses in your Maps"
+},
+{
 "uk": "Якщо ти нещодавно використав бойовий клич, ти та союзники поруч завдаєте {0}% збільшення шкоди",
 "en": "If you've Warcried Recently, you and nearby allies deal {0}% increased Damage"
 },
@@ -19033,6 +19145,10 @@
 {
 "uk": "Отримай {0}% збільшення швидкості атак на 20 с при вбивстві рідкісного або унікального ворога",
 "en": "Gain {0}% increased Attack Speed for 20 seconds when you Kill a Rare or Unique Enemy"
+},
+{
+"uk": "{0}% збільшення ефекту посилень, що надаються твоїми големами, за кожного прикликаного голема",
+"en": "{0}% increased Effect of Buffs granted by your Golems per Summoned Golem"
 },
 {
 "uk": "{0}% шанс отримати додаткову зброю під час відкриття скрині з нагородами під час пограбування",
@@ -19189,6 +19305,10 @@
 {
 "uk": "{0}% шанс, що скрині рідкісних маяків Ваал містять додатковий випадковий предмет валюти храму",
 "en": "{0}% chance Rare Vaal Beacon chests contain an additional random Temple Currency Item"
+},
+{
+"uk": "{0}% зменшення стійкості монстрів Безодні із безодень, що з'являються випадково у твоїх мапах",
+"en": "{0}% reduced Toughness of Abyssal Monsters from randomly appearing Abysses in your Maps"
 },
 {
 "uk": "{0}% збільшення рідкості предметів, що випадають із монстрів, за кожен явний модифікатор мапи",
@@ -19573,6 +19693,10 @@
 {
 "uk": "Отримуй {0} Дотику Женця, коли влучаєш у рідкісного або унікального ворога атаками без зброї",
 "en": "Gain {0} Reaper's Touch when you Hit a Rare or Unique Enemy with Unarmed Attacks"
+},
+{
+"uk": "{0}% зменшення ефекту посилень, що надаються твоїми големами, за кожного прикликаного голема",
+"en": "{0}% reduced Effect of Buffs granted by your Golems per Summoned Golem"
 },
 {
 "uk": "Гравці мають {0}% більше швидкості відновлення Енергетичного щита за кожні 25% рівня тривоги",
@@ -20164,10 +20288,6 @@
 "en": "Lose {0} Fanatic Charge every second if you've Attacked the past second"
 },
 {
-"uk": "{0}% збільшення ефекту посилень, що надаються твоїми големами, за кожного призваного голема",
-"en": "{0}% increased Effect of Buffs granted by your Golems per Summoned Golem"
-},
-{
 "uk": "Гравці мають {0}% менше швидкості відновлення Енергетичного щита за кожні 25% рівня тривоги",
 "en": "Players have {0}% less Energy Shield Recovery Rate per 25% Alert Level"
 },
@@ -20182,6 +20302,10 @@
 {
 "uk": "Крижані кристали мають {0}% зменшення максимального здоров'я за кожні 5% твого опору холоду",
 "en": "Ice Crystals have {0}% reduced maximum Life per 5% Cold Resistance you have"
+},
+{
+"uk": "Вороги біля твого прикликаного пекельного гончака отримують {0}% збільшення шкоди від вогню",
+"en": "Enemies near your Summoned Infernal Hound take {0}% increased Fire Damage"
 },
 {
 "uk": "Кінетичний болт, Kinetic Blast і Power Siphon мають {0}% зменшення порогу оглушення ворогів",
@@ -20569,6 +20693,10 @@
 "en": "Revived Monsters from Ritual Altars in Map have {0}% reduced chance to be Rare"
 },
 {
+"uk": "{0}% збільшення ефекту посилень, що надаються твоїми големами, за кожного призваного голема",
+"en": "{0}% increased Effect of Buffs granted by your Golems per Summoned Golem"
+},
+{
 "uk": "Омиті кров'ю {1}, принесених у жертву в ім'я Ахуани\nПасивні уміння в радіусі підкорені Ваал",
 "en": "Bathed in the blood of {1} sacrificed in the name of Ahuana\nPassives in radius are Conquered by the Vaal"
 },
@@ -20785,10 +20913,6 @@
 "en": "Gain {0} Rage on Melee Hit while a Buried Blade is in your Presence"
 },
 {
-"uk": "{0}% зменшення ефекту посилень, що надаються твоїми големами, за кожного призваного голема",
-"en": "{0}% reduced Effect of Buffs granted by your Golems per Summoned Golem"
-},
-{
 "uk": "Скрині з пограбувань мають {0}% шансу продублювати містичні мапи та каталізатори всередині",
 "en": "Heist Chests have a {0}% chance to Duplicate contained Blighted Maps and Catalysts"
 },
@@ -20915,6 +21039,14 @@
 {
 "uk": "{0}% зменшення сили сповільнення від послаблень на тобі, якщо нещодавно використано оберіг",
 "en": "{0}% reduced Slowing Potency of Debuffs on You if you've used a Charm Recently"
+},
+{
+"uk": "Підняті примари, підняті зомбі та прикликані скелети мають +{0}% до бонусу критичної шкоди",
+"en": "Raised Spectres, Raised Zombies, and Summoned Skeletons have +{0}% to Critical Damage Bonus"
+},
+{
+"uk": "Підняті примари, підняті зомбі та прикликані скелети мають -{0}% до бонусу критичної шкоди",
+"en": "Raised Spectres, Raised Zombies, and Summoned Skeletons have -{0}% to Critical Damage Bonus"
 },
 {
 "uk": "Спогади, розміщені в цій локації, можна пройти {0} додаткових разів перед їхнім зникненням",
@@ -21248,6 +21380,10 @@
 "en": "Revived Monsters from Ritual Altars in Map have {0}% reduced chance to be Magic"
 },
 {
+"uk": "{0}% зменшення ефекту посилень, що надаються твоїми големами, за кожного призваного голема",
+"en": "{0}% reduced Effect of Buffs granted by your Golems per Summoned Golem"
+},
+{
 "uk": "Омиті кров'ю {1}, принесених у жертву в ім'я Зерфі\nПасивні вміння в радіусі підкорені Ваал",
 "en": "Bathed in the blood of {1} sacrificed in the name of Zerphi\nPassives in radius are Conquered by the Vaal"
 },
@@ -21408,6 +21544,10 @@
 "en": "Projectiles gain Damage as they travel farther, dealing up\nto {0}% increased Damage with Hits to targets"
 },
 {
+"uk": "{0} до максимальної кількості прикликаних тотемів, які використовують атаки ближнього бою",
+"en": "{0} to maximum number of Summoned Totems which use Melee Attacks"
+},
+{
 "uk": "{0}% зменшення швидкості відновлення перезаряджання умінь переміщення за кожен заряд шалу",
 "en": "{0}% reduced Cooldown Recovery Rate of Travel Skills per Frenzy Charge"
 },
@@ -21422,6 +21562,10 @@
 {
 "uk": "{0}% зменшення області дії, якщо нещодавно оглушено ворога дворучною зброєю ближнього бою",
 "en": "{0}% reduced Area of Effect if you've Stunned an Enemy with a Two Handed Melee Weapon Recently"
+},
+{
+"uk": "{0}% збільшення рейтингу броні та ухилення за кожен прикликаний тотем у твоїй присутності",
+"en": "{0}% increased Armour and Evasion Rating per Summoned Totem in your Presence"
 },
 {
 "uk": "{0}% збільшення швидкості атаки та чарування, якщо по тобі нещодавно не завдавали влучань",
@@ -21510,10 +21654,6 @@
 {
 "uk": "Вороги, яким ти завдаєш надріз, отримують збільшену на {0}% фізичну шкоду за кожен надріз",
 "en": "Enemies you apply Incision to take {0}% increased Physical Damage per Incision"
-},
-{
-"uk": "Вороги біля твого призваного пекельного гончака отримують {0}% збільшення шкоди від вогню",
-"en": "Enemies near your Summoned Infernal Hound take {0}% increased Fire Damage"
 },
 {
 "uk": "Вороги без в'янення отримують в'янення на {0} с, коли потрапляють у твою зону присутності",
@@ -21933,6 +22073,10 @@
 "en": "Rerolling Favours at Ritual Altars in Map costs {0}% increased Tribute"
 },
 {
+"uk": "Вороги біля твого призваного пекельного гончака отримують {0}% збільшення шкоди від вогню",
+"en": "Enemies near your Summoned Infernal Hound take {0}% increased Fire Damage"
+},
+{
 "uk": "Віднови {0}% від максимального здоров'я при вбивстві, якщо ти нещодавно витрачав здоров'я",
 "en": "Recover {0}% of maximum Life on Kill if you've Spent Life Recently"
 },
@@ -22091,6 +22235,10 @@
 {
 "uk": "Накладає {0} критичної слабкості на ворогів у радіусі 3 метрів від створених тобою тіней",
 "en": "Inflict {0} Critical Weakness on Enemies within 3 metres of Shades you create"
+},
+{
+"uk": "{0}% зменшення рейтингу броні та ухилення за кожен прикликаний тотем у твоїй присутності",
+"en": "{0}% reduced Armour and Evasion Rating per Summoned Totem in your Presence"
 },
 {
 "uk": "{0}% зменшення швидкості атаки та чарування, якщо по тобі нещодавно не завдавали влучань",
@@ -22311,14 +22459,6 @@
 {
 "uk": "Кожні 4 с регенеруєш енергетичний щит у розмірі {0}% від показника ухилення протягом 1 с",
 "en": "Every 4 seconds, Regenerate Energy Shield equal to {0}% of Evasion Rating over 1 second"
-},
-{
-"uk": "Підняті примари, підняті зомбі та призвані скелети мають +{0}% до бонусу критичної шкоди",
-"en": "Raised Spectres, Raised Zombies, and Summoned Skeletons have +{0}% to Critical Damage Bonus"
-},
-{
-"uk": "Підняті примари, підняті зомбі та призвані скелети мають -{0}% до бонусу критичної шкоди",
-"en": "Raised Spectres, Raised Zombies, and Summoned Skeletons have -{0}% to Critical Damage Bonus"
 },
 {
 "uk": "Закляття, що коштують здоров'я, завдають додатково {0}% шкоди як додаткову фізичну шкоду",
@@ -22682,12 +22822,24 @@
 "en": "Consumes {0}% of current Life to deal that much base Physical Attack damage"
 },
 {
-"uk": "{0}% збільшення шансу, що безодні монстри на мапі матимуть модифікатори Породжених лічем",
+"uk": "{0}% збільшення шансу, що монстри Безодні на мапі матимуть модифікатори Породжених лічем",
 "en": "{0}% increased chance for Abyssal monsters in Map to have Lichborn Modifiers"
 },
 {
 "uk": "Перероблення прихильностей на ритуальних вівтарях на мапі потребує {0}% зменшення данини",
 "en": "Rerolling Favours at Ritual Altars in Map costs {0}% reduced Tribute"
+},
+{
+"uk": "Підняті примари, підняті зомбі та призвані скелети мають +{0}% до бонусу критичної шкоди",
+"en": "Raised Spectres, Raised Zombies, and Summoned Skeletons have +{0}% to Critical Damage Bonus"
+},
+{
+"uk": "Підняті примари, підняті зомбі та призвані скелети мають -{0}% до бонусу критичної шкоди",
+"en": "Raised Spectres, Raised Zombies, and Summoned Skeletons have -{0}% to Critical Damage Bonus"
+},
+{
+"uk": "{0}% збільшення шансу, що безодні монстри на мапі матимуть модифікатори Породжених лічем",
+"en": "{0}% increased chance for Abyssal monsters in Map to have Lichborn Modifiers"
 },
 {
 "uk": "Завдаєш додатково {0}% шкоди як холодову шкоду, якщо ти перевтілився у людську нещодавно",
@@ -22806,10 +22958,6 @@
 "en": "{0}% reduced Physical Damage taken while at maximum Endurance Charges"
 },
 {
-"uk": "{0} до максимальної кількості призваних тотемів, які використовують атаки ближнього бою",
-"en": "{0} to maximum number of Summoned Totems which use Melee Attacks"
-},
-{
 "uk": "{0}% шанс завдати додатково 25% шкоди, що не є шкодою хаосу, від влучань як шкоду хаосу",
 "en": "{0}% chance to Gain 25% of Non-Chaos Damage with Hits as Extra Chaos Damage"
 },
@@ -22828,10 +22976,6 @@
 {
 "uk": "Якщо нещодавно поглинуто труп, ти та твої прислужники маєте {0}% збільшення області дії",
 "en": "If you've Consumed a corpse Recently, you and your Minions have {0}% increased Area of Effect"
-},
-{
-"uk": "{0}% збільшення рейтингу броні та ухилення за кожен призваний тотем у твоїй присутності",
-"en": "{0}% increased Armour and Evasion Rating per Summoned Totem in your Presence"
 },
 {
 "uk": "Стріли завдають від {0} до {1} додаткової шкоди від вогню за кожен випадок пронизування",
@@ -23134,6 +23278,10 @@
 "en": "Restricted Rooms have {0}% chance to contain additional chests or drop additional items"
 },
 {
+"uk": "Зіткнення з Легіоном у твоїх мапах мають {0}% збільшення шансу включати армію маракетів",
+"en": "Legion Encounters in your Maps have {0}% increased chance to include a Maraketh army"
+},
+{
 "uk": "Зіткнення з Легіоном у твоїх мапах мають {0}% збільшення шансу включати армію Темпларів",
 "en": "Legion Encounters in your Maps have {0}% increased chance to include a Templar army"
 },
@@ -23331,6 +23479,18 @@
 "en": "Meteors Trigger {0}% more frequently for each\nadditional enemy in radius, up to {1}%"
 },
 {
+"uk": "{0}% зменшення шансу, що монстри Безодні на мапі матимуть модифікатори Породжених лічем",
+"en": "{0}% reduced chance for Abyssal monsters in Map to have Lichborn Modifiers"
+},
+{
+"uk": "{0} до максимальної кількості призваних тотемів, які використовують атаки ближнього бою",
+"en": "{0} to maximum number of Summoned Totems which use Melee Attacks"
+},
+{
+"uk": "{0}% збільшення рейтингу броні та ухилення за кожен призваний тотем у твоїй присутності",
+"en": "{0}% increased Armour and Evasion Rating per Summoned Totem in your Presence"
+},
+{
 "uk": "{0}% зменшення шансу, що безодні монстри на мапі матимуть модифікатори Породжених лічем",
 "en": "{0}% reduced chance for Abyssal monsters in Map to have Lichborn Modifiers"
 },
@@ -23505,10 +23665,6 @@
 {
 "uk": "Якщо нещодавно поглинуто труп, ти та твої прислужники маєте {0}% зменшення області дії",
 "en": "If you've Consumed a corpse Recently, you and your Minions have {0}% reduced Area of Effect"
-},
-{
-"uk": "{0}% зменшення рейтингу броні та ухилення за кожен призваний тотем у твоїй присутності",
-"en": "{0}% reduced Armour and Evasion Rating per Summoned Totem in your Presence"
 },
 {
 "uk": "Шкода стріл зростає з відстанню польоту: до {0}% збільшення шкоди від влучань по цілях",
@@ -23856,6 +24012,10 @@
 "en": "{0}% increased Rarity of Items Dropped by Unique Monsters in Forest Areas"
 },
 {
+"uk": "Зіткнення з Легіоном у твоїх мапах мають {0}% зменшення шансу включати армію маракетів",
+"en": "Legion Encounters in your Maps have {0}% reduced chance to include a Maraketh army"
+},
+{
 "uk": "Зіткнення з Легіоном у твоїх мапах мають {0}% зменшення шансу включати армію Темпларів",
 "en": "Legion Encounters in your Maps have {0}% reduced chance to include a Templar army"
 },
@@ -24069,6 +24229,10 @@
 "en": "Monsters Sacrificed at Ritual Altars in Map grant {0}% increased Tribute"
 },
 {
+"uk": "{0}% зменшення рейтингу броні та ухилення за кожен призваний тотем у твоїй присутності",
+"en": "{0}% reduced Armour and Evasion Rating per Summoned Totem in your Presence"
+},
+{
 "uk": "Ти отримуєш на {0}% менше додаткової шкоди від критичних влучань від проклятих ворогів",
 "en": "You take {0}% reduced Extra Damage from Critical Hits by Cursed Enemies"
 },
@@ -24107,6 +24271,10 @@
 {
 "uk": "Командував {1} воїнами під керівництвом Акої\nПасивні вміння в радіусі Підкорені каруї",
 "en": "Commanded leadership over {1} warriors under Akoya\nPassives in radius are Conquered by the Karui"
+},
+{
+"uk": "Уміння з екіпірованого шолома дають {0} до максимальної кількості прикликаних тотемів",
+"en": "Skills from Equipped Helm have {0} to maximum number of Summoned Totems"
 },
 {
 "uk": "{0}% шанс активувати вставлені закляття під час зосередження з перезарядженням 0.25 с",
@@ -24224,6 +24392,10 @@
 {
 "uk": "1% збільшення ефекту Арканного сплеску на тебе за кожні {0} одиниць максимальної мани",
 "en": "1% increased Effect of Arcane Surge on you per {0} maximum Mana"
+},
+{
+"uk": "{0}% збільшення швидкості атаки та чарування за кожного прикликаного Розлюченого духа",
+"en": "{0}% increased Attack and Cast Speed per Summoned Raging Spirit"
 },
 {
 "uk": "{0}% зменшення шкоди від атак, якщо нещодавно було заблоковано влучання умінням блоку",
@@ -24598,10 +24770,6 @@
 "en": "{0}% increased effect of Room Temple Modifiers from Rooms with 4 adjacent rooms"
 },
 {
-"uk": "Зіткнення з Легіоном у твоїх мапах мають {0}% збільшення шансу включати армію Маракет",
-"en": "Legion Encounters in your Maps have {0}% increased chance to include a Maraketh army"
-},
-{
 "uk": "{0}% шансу, що бос Священного резервуара скине додаткову мапу аномалії підтримки роду",
 "en": "{0}% chance for the Sacred Reservoir Boss to drop an extra Anomaly Map Lineage Support"
 },
@@ -24758,6 +24926,10 @@
 "en": "Strongboxes in next Area will each contain {0} additional random Rare Items"
 },
 {
+"uk": "Вставлені уміння мають {0}% збільшення швидкості чарування за кожен прикликаний тотем",
+"en": "Socketed Skills have {0}% increased Cast Speed per Summoned Totem"
+},
+{
 "uk": "Посилення предків має {0}% зменшення ефекту на твої уміння, які використовують тотеми",
 "en": "Ancestral Boost has {0}% reduced effect on your skills used by Totems"
 },
@@ -24824,6 +24996,10 @@
 {
 "uk": "Принесені в жертву монстри на ритуальних вівтарях на мапі дають {0}% зменшення данини",
 "en": "Monsters Sacrificed at Ritual Altars in Map grant {0}% reduced Tribute"
+},
+{
+"uk": "Зіткнення з Легіоном у твоїх мапах мають {0}% збільшення шансу включати армію Маракет",
+"en": "Legion Encounters in your Maps have {0}% increased chance to include a Maraketh army"
 },
 {
 "uk": "Завдаєш додатково {0}% шкоди як шкоду вогню, якщо ти перевтілився у людську нещодавно",
@@ -25013,6 +25189,10 @@
 {
 "uk": "{0}% збільшення швидкості атаки та чарування, якщо нещодавно завдано влучання ворогу",
 "en": "{0}% increased Attack and Cast Speed if you've Hit an Enemy Recently"
+},
+{
+"uk": "{0}% зменшення швидкості атаки та чарування за кожного прикликаного Розлюченого духа",
+"en": "{0}% reduced Attack and Cast Speed per Summoned Raging Spirit"
 },
 {
 "uk": "{0}% збільшення швидкості атаки, чарування та пересування, поки ти маєш стан наступу",
@@ -25364,10 +25544,6 @@
 "en": "Slaying Rare Monsters in your Maps pauses the Delirium Mirror Timer for {0} seconds"
 },
 {
-"uk": "Зіткнення з Легіоном у твоїх мапах мають {0}% зменшення шансу включати армію Маракет",
-"en": "Legion Encounters in your Maps have {0}% reduced chance to include a Maraketh army"
-},
-{
 "uk": "{0}% зменшення рідкості предметів, що випадають із монстрів, одержимих дикими духами",
 "en": "{0}% reduced Rarity of Items dropped by Monsters Possessed by Wild Spirits"
 },
@@ -25482,6 +25658,10 @@
 {
 "uk": "Монстри зі срібними монетами в наступній зоні випустять {0} додаткових срібних монет",
 "en": "Monsters with Silver Coins in next Area will drop {0} additional Silver Coins"
+},
+{
+"uk": "Вставлені уміння мають {0}% зменшення швидкості чарування за кожен прикликаний тотем",
+"en": "Socketed Skills have {0}% reduced Cast Speed per Summoned Totem"
 },
 {
 "uk": "Це уміння генерує {0}% сили монстра як славу, коли ти завдаєш цілі важкого оглушення",
@@ -25604,6 +25784,10 @@
 "en": "Deferring Favours at Ritual Altars in Map costs {0}% increased Tribute"
 },
 {
+"uk": "Зіткнення з Легіоном у твоїх мапах мають {0}% зменшення шансу включати армію Маракет",
+"en": "Legion Encounters in your Maps have {0}% reduced chance to include a Maraketh army"
+},
+{
 "uk": "Відновлюй {0}% максимального здоров'я за секунду, якщо ти нещодавно отримав влучання",
 "en": "Regenerate {0}% of maximum Life per second if you were Hit Recently"
 },
@@ -25674,10 +25858,6 @@
 {
 "uk": "{0}% шанс активувати це закляття, коли ти оглушений або\nблокуєш влучання, що оглушує",
 "en": "{0}% chance to Trigger this Spell when you are Stunned, or\nBlock a Stunning Hit"
-},
-{
-"uk": "Уміння з екіпірованого шолома дають {0} до максимальної кількості призваних тотемів",
-"en": "Skills from Equipped Helm have {0} to maximum number of Summoned Totems"
 },
 {
 "uk": "Активує «Поцілунок Темноязика» {0}-го рівня, коли ти застосовуєш прокляття-закляття",
@@ -25772,6 +25952,10 @@
 "en": "{0}% reduced Cooldown Recovery Rate per 10 Tribute"
 },
 {
+"uk": "{0}% додаткового зменшення фізичної шкоди за кожного прикликаного Вартового чистоти",
+"en": "{0}% additional Physical Damage Reduction per Summoned Sentinel of Purity"
+},
+{
 "uk": "{0}% збільшення ефекту посилень, які надають твої тотеми предків, поки вони активні",
 "en": "{0}% increased Effect of Buffs your Ancestor Totems grant while Active"
 },
@@ -25794,10 +25978,6 @@
 {
 "uk": "{0}% зменшення швидкості атаки та чарування, якщо нещодавно завдано влучання ворогу",
 "en": "{0}% reduced Attack and Cast Speed if you've Hit an Enemy Recently"
-},
-{
-"uk": "{0}% збільшення швидкості атаки та чарування за кожного призваного Розлюченого духа",
-"en": "{0}% increased Attack and Cast Speed per Summoned Raging Spirit"
 },
 {
 "uk": "{0}% зменшення швидкості атаки, чарування та пересування, поки ти маєш стан наступу",
@@ -26264,10 +26444,6 @@
 "en": "Abyssal Troves in your Maps have a {0}% chance to contain an additional Abyssal Jewel"
 },
 {
-"uk": "Вставлені уміння мають {0}% збільшення швидкості чарування за кожен призваний тотем",
-"en": "Socketed Skills have {0}% increased Cast Speed per Summoned Totem"
-},
-{
 "uk": "Карти ворожінь, що випадають з убитих ворогів, мають {0}% шанс бути продубльованими",
 "en": "Divination Cards dropped by slain Enemies have {0}% chance to be Duplicated"
 },
@@ -26366,6 +26542,18 @@
 {
 "uk": "Відкладання прихильності на ритуальних вівтарях на мапі коштує на {0}% менше данини",
 "en": "Deferring Favours at Ritual Altars in Map costs {0}% reduced Tribute"
+},
+{
+"uk": "Уміння з екіпірованого шолома дають {0} до максимальної кількості призваних тотемів",
+"en": "Skills from Equipped Helm have {0} to maximum number of Summoned Totems"
+},
+{
+"uk": "{0}% збільшення швидкості атаки та чарування за кожного призваного Розлюченого духа",
+"en": "{0}% increased Attack and Cast Speed per Summoned Raging Spirit"
+},
+{
+"uk": "Вставлені уміння мають {0}% збільшення швидкості чарування за кожен призваний тотем",
+"en": "Socketed Skills have {0}% increased Cast Speed per Summoned Totem"
 },
 {
 "uk": "Вороги з низьким рівнем здоров'я отримують на {0}% більше шкоди за кожен заряд шалу",
@@ -26522,10 +26710,6 @@
 {
 "uk": "+1 до максимального енергетичного щита за кожні {0} одиниць максимального здоров'я",
 "en": "+1 to Maximum Energy Shield per {0} Maximum Life"
-},
-{
-"uk": "{0}% зменшення швидкості атаки та чарування за кожного призваного Розлюченого духа",
-"en": "{0}% reduced Attack and Cast Speed per Summoned Raging Spirit"
 },
 {
 "uk": "{0}% шанс блокувати шкоду від атак при максимальній кількості зарядів витривалості",
@@ -27036,10 +27220,6 @@
 "en": "Monsters in next Area have {0}% reduced chance to spawn a Beyond Portal"
 },
 {
-"uk": "Вставлені уміння мають {0}% зменшення швидкості чарування за кожен призваний тотем",
-"en": "Socketed Skills have {0}% reduced Cast Speed per Summoned Totem"
-},
-{
 "uk": "Уміння, що поглинули заряд шалу, завдають додатково {0}% шкоди як шкоду від холоду",
 "en": "Skills that have consumed a Frenzy Charge Gain {0}% of Damage as Extra Cold Damage"
 },
@@ -27136,6 +27316,14 @@
 {
 "uk": "зустрічі деліріуму на відповідній мапі мають {0}% шанс створити додаткову нагороду",
 "en": "Delirium Encounters in affected Map have {0}% chance to generate an additional Reward"
+},
+{
+"uk": "{0}% зменшення швидкості атаки та чарування за кожного призваного Розлюченого духа",
+"en": "{0}% reduced Attack and Cast Speed per Summoned Raging Spirit"
+},
+{
+"uk": "Вставлені уміння мають {0}% зменшення швидкості чарування за кожен призваний тотем",
+"en": "Socketed Skills have {0}% reduced Cast Speed per Summoned Totem"
 },
 {
 "uk": "{0}% збільшення накопичення заморожування, якщо ти нещодавно використав заряд сили",
@@ -27294,10 +27482,6 @@
 "en": "Recover {0}% of damage Extracted from Impales as Life over 4 seconds"
 },
 {
-"uk": "{0}% додаткового зменшення фізичної шкоди за кожного призваного Вартового чистоти",
-"en": "{0}% additional Physical Damage Reduction per Summoned Sentinel of Purity"
-},
-{
 "uk": "{0}% зменшення броні, якщо завдано влучання ворогу атакою ближнього бою нещодавно",
 "en": "{0}% reduced Armour if you've Hit an Enemy with a Melee Attack Recently"
 },
@@ -27308,6 +27492,10 @@
 {
 "uk": "{0}% зменшення шкоди від атак, якщо протягом останніх 8 с було використано флакон",
 "en": "{0}% reduced Attack Damage if you've used a Flask in the past 8 seconds"
+},
+{
+"uk": "{0}% зменшення шкоди від атак за кожен прикликаний тотем у твоїй зоні присутності",
+"en": "{0}% reduced Attack Damage per Summoned Totem in your Presence"
 },
 {
 "uk": "{0}% збільшення шкоди атаки за кожен модифікатор предмета мапи, що діє в цій зоні",
@@ -27995,6 +28183,10 @@
 "en": "Favours Deferred at Ritual Altars in Map reappear {0}% sooner"
 },
 {
+"uk": "{0}% додаткового зменшення фізичної шкоди за кожного призваного Вартового чистоти",
+"en": "{0}% additional Physical Damage Reduction per Summoned Sentinel of Purity"
+},
+{
 "uk": "{0}% зменшення накопичення заморожування, якщо ти нещодавно використав заряд сили",
 "en": "{0}% reduced Freeze Buildup if you've consumed an Power Charge Recently"
 },
@@ -28628,7 +28820,7 @@
 "en": "Abyssal Depths in your Maps have {0}% increased number of Rare Monsters"
 },
 {
-"uk": "Безодні монстри мають {0}% збільшення ефективності за кожну закриту яму, до 100%",
+"uk": "Монстри Безодні мають {0}% збільшення ефективності за кожну закриту яму, до 100%",
 "en": "Abyssal Monsters have {0}% increased Effectiveness for each closed Pit, up to 100%"
 },
 {
@@ -28989,6 +29181,10 @@
 "en": "{0}% reduced quantity of Expedition Artifacts dropped by Monsters in Map"
 },
 {
+"uk": "Безодні монстри мають {0}% збільшення ефективності за кожну закриту яму, до 100%",
+"en": "Abyssal Monsters have {0}% increased Effectiveness for each closed Pit, up to 100%"
+},
+{
 "uk": "{0}% повільніший початок перезаряджання енергетичного щита, поки ти перевтілений",
 "en": "{0}% slower start of Energy Shield Recharge while Shapeshifted"
 },
@@ -29243,10 +29439,6 @@
 {
 "uk": "{0}% більше швидкості атаки та швидкості пересування за кожен заряд випробувача",
 "en": "{0}% more Attack and Movement Speed per Challenger Charge"
-},
-{
-"uk": "{0}% зменшення шкоди від атак за кожен призваний тотем у твоїй зоні присутності",
-"en": "{0}% reduced Attack Damage per Summoned Totem in your Presence"
 },
 {
 "uk": "{0}% збільшення шкоди умінь атаки, якщо ти маєш принаймні 20 одиниць укріплення",
@@ -29966,6 +30158,14 @@
 "en": "Initial eruption fires {0} additional\nProjectiles per additional Stage"
 },
 {
+"uk": "{0}% збільшення шансу, що монстри Безодні на мапі матимуть модифікатори Безодні",
+"en": "{0}% increased chance for Abyssal monsters in Map to have Abyssal Modifiers"
+},
+{
+"uk": "{0}% зменшення шкоди від атак за кожен призваний тотем у твоїй зоні присутності",
+"en": "{0}% reduced Attack Damage per Summoned Totem in your Presence"
+},
+{
 "uk": "{0}% збільшення шансу, що безодні монстри на мапі матимуть модифікатори Безодні",
 "en": "{0}% increased chance for Abyssal monsters in Map to have Abyssal Modifiers"
 },
@@ -30511,6 +30711,10 @@
 "en": "Summoned Arbalists Convert {0}% of their Physical Damage to Cold Damage"
 },
 {
+"uk": "Прикликані арбалетники мають {0}% шансу накласти вогняне викриття при влучанні",
+"en": "Summoned Arbalists have {0}% chance to inflict Fire Exposure on Hit"
+},
+{
 "uk": "{0}% зменшення досвіду з монстрів, убитих у спогадах, розміщених у цій локації",
 "en": "{0}% reduced Experience from Monsters Slain in Memories placed on this Location"
 },
@@ -30889,6 +31093,10 @@
 "en": "Trigger frequency per extra enemy in radius (max)@{0}% ({1}%)"
 },
 {
+"uk": "{0}% зменшення шансу, що монстри Безодні на мапі матимуть модифікатори Безодні",
+"en": "{0}% reduced chance for Abyssal monsters in Map to have Abyssal Modifiers"
+},
+{
 "uk": "{0}% зменшення шансу, що безодні монстри на мапі матимуть модифікатори Безодні",
 "en": "{0}% reduced chance for Abyssal monsters in Map to have Abyssal Modifiers"
 },
@@ -31066,6 +31274,10 @@
 "en": "{0}% increased Maximum Life for each Corrupted Item Equipped"
 },
 {
+"uk": "{0}% збільшення швидкості атаки та чарування, якщо нещодавно прикликано тотем",
+"en": "{0}% increased Attack and Cast Speed if you've summoned a Totem Recently"
+},
+{
 "uk": "«Блискавична пастка» має {0}% збільшення швидкості відновлення перезаряджання",
 "en": "Lightning Trap has {0}% increased Cooldown Recovery Rate"
 },
@@ -31156,6 +31368,10 @@
 {
 "uk": "{0}% збільшення шкоди від атаки за кожні 5% шансу заблокувати шкоду від атаки",
 "en": "{0}% increased Attack Damage per 5% Chance to Block Attack Damage"
+},
+{
+"uk": "{0}% збільшення шкоди від атак за кожен прикликаний тотем у твоїй присутності",
+"en": "{0}% increased Attack Damage per Summoned Totem in your Presence"
 },
 {
 "uk": "{0}% шансу уникнути охолодження або замороження під час застосування закляття",
@@ -31419,6 +31635,10 @@
 "en": "Spells fire {0} additional Projectiles\nSpells fire Projectiles in a circle"
 },
 {
+"uk": "Прикликані арбалетники мають {0}% шансу накласти Каліцтво на 4 с при Влучанні",
+"en": "Summoned Arbalists have {0}% chance to Maim for 4 seconds on Hit"
+},
+{
 "uk": "Закликані арбалетники конвертують {0}% своєї фізичної шкоди в шкоду від вогню",
 "en": "Summoned Arbalists Convert {0}% of their Physical Damage to Fire Damage"
 },
@@ -31467,7 +31687,7 @@
 "en": "Abyss Tablets also grant Abyssal Depths {0}% increased Pack Size"
 },
 {
-"uk": "{0}% збільшення шансу того, що безодні монстри матимуть модифікатори Личборна",
+"uk": "{0}% збільшення шансу того, що монстри Безодні матимуть модифікатори Личборна",
 "en": "{0}% increased chance for Abyssal monsters to have Lichborn Modifiers"
 },
 {
@@ -31801,6 +32021,10 @@
 "en": "Slaying Rare Monsters in Map pauses the Delirium Mirror Timer for {0} seconds"
 },
 {
+"uk": "{0}% збільшення шансу того, що безодні монстри матимуть модифікатори Личборна",
+"en": "{0}% increased chance for Abyssal monsters to have Lichborn Modifiers"
+},
+{
 "uk": "{0}% збільшення швидкості атаки та чарування, якщо ти нещодавно призвав тотем",
 "en": "{0}% increased Attack and Cast Speed if you've summoned a Totem Recently"
 },
@@ -32000,6 +32224,10 @@
 {
 "uk": "{0}% до бонусу критичної шкоди за кожен 1% шансу заблокувати шкоду від атаки",
 "en": "{0}% to Critical Damage Bonus per 1% Chance to Block Attack Damage"
+},
+{
+"uk": "{0}% зменшення швидкості атаки та чарування, якщо нещодавно прикликано тотем",
+"en": "{0}% reduced Attack and Cast Speed if you've summoned a Totem Recently"
 },
 {
 "uk": "Прикликані големи мають {0}% збільшення швидкості відновлення перезаряджання",
@@ -32466,10 +32694,6 @@
 "en": "Spirit Offering grants Minions {0}% increased Critical Hit Chance"
 },
 {
-"uk": "Призвані арбалетники мають {0}% шансу накласти вогняне викриття при влучанні",
-"en": "Summoned Arbalists have {0}% chance to inflict Fire Exposure on Hit"
-},
-{
 "uk": "Вороги, спровоковані твоїми бойовими криками, отримують {0}% зменшення шкоди",
 "en": "Enemies Taunted by your Warcries take {0}% reduced Damage"
 },
@@ -32510,7 +32734,7 @@
 "en": "Conquerors have {0}% increased chance to drop a Conqueror's Exalted Orb"
 },
 {
-"uk": "{0}% зменшення шансу того, що безодні монстри матимуть модифікатори Личборна",
+"uk": "{0}% зменшення шансу того, що монстри Безодні матимуть модифікатори Личборна",
 "en": "{0}% reduced chance for Abyssal monsters to have Lichborn Modifiers"
 },
 {
@@ -32894,6 +33118,14 @@
 "en": "Regenerates {0} life per enemy or\nCorpse consumed over 1 second"
 },
 {
+"uk": "Призвані арбалетники мають {0}% шансу накласти вогняне викриття при влучанні",
+"en": "Summoned Arbalists have {0}% chance to inflict Fire Exposure on Hit"
+},
+{
+"uk": "{0}% зменшення шансу того, що безодні монстри матимуть модифікатори Личборна",
+"en": "{0}% reduced chance for Abyssal monsters to have Lichborn Modifiers"
+},
+{
 "uk": "{0}% зменшення швидкості атаки та чарування, якщо ти нещодавно призвав тотем",
 "en": "{0}% reduced Attack and Cast Speed if you've summoned a Totem Recently"
 },
@@ -33123,10 +33355,6 @@
 "en_one": "Chill Enemy for {0} second when Hit, reducing their Action Speed by 30%"
 },
 {
-"uk": "{0}% збільшення швидкості атаки та чарування, якщо нещодавно призвано тотем",
-"en": "{0}% increased Attack and Cast Speed if you've summoned a Totem Recently"
-},
-{
 "uk": "Додає від {0} до {1} шкоди хаосу, якщо нещодавно отримано критичне влучання",
 "en": "Adds {0} to {1} Chaos Damage if you've taken a Critical Hit Recently"
 },
@@ -33179,6 +33407,10 @@
 "en": "{0}% reduced Attack and Cast Speed while on Consecrated Ground"
 },
 {
+"uk": "{0} до максимальної кількості прикликаних тотемів, які використовують атаки",
+"en": "{0} to maximum number of Summoned Totems which use Attacks"
+},
+{
 "uk": "Кожні 3 с поглинай поруч труп, щоб втратити {0}% від максимального здоров'я",
 "en": "Every 3 seconds, Consume a nearby Corpse to Lose {0}% of maximum Life"
 },
@@ -33197,6 +33429,10 @@
 {
 "uk": "Прислужники мають на {0}% швидший початок перезаряджання енергетичного щита",
 "en": "Minions have {0}% faster start of Energy Shield Recharge"
+},
+{
+"uk": "Уміння тимчасових прислужників мають {0} до ліміту прикликаних прислужників",
+"en": "Temporary Minion Skills have {0} to Limit of Minions summoned"
 },
 {
 "uk": "Dominating Blow може призвати {0} додаткових рідкісних вартових домінування",
@@ -33249,10 +33485,6 @@
 {
 "uk": "{0}% збільшення шкоди від атаки, якщо нещодавно було перевтілення у тварину",
 "en": "{0}% increased Attack Damage if you have Shapeshifted to an Animal form Recently"
-},
-{
-"uk": "{0}% збільшення шкоди від атак за кожен призваний тотем у твоїй присутності",
-"en": "{0}% increased Attack Damage per Summoned Totem in your Presence"
 },
 {
 "uk": "{0}% збільшення швидкості атаки, якщо нещодавно завдано критичного влучання",
@@ -33628,10 +33860,6 @@
 "en": "Stun Threshold is based on {0}% of your Energy Shield instead of Life"
 },
 {
-"uk": "Призвані арбалетники мають {0}% шансу накласти Каліцтво на 4 с при Влучанні",
-"en": "Summoned Arbalists have {0}% chance to Maim for 4 seconds on Hit"
-},
-{
 "uk": "Прикликані скітерботи мають {0}% збільшення відновлення часу перезаряджання",
 "en": "Summoned Skitterbots have {0}% increased Cooldown Recovery"
 },
@@ -33750,10 +33978,6 @@
 {
 "uk": "{0}% зменшення ефекту модифікаторів путівного каменя на не унікальних мапах",
 "en": "{0}% reduced Waystone Modifier Effect on non Unique Maps"
-},
-{
-"uk": "Таблички Безодні також дають {0}% збільшення ефективності безодніх монстрів",
-"en": "Abyss Tablets also provide {0}% increased Effectiveness to Abyssal Monsters"
 },
 {
 "uk": "Таблички Наглядача також дають {0}% збільшення ефективності проти боса мапи",
@@ -34118,6 +34342,22 @@
 "en": "Ritual Altars in Area offer {0}% increased number of Favours"
 },
 {
+"uk": "{0}% збільшення швидкості атаки та чарування, якщо нещодавно призвано тотем",
+"en": "{0}% increased Attack and Cast Speed if you've summoned a Totem Recently"
+},
+{
+"uk": "{0}% збільшення шкоди від атак за кожен призваний тотем у твоїй присутності",
+"en": "{0}% increased Attack Damage per Summoned Totem in your Presence"
+},
+{
+"uk": "Призвані арбалетники мають {0}% шансу накласти Каліцтво на 4 с при Влучанні",
+"en": "Summoned Arbalists have {0}% chance to Maim for 4 seconds on Hit"
+},
+{
+"uk": "Таблички Безодні також дають {0}% збільшення ефективності безодніх монстрів",
+"en": "Abyss Tablets also provide {0}% increased Effectiveness to Abyssal Monsters"
+},
+{
 "uk": "{0}% шанс активувати Розплавлений вибух 16-го рівня при ударі ближнього бою",
 "en": "{0}% chance to Trigger Level 16 Molten Burst on Melee Hit"
 },
@@ -34326,10 +34566,6 @@
 "en": "Gain {0} Life per Elemental Ailment on Enemies Hit with Attacks"
 },
 {
-"uk": "{0}% зменшення швидкості атаки та чарування, якщо нещодавно призвано тотем",
-"en": "{0}% reduced Attack and Cast Speed if you've summoned a Totem Recently"
-},
-{
 "uk": "Spectral Throw завдає збільшеної на {0}% шкоди за кожного ураженого ворога",
 "en": "Spectral Throw deals {0}% increased Damage per Enemy Hit"
 },
@@ -34360,6 +34596,10 @@
 {
 "uk": "{0}% зменшення шкоди від влучань за кожен рівень ворога, що перевищує твій",
 "en": "{0}% reduced Damage with Hits for each Level higher the Enemy is than you"
+},
+{
+"uk": "{0} до максимальної кількості прикликаних тотемів, які накладають закляття",
+"en": "{0} to maximum number of Summoned Totems which cast Spells"
 },
 {
 "uk": "{0}% збільшення швидкості атаки та чарування під час будь-якої дії флакона",
@@ -34548,6 +34788,10 @@
 {
 "uk": "{0}% шанс отримати заряд шалу при критичному влучанні на близькій відстані",
 "en": "{0}% chance to gain a Frenzy Charge on Critical Hit at Close Range"
+},
+{
+"uk": "Прикликані големи відновлюють {0}% свого максимального здоров'я за секунду",
+"en": "Summoned Golems Regenerate {0}% of their maximum Life per second"
 },
 {
 "uk": "{0}% збільшення тривалості поверхонь землі, створених підсиленими уміннями",
@@ -34834,8 +35078,8 @@
 "en": "Splinters contained in Legion Chests in your Maps have {0}% chance to be Duplicated"
 },
 {
-"uk": "Таблички Безодні також дають {0}% зменшення ефективності безодніх монстрів",
-"en": "Abyss Tablets also provide {0}% reduced Effectiveness to Abyssal Monsters"
+"uk": "Таблички Безодні також дають {0}% збільшення ефективності монстрів Безодні",
+"en": "Abyss Tablets also provide {0}% increased Effectiveness to Abyssal Monsters"
 },
 {
 "uk": "Таблички Розлому також дають {0}% збільшення ефективності монстрів Розлому",
@@ -35234,6 +35478,14 @@
 "en": "Ritual Altars in Area offer {0}% reduced number of Favours"
 },
 {
+"uk": "{0}% зменшення швидкості атаки та чарування, якщо нещодавно призвано тотем",
+"en": "{0}% reduced Attack and Cast Speed if you've summoned a Totem Recently"
+},
+{
+"uk": "Таблички Безодні також дають {0}% зменшення ефективності безодніх монстрів",
+"en": "Abyss Tablets also provide {0}% reduced Effectiveness to Abyssal Monsters"
+},
+{
 "uk": "{0}% збільшення порогу оглушення, якщо ти перевтілився у тварину нещодавно",
 "en": "{0}% increased Stun Threshold if you have Shapeshifted to an Animal form Recently"
 },
@@ -35541,10 +35793,6 @@
 "en": "Gain Onslaught for {0} seconds when you Kill a Rare or Unique Enemy"
 },
 {
-"uk": "{0} до максимальної кількості призваних тотемів, які використовують атаки",
-"en": "{0} to maximum number of Summoned Totems which use Attacks"
-},
-{
 "uk": "{0}% збільшення шансу критичного влучання під час володіння двома зброями",
 "en": "{0}% increased Critical Hit Chance while Dual Wielding"
 },
@@ -35567,10 +35815,6 @@
 {
 "uk": "Уся шкода викликає отруєння ворогів, на яких діє принаймні {0} чіпка лози",
 "en": "All Damage inflicts Poison against Enemies affected by at least {0} Grasping Vine"
-},
-{
-"uk": "Уміння тимчасових прислужників мають {0} до ліміту призваних прислужників",
-"en": "Temporary Minion Skills have {0} to Limit of Minions summoned"
 },
 {
 "uk": "Союзники у твоїй присутності мають {0}% до максимального стихійного опору",
@@ -36073,6 +36317,10 @@
 "en": "{0} to Expedition Logbook Difficulty\nReduced number of Respawn Attempts"
 },
 {
+"uk": "Таблички Безодні також дають {0}% зменшення ефективності монстрів Безодні",
+"en": "Abyss Tablets also provide {0}% reduced Effectiveness to Abyssal Monsters"
+},
+{
 "uk": "Таблички Розлому також дають {0}% зменшення ефективності монстрів Розлому",
 "en": "Breach Tablets also provide {0}% reduced Effectiveness to Breach Monsters"
 },
@@ -36481,6 +36729,14 @@
 "en": "Ritual Favours in Map have {0}% increased chance to be Omens"
 },
 {
+"uk": "{0} до максимальної кількості призваних тотемів, які використовують атаки",
+"en": "{0} to maximum number of Summoned Totems which use Attacks"
+},
+{
+"uk": "Уміння тимчасових прислужників мають {0} до ліміту призваних прислужників",
+"en": "Temporary Minion Skills have {0} to Limit of Minions summoned"
+},
+{
 "uk": "{0}% збільшення значень явних модифікаторів фізичної шкоди та шкоди хаосу",
 "en": "{0}% increased Explicit Physical and Chaos Damage Modifier magnitudes"
 },
@@ -36821,10 +37077,6 @@
 "en": "{0}% reduced Maximum Life per socketed Grand Spectrum"
 },
 {
-"uk": "{0} до максимальної кількості призваних тотемів, які накладають закляття",
-"en": "{0} to maximum number of Summoned Totems which cast Spells"
-},
-{
 "uk": "{0}% зменшення шансу критичного влучання під час володіння двома зброями",
 "en": "{0}% reduced Critical Hit Chance while Dual Wielding"
 },
@@ -37030,10 +37282,6 @@
 "en": "{0}% reduced Armour, Evasion and Energy Shield per Frenzy Charge"
 },
 {
-"uk": "Призвані големи відновлюють {0}% свого максимального здоров'я за секунду",
-"en": "Summoned Golems Regenerate {0}% of their maximum Life per second"
-},
-{
 "uk": "Ground Slam має {0}% шанс надати заряд витривалості при\nоглушенні ворога",
 "en": "Ground Slam has a {0}% chance to grant an Endurance Charge when\nyou Stun an Enemy"
 },
@@ -37056,6 +37304,10 @@
 {
 "uk": "Завдає базової хаотичної шкоди, що дорівнює {0}% від твоєї поточної мани",
 "en": "Deals base Chaos Damage equal to {0}% of your Current Mana"
+},
+{
+"uk": "Прикликаний пекельний гончак знову призивається через {0} с після смерті",
+"en": "Summoned Infernal Hound is Resummoned {0} seconds after being Killed"
 },
 {
 "uk": "Закляття втрачають інтенсивність із {0}% зменшеною частотою під час руху",
@@ -37708,6 +37960,14 @@
 {
 "uk": "Прихильності ритуалів на мапі мають {0}% зменшення шансу бути знаменнями",
 "en": "Ritual Favours in Map have {0}% reduced chance to be Omens"
+},
+{
+"uk": "{0} до максимальної кількості призваних тотемів, які накладають закляття",
+"en": "{0} to maximum number of Summoned Totems which cast Spells"
+},
+{
+"uk": "Призвані големи відновлюють {0}% свого максимального здоров'я за секунду",
+"en": "Summoned Golems Regenerate {0}% of their maximum Life per second"
 },
 {
 "uk": "{0}% зменшення значень явних модифікаторів фізичної шкоди та шкоди хаосу",
@@ -38541,11 +38801,11 @@
 "en": "{0}% reduced chance of Rogue Exiles being influenced by Abysses"
 },
 {
-"uk": "{0}% збільшення шансу, що безодні монстри матимуть модифікатори Безодні",
+"uk": "{0}% збільшення шансу, що монстри Безодні матимуть модифікатори Безодні",
 "en": "{0}% increased chance for Abyssal monsters to have Abyssal Modifiers"
 },
 {
-"uk": "Безодні монстри мають {0}% збільшення ефективності за кожну закриту яму",
+"uk": "Монстри Безодні мають {0}% збільшення ефективності за кожну закриту яму",
 "en": "Abyssal Monsters have {0}% increased Effectiveness for each closed Pit"
 },
 {
@@ -38951,6 +39211,14 @@
 {
 "uk": "Безодні на мапі мають {0}% збільшення шансу привести до Безодніх глибин",
 "en": "Abysses in Map have {0}% increased chance to lead to an Abyssal Depths"
+},
+{
+"uk": "{0}% збільшення шансу, що безодні монстри матимуть модифікатори Безодні",
+"en": "{0}% increased chance for Abyssal monsters to have Abyssal Modifiers"
+},
+{
+"uk": "Безодні монстри мають {0}% збільшення ефективності за кожну закриту яму",
+"en": "Abyssal Monsters have {0}% increased Effectiveness for each closed Pit"
 },
 {
 "uk": "Союзники у твоїй зоні присутності завдають на {0}% менше фізичної шкоди",
@@ -39482,6 +39750,10 @@
 "en": "Fire Skills have a {0}% chance to apply Fire Exposure on Hit"
 },
 {
+"uk": "Перші {0} прикликаних прислужників не мають базового резервування духу",
+"en": "First {0} minions summoned have no base spirit reservation"
+},
+{
 "uk": "{0}% зменшення шкоди від Freezing Pulse, якщо нещодавно розбито ворога",
 "en": "{0}% reduced Freezing Pulse Damage if you've Shattered an Enemy Recently"
 },
@@ -39523,10 +39795,6 @@
 "en": "Frostblink has {0}% reduced maximum travel distance"
 },
 {
-"uk": "Призваний пекельний гончак знову призивається через {0} с після смерті",
-"en": "Summoned Infernal Hound is Resummoned {0} seconds after being Killed"
-},
-{
 "uk": "Засліплює ворогів на {0} м перед собою кожні 0.25 с під час блокування",
 "en": "Blind enemies {0} metres in front of you every 0.25 seconds while Blocking"
 },
@@ -39537,6 +39805,10 @@
 {
 "uk": "{0}% збільшення швидкості регенерації мани за кожні 10% втраченої мани",
 "en": "{0}% increased Mana Regeneration Rate per 10% missing Mana"
+},
+{
+"uk": "Відновлення {0}% від максимальної мани на с за кожен прикликаний тотем",
+"en": "Regenerate {0}% of maximum Mana per second for each Summoned Totem"
 },
 {
 "uk": "{0}% зменшення швидкості регенерації мани за кожного піднятого спектра",
@@ -39609,6 +39881,10 @@
 {
 "uk": "Прислужники мають {0}% збільшення швидкості відновлення перезаряджання",
 "en": "Minions have {0}% increased Cooldown Recovery Rate"
+},
+{
+"uk": "Прикликані Raging Spirits мають {0}% збільшення максимального здоров'я",
+"en": "Summoned Raging Spirits have {0}% increased maximum Life"
 },
 {
 "uk": "{0}% зменшення швидкості пересування, якщо нещодавно пришпилено ворога",
@@ -39771,7 +40047,7 @@
 "en": "Abyssal Depths in your Maps have {0}% increased chance to contain a Lich"
 },
 {
-"uk": "{0}% зменшення шансу, що безодні монстри матимуть модифікатори Безодні",
+"uk": "{0}% зменшення шансу, що монстри Безодні матимуть модифікатори Безодні",
 "en": "{0}% reduced chance for Abyssal monsters to have Abyssal Modifiers"
 },
 {
@@ -40241,6 +40517,18 @@
 "en": "Abysses in Map have {0}% reduced chance to lead to an Abyssal Depths"
 },
 {
+"uk": "Монстри Безодні мають {0}% зменшення ефективності за кожну закриту яму",
+"en": "Abyssal Monsters have {0}% reduced Effectiveness for each closed Pit"
+},
+{
+"uk": "Призваний пекельний гончак знову призивається через {0} с після смерті",
+"en": "Summoned Infernal Hound is Resummoned {0} seconds after being Killed"
+},
+{
+"uk": "{0}% зменшення шансу, що безодні монстри матимуть модифікатори Безодні",
+"en": "{0}% reduced chance for Abyssal monsters to have Abyssal Modifiers"
+},
+{
 "uk": "Безодні монстри мають {0}% зменшення ефективності за кожну закриту яму",
 "en": "Abyssal Monsters have {0}% reduced Effectiveness for each closed Pit"
 },
@@ -40662,6 +40950,10 @@
 "en": "{0} to Accuracy Rating per Green Socket on Equipped Bow"
 },
 {
+"uk": "{0}% шанс заблокувати шкоду від атаки за кожного прикликаного скелета",
+"en": "{0}% Chance to Block Attack Damage per Summoned Skeleton"
+},
+{
 "uk": "{0}% шанс заблокувати шкоду від атаки, перебуваючи на освяченій землі",
 "en": "{0}% Chance to Block Attack Damage while on Consecrated Ground"
 },
@@ -40684,6 +40976,10 @@
 {
 "uk": "{0}% збільшення області дії, якщо нещодавно вбито принаймні 5 ворогів",
 "en": "{0}% increased Area of Effect if you've killed at least 5 enemies Recently"
+},
+{
+"uk": "{0}% збільшення області дії за кожного прикликаного Вартового чистоти",
+"en": "{0}% increased Area of Effect for each Summoned Sentinel of Purity"
 },
 {
 "uk": "{0}% збільшення швидкості атаки та чарування за кожен Примарний саван",
@@ -41013,6 +41309,10 @@
 {
 "uk": "Прислужники завдають на {0}% зменшення шкоди, поки на тебе діє Вісник",
 "en": "Minions deal {0}% reduced Damage while you are affected by a Herald"
+},
+{
+"uk": "Прикликані Raging Spirits мають {0}% зменшення максимального здоров'я",
+"en": "Summoned Raging Spirits have {0}% reduced maximum Life"
 },
 {
 "uk": "Прислужники не можуть отримати шкоду протягом {0} с після прикликання",
@@ -41973,6 +42273,10 @@
 "en": "{0}% increased Rarity of Items Dropped by Shattered Enemies"
 },
 {
+"uk": "Големи, прикликані за останні 8 с, завдають збільшеної на {0}% шкоди",
+"en": "Golems Summoned in the past 8 seconds deal {0}% increased Damage"
+},
+{
 "uk": "Відновлюй {0}% від максимального здоров'я на с, поки тебе заморожено",
 "en": "Regenerate {0}% of maximum Life per second while Frozen"
 },
@@ -42021,6 +42325,10 @@
 "en": "Attacks fire {0} additional Projectiles when in Off Hand"
 },
 {
+"uk": "{0}% збільшення шкоди големів за кожен тип прикликаного тобою голема",
+"en": "{0}% increased Golem Damage for each Type of Golem you have Summoned"
+},
+{
 "uk": "{0}% зменшення шансу критичного влучання стрілами, що розгалужуються",
 "en": "{0}% reduced Critical Hit Chance with arrows that Fork"
 },
@@ -42039,6 +42347,10 @@
 {
 "uk": "{0}% зменшення області дії, якщо нещодавно вбито принаймні 5 ворогів",
 "en": "{0}% reduced Area of Effect if you've killed at least 5 enemies Recently"
+},
+{
+"uk": "{0}% зменшення області дії за кожного прикликаного Вартового чистоти",
+"en": "{0}% reduced Area of Effect for each Summoned Sentinel of Purity"
 },
 {
 "uk": "{0}% збільшення Брони, якщо нещодавно використано заряд витривалості",
@@ -42189,10 +42501,6 @@
 "en": "Scorching Ray Debuff applies {0}% Fire Resistance per stage"
 },
 {
-"uk": "Перші {0} призваних прислужників не мають базового резервування духу",
-"en": "First {0} minions summoned have no base spirit reservation"
-},
-{
 "uk": "{0}% збільшення розгубленості Розплавленого за кожну подаровану рибу",
 "en": "{0}% increased Molten One confusion per Fish Gifted"
 },
@@ -42283,10 +42591,6 @@
 "en": "Regenerate {0} Mana per second if you've Hit an Enemy Recently"
 },
 {
-"uk": "Відновлення {0}% від максимальної мани на с за кожен призваний тотем",
-"en": "Regenerate {0}% of maximum Mana per second for each Summoned Totem"
-},
-{
 "uk": "{0}% зменшення резервації умінь за кожні 250 загальних характеристик",
 "en": "{0}% reduced Reservation of Skills per 250 total Attributes"
 },
@@ -42369,10 +42673,6 @@
 {
 "uk": "Кожна одиниця люті також дає тобі {0}% збільшення шкоди прислужників",
 "en": "Every Rage also grants you {0}% increased Minion Damage"
-},
-{
-"uk": "Призвані Raging Spirits мають {0}% збільшення максимального здоров'я",
-"en": "Summoned Raging Spirits have {0}% increased maximum Life"
 },
 {
 "uk": "Прислужники мають {0}% шансу скувати ворогів при влучанні закляттями",
@@ -42461,6 +42761,10 @@
 {
 "uk": "{0}% зменшення величини стихійних станів, що накладаються закляттями",
 "en": "{0}% reduced Magnitude of Elemental Ailments you inflict with Spells"
+},
+{
+"uk": "Прикликані арбалетники мають {0}% шансу залякати на 4 с при влучанні",
+"en": "Summoned Arbalists have {0}% chance to Intimidate for 4 seconds on Hit"
 },
 {
 "uk": "Вороги, покалічені тобою, отримують на {0}% зменшення фізичної шкоди",
@@ -43003,6 +43307,18 @@
 "en": "{0}% reduced pulse speed for each Shock Consumed by the rift"
 },
 {
+"uk": "Перші {0} призваних прислужників не мають базового резервування духу",
+"en": "First {0} minions summoned have no base spirit reservation"
+},
+{
+"uk": "Відновлення {0}% від максимальної мани на с за кожен призваний тотем",
+"en": "Regenerate {0}% of maximum Mana per second for each Summoned Totem"
+},
+{
+"uk": "Призвані Raging Spirits мають {0}% збільшення максимального здоров'я",
+"en": "Summoned Raging Spirits have {0}% increased maximum Life"
+},
+{
 "uk": "{0}% збільшення порогу оглушення, якщо ти не був оглушений нещодавно",
 "en": "{0}% increased Stun Threshold if you haven't been Stunned Recently"
 },
@@ -43371,6 +43687,10 @@
 "en": "Spirit Offering grants {0}% of Physical Damage as Extra Chaos Damage"
 },
 {
+"uk": "{0}% зменшення шкоди големів за кожен тип прикликаного тобою голема",
+"en": "{0}% reduced Golem Damage for each Type of Golem you have Summoned"
+},
+{
 "uk": "{0}% збільшення отриманої шкоди, якщо нещодавно спровоковано ворога",
 "en": "{0}% increased Damage taken if you've Taunted an Enemy Recently"
 },
@@ -43399,20 +43719,12 @@
 "en": "{0}% less Spell Damage with Spells that cost Life"
 },
 {
-"uk": "{0}% шанс заблокувати шкоду від атаки за кожного призваного скелета",
-"en": "{0}% Chance to Block Attack Damage per Summoned Skeleton"
-},
-{
 "uk": "{0}% шанс загострити кровотечу на цілях, по яких ти влучаєш атаками",
 "en": "{0}% chance to Aggravate Bleeding on targets you Hit with Attacks"
 },
 {
 "uk": "{0}% збільшення ефекту Арканного сплеску на тебе під дією «Ясності»",
 "en": "{0}% increased effect of Arcane Surge on you while affected by Clarity"
-},
-{
-"uk": "{0}% збільшення області дії за кожного призваного Вартового чистоти",
-"en": "{0}% increased Area of Effect for each Summoned Sentinel of Purity"
 },
 {
 "uk": "Шкода Клейма Армагеддона пробиває {0}% опору вогню ворога з клеймом",
@@ -43441,6 +43753,10 @@
 {
 "uk": "Атаки мають {0}% шанс скалічити при влучанні по засліплених ворогах",
 "en": "Attacks have {0}% chance to Maim on Hit against Blinded Enemies"
+},
+{
+"uk": "{0}% шанс уникнення стихійних станів за кожного прикликаного голема",
+"en": "{0}% chance to Avoid Elemental Ailments per Summoned Golem"
 },
 {
 "uk": "{0}% збільшення ефективності витрат мани за кожні 10 одиниць данини",
@@ -43779,10 +44095,6 @@
 "en": "Every Rage also grants you {0}% reduced Minion Damage"
 },
 {
-"uk": "Призвані Raging Spirits мають {0}% зменшення максимального здоров'я",
-"en": "Summoned Raging Spirits have {0}% reduced maximum Life"
-},
-{
 "uk": "{0}% збільшення швидкості пересування, якщо спритність нижча за 100",
 "en": "{0}% increased Movement Speed if Dexterity is below 100"
 },
@@ -43873,6 +44185,10 @@
 {
 "uk": "{0}% зменшення прихованості, якщо нещодавно завдано влучання кігтем",
 "en": "{0}% reduced Stealth if you've Hit With a Claw Recently"
+},
+{
+"uk": "Атаки прикликаних арбалетників мають {0}% шанс спричинити кровотечу",
+"en": "Summoned Arbalists' Attacks have {0}% chance to inflict Bleeding"
 },
 {
 "uk": "Підтримувані уміння дають лють, що дорівнює {0}% поглинутої темряви",
@@ -44386,6 +44702,18 @@
 "en": "Delirium Encounters in Map are {0}% less likely to spawn Unique Bosses"
 },
 {
+"uk": "{0}% шанс заблокувати шкоду від атаки за кожного призваного скелета",
+"en": "{0}% Chance to Block Attack Damage per Summoned Skeleton"
+},
+{
+"uk": "{0}% збільшення області дії за кожного призваного Вартового чистоти",
+"en": "{0}% increased Area of Effect for each Summoned Sentinel of Purity"
+},
+{
+"uk": "Призвані Raging Spirits мають {0}% зменшення максимального здоров'я",
+"en": "Summoned Raging Spirits have {0}% reduced maximum Life"
+},
+{
 "uk": "{0}% зменшення порогу оглушення, якщо ти не був оглушений нещодавно",
 "en": "{0}% reduced Stun Threshold if you haven't been Stunned Recently"
 },
@@ -44742,10 +45070,6 @@
 "en": "{0}% chance to gain an Endurance Charge when you gain a Power Charge"
 },
 {
-"uk": "Големи, призвані за останні 8 с, завдають збільшеної на {0}% шкоди",
-"en": "Golems Summoned in the past 8 seconds deal {0}% increased Damage"
-},
-{
 "uk": "Прислужники завдають від {0} до {1} додаткової шкоди від блискавки",
 "en": "Minions deal {0} to {1} additional Lightning Damage"
 },
@@ -44806,10 +45130,6 @@
 "en": "{0}% increased Ice Spear Critical Hit Chance in second form"
 },
 {
-"uk": "{0}% збільшення шкоди големів за кожен тип призваного тобою голема",
-"en": "{0}% increased Golem Damage for each Type of Golem you have Summoned"
-},
-{
 "uk": "{0}% зменшення отриманої шкоди, якщо нещодавно спровоковано ворога",
 "en": "{0}% reduced Damage taken if you've Taunted an Enemy Recently"
 },
@@ -44862,10 +45182,6 @@
 {
 "uk": "{0}% зменшення ефекту Арканного сплеску на тебе під дією «Ясності»",
 "en": "{0}% reduced effect of Arcane Surge on you while affected by Clarity"
-},
-{
-"uk": "{0}% зменшення області дії за кожного призваного Вартового чистоти",
-"en": "{0}% reduced Area of Effect for each Summoned Sentinel of Purity"
 },
 {
 "uk": "{0}% зменшення швидкості атаки та чарування, поки діє невловимість",
@@ -45262,10 +45578,6 @@
 {
 "uk": "Шкода Клейма шторму пробиває {0}% опору блискавці ворога з клеймом",
 "en": "Storm Brand Damage Penetrates {0}% of Branded Enemy's Lightning Resistance"
-},
-{
-"uk": "Призвані арбалетники мають {0}% шансу залякати на 4 с при влучанні",
-"en": "Summoned Arbalists have {0}% chance to Intimidate for 4 seconds on Hit"
 },
 {
 "uk": "{0}% менше накопичення оглушення проти ворогів із повним здоров'ям",
@@ -45761,6 +46073,22 @@
 "en": "Breach Hives in Map have {0} additional waves of Hiveborn Monsters"
 },
 {
+"uk": "Големи, призвані за останні 8 с, завдають збільшеної на {0}% шкоди",
+"en": "Golems Summoned in the past 8 seconds deal {0}% increased Damage"
+},
+{
+"uk": "{0}% збільшення шкоди големів за кожен тип призваного тобою голема",
+"en": "{0}% increased Golem Damage for each Type of Golem you have Summoned"
+},
+{
+"uk": "{0}% зменшення області дії за кожного призваного Вартового чистоти",
+"en": "{0}% reduced Area of Effect for each Summoned Sentinel of Purity"
+},
+{
+"uk": "Призвані арбалетники мають {0}% шансу залякати на 4 с при влучанні",
+"en": "Summoned Arbalists have {0}% chance to Intimidate for 4 seconds on Hit"
+},
+{
 "uk": "{0}% збільшення швидкості атак, якщо ти нещодавно отримав влучання",
 "en": "{0}% increased Attack Speed if you've been Hit Recently"
 },
@@ -46149,10 +46477,6 @@
 "en": "{0}% increased Evasion Rating if you have been Hit Recently"
 },
 {
-"uk": "{0}% зменшення шкоди големів за кожен тип призваного тобою голема",
-"en": "{0}% reduced Golem Damage for each Type of Golem you have Summoned"
-},
-{
 "uk": "{0}% менше фізичної шкоди при максимальній кількості зарядів шалу",
 "en": "{0}% less Physical Damage while at maximum Frenzy Charges"
 },
@@ -46231,10 +46555,6 @@
 {
 "uk": "{0}% збільшення швидкості атаки, якщо ти маєш щонайменше 600 сили",
 "en": "{0}% increased Attack Speed if you have at least 600 Strength"
-},
-{
-"uk": "{0}% шанс уникнення стихійних станів за кожного призваного голема",
-"en": "{0}% chance to Avoid Elemental Ailments per Summoned Golem"
 },
 {
 "uk": "Твої вежі задухи також дають {0}% зменшення швидкості пересування",
@@ -46561,6 +46881,10 @@
 "en": "{0}% less Physical Damage Taken while on Full Energy Shield"
 },
 {
+"uk": "{0}% збільшення максимальної кількості прикликаних Raging Spirits",
+"en": "{0}% increased Maximum number of Summoned Raging Spirits"
+},
+{
 "uk": "{0}% зменшення фізичної шкоди уміннями, що мають витрати здоров'я",
 "en": "{0}% reduced Physical Damage with Skills that Cost Life"
 },
@@ -46619,10 +46943,6 @@
 {
 "uk": "Енергетичні клинки мають {0}% зменшення шансу критичного влучання",
 "en": "Energy Blades have {0}% reduced Critical Hit Chance"
-},
-{
-"uk": "Атаки призваних арбалетників мають {0}% шанс спричинити кровотечу",
-"en": "Summoned Arbalists' Attacks have {0}% chance to inflict Bleeding"
 },
 {
 "uk": "Вороги, скалічені тобою, отримують {0}% збільшення фізичної шкоди",
@@ -47196,6 +47516,18 @@
 {
 "uk": "{0}% збільшення кількості путівних каменів, що знаходяться в мапі",
 "en": "{0}% increased Quantity of Waystones found in Map"
+},
+{
+"uk": "{0}% зменшення шкоди големів за кожен тип призваного тобою голема",
+"en": "{0}% reduced Golem Damage for each Type of Golem you have Summoned"
+},
+{
+"uk": "{0}% шанс уникнення стихійних станів за кожного призваного голема",
+"en": "{0}% chance to Avoid Elemental Ailments per Summoned Golem"
+},
+{
+"uk": "Атаки призваних арбалетників мають {0}% шанс спричинити кровотечу",
+"en": "Summoned Arbalists' Attacks have {0}% chance to inflict Bleeding"
 },
 {
 "uk": "У зоні є {0} додаткових груп із дзеркальними рідкісними монстрами",
@@ -47864,6 +48196,10 @@
 "en": "{0}% increased Stun Buildup per 10 Tribute"
 },
 {
+"uk": "Прикликані святі реліквії мають {0}% збільшення ефекту посилення",
+"en": "Summoned Holy Relics have {0}% increased Buff Effect"
+},
+{
 "uk": "Ice Spear пролітає на {0}% збільшену відстань перед зміною форми",
 "en": "Ice Spear travels {0}% increased distance before changing forms"
 },
@@ -47980,12 +48316,20 @@
 "en": "{0}% increased Movement Speed while you have Infusion"
 },
 {
+"uk": "{0}% збільшення швидкості пересування за кожен прикликаний тотем",
+"en": "{0}% increased Movement Speed per Summoned Totem"
+},
+{
 "uk": "Накладай нешкідливі стани так, ніби завдаєш на {0}% більше шкоди",
 "en": "Inflict non-Damaging Ailments as though dealing {0}% more Damage"
 },
 {
 "uk": "Уміння з блискавкою, що не є снарядами, б'ють ланцюгом {0} разів",
 "en": "Non-Projectile Chaining Lightning Skills Chain {0} times"
+},
+{
+"uk": "{0}% зменшення максимальної кількості прикликаних Raging Spirits",
+"en": "{0}% reduced Maximum number of Summoned Raging Spirits"
 },
 {
 "uk": "Кожні 10 одиниць люті також дають {0}% збільшення фізичної шкоди",
@@ -48026,10 +48370,6 @@
 {
 "uk": "{0}% до всіх стихійних опорів за кожну руну у твоєму спорядженні",
 "en": "{0}% to all Elemental Resistances per Rune in your Equipment"
-},
-{
-"uk": "{0}% зменшення швидкості атаки при використанні «Snipe пострілу»",
-"en": "{0}% reduced Attack Speed with Snipe"
 },
 {
 "uk": "{0}% збільшення шкоди заклять за кожні 10 незарезервованого духу",
@@ -48562,6 +48902,10 @@
 "en": "{0}% increased Quantity of Wombgifts found in Map"
 },
 {
+"uk": "{0}% зменшення швидкості атаки при використанні «Snipe пострілу»",
+"en": "{0}% reduced Attack Speed with Snipe"
+},
+{
 "uk": "{0}% збільшення швидкості атаки та чарування, поки ти невловимий",
 "en": "{0}% increased Attack and Cast Speed while Elusive"
 },
@@ -48917,6 +49261,10 @@
 {
 "uk": "{0}% зменшення тривалості оглушення ворогів із повним здоров'ям",
 "en": "{0}% reduced Stun Duration against Enemies that are on Full Life"
+},
+{
+"uk": "{0}% додаткового зменшення фізичної шкоди з прикликаним тотемом",
+"en": "{0}% additional Physical Damage Reduction with an Summoned Totem"
 },
 {
 "uk": "Близькі вороги мають {0}% зменшення відновлення після оглушення",
@@ -49419,6 +49767,10 @@
 "en": "{0}% increased Movement Speed for each Poison on you"
 },
 {
+"uk": "{0}% зменшення швидкості пересування за кожен прикликаний тотем",
+"en": "{0}% reduced Movement Speed per Summoned Totem"
+},
+{
 "uk": "Накладай нешкідливі стани так, ніби завдаєш на {0}% менше шкоди",
 "en": "Inflict non-Damaging Ailments as though dealing {0}% less Damage"
 },
@@ -49433,10 +49785,6 @@
 {
 "uk": "Влучання мають {0}% шанс завдати на 50% більше шкоди по області",
 "en": "Hits have {0}% chance to deal 50% more Area Damage"
-},
-{
-"uk": "{0}% збільшення максимальної кількості призваних Raging Spirits",
-"en": "{0}% increased Maximum number of Summoned Raging Spirits"
 },
 {
 "uk": "Кожні 10 одиниць люті також дають {0}% зменшення фізичної шкоди",
@@ -49525,6 +49873,10 @@
 {
 "uk": "Посилення «Сталева шкіра» може поглинути зменшену на {0}% шкоду",
 "en": "Steelskin Buff can take {0}% reduced amount of Damage"
+},
+{
+"uk": "Прикликані арбалетники мають {0}% шансу завдати подвійної шкоди",
+"en": "Summoned Arbalists have {0}% chance to deal Double Damage"
 },
 {
 "uk": "Підтримувані уміння мають {0}% менше швидкості переміщення бурі",
@@ -50083,6 +50435,10 @@
 "en": "{0}% increased Expedition Explosive Placement Range in Map"
 },
 {
+"uk": "{0}% збільшення максимальної кількості призваних Raging Spirits",
+"en": "{0}% increased Maximum number of Summoned Raging Spirits"
+},
+{
 "uk": "Вороги, яких ти спровокував, отримують на {0}% збільшення шкоди",
 "en": "Enemies Taunted by you take {0}% increased Damage"
 },
@@ -50456,6 +50812,10 @@
 "en": "{0}% reduced Attack Speed if you've Attacked Recently"
 },
 {
+"uk": "Прикликані вартові панування завдають збільшеної на {0}% шкоди",
+"en": "Summoned Sentinels of Dominance deal {0}% increased Damage"
+},
+{
 "uk": "Прислужники завдають від {0} до {1} додаткової шкоди від вогню",
 "en": "Minions deal {0} to {1} additional Fire Damage"
 },
@@ -50550,6 +50910,10 @@
 {
 "uk": "{0}% зменшення величини проштрикування, накладеного закляттями",
 "en": "{0}% reduced Magnitude of Imaples inflicted with Spells"
+},
+{
+"uk": "Прикликані Вартові Абсолюції мають {0}% збільшення області дії",
+"en": "Summoned Sentinels of Absolution have {0}% increased Area of Effect"
 },
 {
 "uk": "{0}% збільшення величини завданого тобою безоднього виснаження",
@@ -50880,10 +51244,6 @@
 "en": "Hits are Resisted by {0}% Lightning Resistance instead of target's value"
 },
 {
-"uk": "Призвані святі реліквії мають {0}% збільшення ефекту посилення",
-"en": "Summoned Holy Relics have {0}% increased Buff Effect"
-},
-{
 "uk": "Накладання викриття блискавки на {0} с при електризації ворога",
 "en": "Inflict Lightning Exposure for {0} seconds when you Electrocute an Enemy"
 },
@@ -51028,20 +51388,12 @@
 "en": "{0}% reduced Movement Speed for each Poison on you"
 },
 {
-"uk": "{0}% збільшення швидкості пересування за кожен призваний тотем",
-"en": "{0}% increased Movement Speed per Summoned Totem"
-},
-{
 "uk": "Початкові удари мають {0}% зменшення шансу критичного влучання",
 "en": "Opening Blows have {0}% reduced Critical Hit Chance"
 },
 {
 "uk": "{0}% шанс отримати заряд витривалості щосекунди під час потоку",
 "en": "{0}% chance to gain an Endurance Charge each second while Channelling"
-},
-{
-"uk": "{0}% зменшення максимальної кількості призваних Raging Spirits",
-"en": "{0}% reduced Maximum number of Summoned Raging Spirits"
 },
 {
 "uk": "{0}% збільшення тривалості ефекту уміння з постійними уміннями",
@@ -51078,6 +51430,11 @@
 {
 "uk": "Ти та твої прислужники отримуєте {0}% зменшення відбитої шкоди",
 "en": "You and your Minions take {0}% reduced Reflected Damage"
+},
+{
+"uk": "Прикликані големи знову прикликаються через {0} с після смерті",
+"en": "Summoned Golems are Resummoned {0} seconds after being Killed",
+"en_one": "Summoned Golems are Resummoned {0} second after being Killed"
 },
 {
 "uk": "Отримуй {0} шкоди хаосу за секунду за кожен заряд витривалості",
@@ -51118,6 +51475,10 @@
 {
 "uk": "{0}% збільшення духу за кожен екіпірований осквернений предмет",
 "en": "{0}% increased Spirit for each Corrupted Item Equipped"
+},
+{
+"uk": "Прикликані арбалетники мають {0}% шансу розчавити при влучанні",
+"en": "Summoned Arbalists have {0}% chance to Crush on Hit"
 },
 {
 "uk": "{0}% шансу перевищення для тріщин розгалузитися додатковий раз",
@@ -51683,6 +52044,18 @@
 "en": "{0}% increased number of Rare Expedition Monsters in Map"
 },
 {
+"uk": "Призвані святі реліквії мають {0}% збільшення ефекту посилення",
+"en": "Summoned Holy Relics have {0}% increased Buff Effect"
+},
+{
+"uk": "{0}% збільшення швидкості пересування за кожен призваний тотем",
+"en": "{0}% increased Movement Speed per Summoned Totem"
+},
+{
+"uk": "{0}% зменшення максимальної кількості призваних Raging Spirits",
+"en": "{0}% reduced Maximum number of Summoned Raging Spirits"
+},
+{
 "uk": "{0}% збільшення значень явних модифікаторів негативних ефектів",
 "en": "{0}% increased Explicit Ailment Modifier magnitudes"
 },
@@ -52067,10 +52440,6 @@
 "en": "{0}% chance to Poison on Hit during any Flask Effect"
 },
 {
-"uk": "{0}% додаткового зменшення фізичної шкоди з призваним тотемом",
-"en": "{0}% additional Physical Damage Reduction with an Summoned Totem"
-},
-{
 "uk": "{0}% збільшення глобальної фізичної шкоди під час замороження",
 "en": "{0}% increased Global Physical Damage while Frozen"
 },
@@ -52143,6 +52512,10 @@
 "en": "{0}% reduced Mana Regeneration Rate while stationary"
 },
 {
+"uk": "Прикликані Вартові Абсолюції мають {0}% зменшення області дії",
+"en": "Summoned Sentinels of Absolution have {0}% reduced Area of Effect"
+},
+{
 "uk": "{0}% зменшення величини завданого тобою безоднього виснаження",
 "en": "{0}% reduced Magnitude of Abyssal Wasting you inflict"
 },
@@ -52213,6 +52586,10 @@
 {
 "uk": "Твої вежі прикликання прикликають {0} додаткових прислужників",
 "en": "Your Summoning Towers summon {0} additional Minions"
+},
+{
+"uk": "Прикликані големи із падалі завдають на {0}% збільшення шкоди",
+"en": "Summoned Carrion Golems deal {0}% increased Damage"
 },
 {
 "uk": "Народжені предмети мають {0}% шанс бути мнемонічними кільцями",
@@ -52599,10 +52976,6 @@
 "en": "{0}% chance to drop Burning Ground on Death, lasting 3 seconds"
 },
 {
-"uk": "{0}% зменшення швидкості пересування за кожен призваний тотем",
-"en": "{0}% reduced Movement Speed per Summoned Totem"
-},
-{
 "uk": "{0}% збільшення величини нешкідливих станів, які ти накладаєш",
 "en": "{0}% increased Magnitude of Non-Damaging Ailments you inflict"
 },
@@ -52673,10 +53046,6 @@
 {
 "uk": "{0}% збільшення тривалості оглушення за кожні 15 одиниць сили",
 "en": "{0}% increased Stun Duration per 15 Strength"
-},
-{
-"uk": "Призвані арбалетники мають {0}% шансу завдати подвійної шкоди",
-"en": "Summoned Arbalists have {0}% chance to deal Double Damage"
 },
 {
 "uk": "Прикликаний жнець має {0}% до множника фізичної шкоди з часом",
@@ -53238,6 +53607,18 @@
 "en": "Map has {0}% increased chance to contain Rogue Exiles"
 },
 {
+"uk": "{0}% додаткового зменшення фізичної шкоди з призваним тотемом",
+"en": "{0}% additional Physical Damage Reduction with an Summoned Totem"
+},
+{
+"uk": "{0}% зменшення швидкості пересування за кожен призваний тотем",
+"en": "{0}% reduced Movement Speed per Summoned Totem"
+},
+{
+"uk": "Призвані арбалетники мають {0}% шансу завдати подвійної шкоди",
+"en": "Summoned Arbalists have {0}% chance to deal Double Damage"
+},
+{
 "uk": "{0}% зменшення значень явних модифікаторів негативних ефектів",
 "en": "{0}% reduced Explicit Ailment Modifier magnitudes"
 },
@@ -53587,10 +53968,6 @@
 "en": "Ancestral Protector Totem deals {0}% reduced Damage"
 },
 {
-"uk": "Призвані вартові панування завдають збільшеної на {0}% шкоди",
-"en": "Summoned Sentinels of Dominance deal {0}% increased Damage"
-},
-{
 "uk": "Закликані вартові панування завдають на {0}% зменшення шкоди",
 "en": "Summoned Sentinels of Dominance deal {0}% reduced Damage"
 },
@@ -53605,6 +53982,10 @@
 {
 "uk": "{0}% шанс уникнення стихійних станів за кожен Великий спектр",
 "en": "{0}% chance to Avoid Elemental Ailments per Grand Spectrum"
+},
+{
+"uk": "{0}% збільшення шкоди големів за кожного прикликаного голема",
+"en": "{0}% increased Golem Damage per Summoned Golem"
 },
 {
 "uk": "{0}% зменшення швидкості атаки за кожні 400 одиниць точності",
@@ -53642,10 +54023,6 @@
 {
 "uk": "Влучання цією зброєю проштрикують заморожених ворогів {0} р.",
 "en": "Hits with this Weapon Impale Frozen Enemies {0} times"
-},
-{
-"uk": "Призвані Вартові Абсолюції мають {0}% збільшення області дії",
-"en": "Summoned Sentinels of Absolution have {0}% increased Area of Effect"
 },
 {
 "uk": "{0}% збільшення рейтингу точності за кожні 10 одиниць данини",
@@ -53710,6 +54087,14 @@
 {
 "uk": "{0}% шансу заблокувати шкоду від атаки, поки діє «Рішучість»",
 "en": "{0}% Chance to Block Attack Damage while affected by Determination"
+},
+{
+"uk": "Прикликані големи із падалі завдають на {0}% зменшення шкоди",
+"en": "Summoned Carrion Golems deal {0}% reduced Damage"
+},
+{
+"uk": "Прикликані големи із падалі мають {0}% до опору всім стихіям",
+"en": "Summoned Carrion Golems have {0}% to all Elemental Resistances"
 },
 {
 "uk": "Рідкісні монстри Розлому скидають {0} додаткових інкубаторів",
@@ -53882,6 +54267,10 @@
 {
 "uk": "Гравці мають {0}% більше Ухилення за кожні 25% рівня тривоги",
 "en": "Players have {0}% more Evasion per 25% Alert Level"
+},
+{
+"uk": "Прикликані вартові чистоти мають {0}% збільшення області дії",
+"en": "Summoned Sentinels of Purity have {0}% increased Area of Effect"
 },
 {
 "uk": "{0}% збільшення шкоди від влучань по ворогах під дією станів",
@@ -54160,8 +54549,8 @@
 "en": "{0}% reduced Stun Duration per 15 Strength"
 },
 {
-"uk": "Призвані арбалетники мають {0}% шансу розчавити при влучанні",
-"en": "Summoned Arbalists have {0}% chance to Crush on Hit"
+"uk": "Прикликані арбалетники мають {0}% збільшення швидкості атаки",
+"en": "Summoned Arbalists have {0}% increased Attack Speed"
 },
 {
 "uk": "{0}% шансу завдати шкоди від шипів ворогам, яких ти зачіпаєш",
@@ -54684,6 +55073,18 @@
 "en": "{0}% chance to gain an additional Crystal from Vaal Beacons in Map"
 },
 {
+"uk": "Призвані вартові панування завдають збільшеної на {0}% шкоди",
+"en": "Summoned Sentinels of Dominance deal {0}% increased Damage"
+},
+{
+"uk": "Призвані Вартові Абсолюції мають {0}% збільшення області дії",
+"en": "Summoned Sentinels of Absolution have {0}% increased Area of Effect"
+},
+{
+"uk": "Призвані арбалетники мають {0}% шансу розчавити при влучанні",
+"en": "Summoned Arbalists have {0}% chance to Crush on Hit"
+},
+{
 "uk": "{0}% збільшення порогу станів та оглушення, коли ти оточений",
 "en": "{0}% increased Ailment and Stun Threshold while Surrounded"
 },
@@ -55063,6 +55464,10 @@
 "en": "{0}% chance to gain a Power Charge on Non-Critical Hit"
 },
 {
+"uk": "Прикликані Raging Spirits завдають збільшеної на {0}% шкоди",
+"en": "Summoned Raging Spirits deal {0}% increased Damage"
+},
+{
 "uk": "{0}% шанс змусити ворогів із кровотечею тікати при влучанні",
 "en": "{0}% Chance to cause Bleeding Enemies to Flee on hit"
 },
@@ -55087,6 +55492,10 @@
 "en": "Minions have {0}% chance to Blind Enemies on hit"
 },
 {
+"uk": "{0}% зменшення шкоди големів за кожного прикликаного голема",
+"en": "{0}% reduced Golem Damage per Summoned Golem"
+},
+{
 "uk": "Від {0} до {1} доданої шкоди від холоду за кожен заряд шалу",
 "en": "{0} to {1} Added Cold Damage per Frenzy Charge"
 },
@@ -55097,10 +55506,6 @@
 {
 "uk": "{0}% збільшення стихійної шкоди за кожен божественний заряд",
 "en": "{0}% increased Elemental Damage per Divine Charge"
-},
-{
-"uk": "Призвані Вартові Абсолюції мають {0}% зменшення області дії",
-"en": "Summoned Sentinels of Absolution have {0}% reduced Area of Effect"
 },
 {
 "uk": "{0}% зменшення рейтингу точності за кожні 10 одиниць данини",
@@ -55217,10 +55622,6 @@
 {
 "uk": "Твої вежі кам'яного погляду мають {0}% зменшення тривалості",
 "en": "Your Stone Gaze Towers have {0}% reduced Duration"
-},
-{
-"uk": "Призвані големи із падалі завдають на {0}% збільшення шкоди",
-"en": "Summoned Carrion Golems deal {0}% increased Damage"
 },
 {
 "uk": "народжені предмети мають {0}% шанс бути створеними з ''Еш''",
@@ -55415,6 +55816,10 @@
 "en": "Herald of Agony has {0}% increased Mana Reservation Efficiency"
 },
 {
+"uk": "Прикликані вартові чистоти мають {0}% зменшення області дії",
+"en": "Summoned Sentinels of Purity have {0}% reduced Area of Effect"
+},
+{
 "uk": "{0}% збільшення накопичення знерухомлення проти конструктів",
 "en": "{0}% increased Immobilisation buildup against Constructs"
 },
@@ -55429,6 +55834,14 @@
 {
 "uk": "Consecrated Path має {0}% збільшення дальності телепортації",
 "en": "Consecrated Path has {0}% increased teleport range"
+},
+{
+"uk": "Прикликані святі реліквії мають {0}% збільшення області дії",
+"en": "Summoned Holy Relics have {0}% increased Area of Effect"
+},
+{
+"uk": "Прикликані святі реліквії завдають збільшеної на {0}% шкоди",
+"en": "Summoned Holy Relics deal {0}% increased Damage"
 },
 {
 "uk": "Розщеплення сталі має {0}% шанс не споживати сталеві уламки",
@@ -55651,11 +56064,6 @@
 "en": "Damage Penetrates {0}% Lightning Resistance while affected by Wrath"
 },
 {
-"uk": "Призвані големи знову призиваються через {0} с після смерті",
-"en": "Summoned Golems are Resummoned {0} seconds after being Killed",
-"en_one": "Summoned Golems are Resummoned {0} second after being Killed"
-},
-{
 "uk": "Атаки, посилені Seismic Cry, завдають {0}% збільшення шкоди",
 "en": "Attacks Exerted by Seismic Cry deal {0}% increased Damage"
 },
@@ -55675,6 +56083,10 @@
 {
 "uk": "Клеймо шторму має {0}% шанс ударити ланцюгом додатковий раз",
 "en": "Storm Brand has a {0}% chance to Chain an additional time"
+},
+{
+"uk": "Прикликані арбалетники мають {0}% зменшення швидкості атаки",
+"en": "Summoned Arbalists have {0}% reduced Attack Speed"
 },
 {
 "uk": "Спогади, розміщені в цій локації, мають рівень на {0} вищий",
@@ -56209,6 +56621,11 @@
 "en": "{0}% less Knockback distance per stage lost"
 },
 {
+"uk": "Ліміт: {0} прикликаних прислужників-захисників прислужників",
+"en": "Limit {0} Summoned Wardbound Minions",
+"en_one": "Limit {0} Summoned Wardbound Minion"
+},
+{
 "uk": "Посилені атаки завдають додатково {0}% шкоди як шкоду хаосу",
 "en": "Empowered Attacks Gain {0}% of damage as extra Chaos damage"
 },
@@ -56219,6 +56636,19 @@
 {
 "uk": "Розломи на мапі створюють {0} додаткових рідкісних монстрів",
 "en": "Breaches in Map spawn {0} additional Rare Monsters"
+},
+{
+"uk": "Призвані Вартові Абсолюції мають {0}% зменшення області дії",
+"en": "Summoned Sentinels of Absolution have {0}% reduced Area of Effect"
+},
+{
+"uk": "Призвані големи із падалі завдають на {0}% збільшення шкоди",
+"en": "Summoned Carrion Golems deal {0}% increased Damage"
+},
+{
+"uk": "Призвані големи знову призиваються через {0} с після смерті",
+"en": "Summoned Golems are Resummoned {0} seconds after being Killed",
+"en_one": "Summoned Golems are Resummoned {0} second after being Killed"
 },
 {
 "uk": "{0}% збільшення значень явних модифікаторів шкоди заклинача",
@@ -56533,6 +56963,10 @@
 "en": "{0}% increased Armour while Chilled or Frozen"
 },
 {
+"uk": "Прикликані Raging Spirits завдають зменшеної на {0}% шкоди",
+"en": "Summoned Raging Spirits deal {0}% reduced Damage"
+},
+{
 "uk": "«Стріла-блискавка» та її клони мають {0}% збільшення шкоди",
 "en": "Blink Arrow and Blink Arrow Clones have {0}% increased Damage"
 },
@@ -56555,10 +56989,6 @@
 {
 "uk": "Blood Rage надає додаткове {0}% збільшення швидкості атаки",
 "en": "Blood Rage grants additional {0}% increased Attack Speed"
-},
-{
-"uk": "{0}% збільшення шкоди големів за кожного призваного голема",
-"en": "{0}% increased Golem Damage per Summoned Golem"
 },
 {
 "uk": "{0}% шанс, що використані флакони не споживатимуть зарядів",
@@ -56688,14 +57118,6 @@
 {
 "uk": "Твої вежі шокової хвилі повторюють дію додатково {0} разів",
 "en": "Your Shock Nova Towers repeats {0} additional Times"
-},
-{
-"uk": "Призвані големи із падалі завдають на {0}% зменшення шкоди",
-"en": "Summoned Carrion Golems deal {0}% reduced Damage"
-},
-{
-"uk": "Призвані големи із падалі мають {0}% до опору всім стихіям",
-"en": "Summoned Carrion Golems have {0}% to all Elemental Resistances"
 },
 {
 "uk": "З рідкісних монстрів розлому випадає додатково {0} каменів",
@@ -56858,8 +57280,8 @@
 "en": "Herald of Agony has {0}% reduced Mana Reservation Efficiency"
 },
 {
-"uk": "Призвані вартові чистоти мають {0}% збільшення області дії",
-"en": "Summoned Sentinels of Purity have {0}% increased Area of Effect"
+"uk": "Прикликаний повзун агонії випускає {0} додаткових снарядів",
+"en": "Summoned Agony Crawler fires {0} additional Projectiles"
 },
 {
 "uk": "{0}% шанс скувати ворогів, на яких поширюється твоя отрута",
@@ -56880,6 +57302,14 @@
 {
 "uk": "Влучання мають опір {0}% опору вогню замість значення цілі",
 "en": "Hits are Resisted by {0}% Fire Resistance instead of target's value"
+},
+{
+"uk": "Прикликані святі реліквії мають {0}% зменшення області дії",
+"en": "Summoned Holy Relics have {0}% reduced Area of Effect"
+},
+{
+"uk": "Прикликані святі реліквії завдають на {0}% зменшення шкоди",
+"en": "Summoned Holy Relics deal {0}% reduced Damage"
 },
 {
 "uk": "{0}% збільшення величини підпалу проти заморожених ворогів",
@@ -57140,10 +57570,6 @@
 {
 "uk": "{0}% шанс, що влучання заклять по тобі спричинять отруєння",
 "en": "{0}% chance for Spell Hits against you to inflict Poison"
-},
-{
-"uk": "Призвані арбалетники мають {0}% збільшення швидкості атаки",
-"en": "Summoned Arbalists have {0}% increased Attack Speed"
 },
 {
 "uk": "{0}% збільшення шкоди від шипів за кожні 10 одиниць данини",
@@ -57684,6 +58110,26 @@
 "en": "Map has {0}% reduced chance to contain Rogue Exiles"
 },
 {
+"uk": "{0}% збільшення шкоди големів за кожного призваного голема",
+"en": "{0}% increased Golem Damage per Summoned Golem"
+},
+{
+"uk": "Призвані големи із падалі завдають на {0}% зменшення шкоди",
+"en": "Summoned Carrion Golems deal {0}% reduced Damage"
+},
+{
+"uk": "Призвані големи із падалі мають {0}% до опору всім стихіям",
+"en": "Summoned Carrion Golems have {0}% to all Elemental Resistances"
+},
+{
+"uk": "Призвані вартові чистоти мають {0}% збільшення області дії",
+"en": "Summoned Sentinels of Purity have {0}% increased Area of Effect"
+},
+{
+"uk": "Призвані арбалетники мають {0}% збільшення швидкості атаки",
+"en": "Summoned Arbalists have {0}% increased Attack Speed"
+},
+{
 "uk": "{0}% зменшення значень явних модифікаторів шкоди заклинача",
 "en": "{0}% reduced Explicit Caster Damage Modifier magnitudes"
 },
@@ -58032,10 +58478,6 @@
 "en": "Every 10 seconds, gain {0}% increased Elemental Damage for 4 seconds"
 },
 {
-"uk": "Призвані Raging Spirits завдають збільшеної на {0}% шкоди",
-"en": "Summoned Raging Spirits deal {0}% increased Damage"
-},
-{
 "uk": "«Стріла-блискавка» та її клони мають {0}% зменшення шкоди",
 "en": "Blink Arrow and Blink Arrow Clones have {0}% reduced Damage"
 },
@@ -58062,10 +58504,6 @@
 {
 "uk": "{0}% фізичної шкоди віднімається від мани перед здоров'ям",
 "en": "{0}% of Physical Damage is taken from Mana before Life"
-},
-{
-"uk": "{0}% зменшення шкоди големів за кожного призваного голема",
-"en": "{0}% reduced Golem Damage per Summoned Golem"
 },
 {
 "uk": "{0}% збільшення шкоди від ближнього бою під час зміцнення",
@@ -58146,6 +58584,10 @@
 {
 "uk": "{0}% зменшення отриманої шкоди за кожні 10 одиниць данини",
 "en": "{0}% reduced damage taken per 10 Tribute"
+},
+{
+"uk": "{0} до максимальної кількості прикликаних святих реліквій",
+"en": "{0} to maximum number of Summoned Holy Relics"
 },
 {
 "uk": "{0}% зменшення ефекту посилення Бойового Battlemage's Cry",
@@ -58349,10 +58791,6 @@
 "en": "Players have {0}% more Armour per 25% Alert Level"
 },
 {
-"uk": "Призвані вартові чистоти мають {0}% зменшення області дії",
-"en": "Summoned Sentinels of Purity have {0}% reduced Area of Effect"
-},
-{
 "uk": "{0}% зменшення шкоди від влучань по ворогах із кровотечею",
 "en": "{0}% reduced Damage with Hits against Bleeding Enemies"
 },
@@ -58363,14 +58801,6 @@
 {
 "uk": "Влучання по тобі ігнорують {0}% фізичного зменшення шкоди",
 "en": "Hits against you Overwhelm {0}% of Physical Damage Reduction"
-},
-{
-"uk": "Призвані святі реліквії мають {0}% збільшення області дії",
-"en": "Summoned Holy Relics have {0}% increased Area of Effect"
-},
-{
-"uk": "Призвані святі реліквії завдають збільшеної на {0}% шкоди",
-"en": "Summoned Holy Relics deal {0}% increased Damage"
 },
 {
 "uk": "{0}% зменшення величини підпалу проти заморожених ворогів",
@@ -58591,10 +59021,6 @@
 {
 "uk": "«Заклик сталі» має {0}% збільшення швидкості використання",
 "en": "Call of Steel has {0}% increased Use Speed"
-},
-{
-"uk": "Призвані арбалетники мають {0}% зменшення швидкості атаки",
-"en": "Summoned Arbalists have {0}% reduced Attack Speed"
 },
 {
 "uk": "Прикликані арбалетники випускають {0} додаткових снарядів",
@@ -59214,17 +59640,41 @@
 "en": "Additional initial Projectiles per additional Stage@{0}"
 },
 {
-"uk": "Ліміт: {0} призваних прислужників-захисників прислужників",
-"en": "Limit {0} Summoned Wardbound Minions",
-"en_one": "Limit {0} Summoned Wardbound Minion"
-},
-{
 "uk": "{0}% зменшення кількості предметів, що знаходяться в мапі",
 "en": "{0}% reduced Quantity of Items found in Map"
 },
 {
 "uk": "{0}% збільшення рідкості предметів, що знаходяться в мапі",
 "en": "{0}% increased Rarity of Items found in Map"
+},
+{
+"uk": "Призвані Raging Spirits завдають збільшеної на {0}% шкоди",
+"en": "Summoned Raging Spirits deal {0}% increased Damage"
+},
+{
+"uk": "{0}% зменшення шкоди големів за кожного призваного голема",
+"en": "{0}% reduced Golem Damage per Summoned Golem"
+},
+{
+"uk": "Призвані вартові чистоти мають {0}% зменшення області дії",
+"en": "Summoned Sentinels of Purity have {0}% reduced Area of Effect"
+},
+{
+"uk": "Призвані святі реліквії мають {0}% збільшення області дії",
+"en": "Summoned Holy Relics have {0}% increased Area of Effect"
+},
+{
+"uk": "Призвані святі реліквії завдають збільшеної на {0}% шкоди",
+"en": "Summoned Holy Relics deal {0}% increased Damage"
+},
+{
+"uk": "Призвані арбалетники мають {0}% зменшення швидкості атаки",
+"en": "Summoned Arbalists have {0}% reduced Attack Speed"
+},
+{
+"uk": "Ліміт: {0} призваних прислужників-захисників прислужників",
+"en": "Limit {0} Summoned Wardbound Minions",
+"en_one": "Limit {0} Summoned Wardbound Minion"
 },
 {
 "uk": "{0}% збільшення значень явних модифікаторів характеристик",
@@ -59641,8 +60091,8 @@
 "en": "Every 10 seconds, gain {0}% reduced Elemental Damage for 4 seconds"
 },
 {
-"uk": "Призвані Raging Spirits завдають зменшеної на {0}% шкоди",
-"en": "Summoned Raging Spirits deal {0}% reduced Damage"
+"uk": "{0}% більше шкоди тотемів за кожного прикликаного тотема",
+"en": "{0}% more Totem Damage per Summoned Totem"
 },
 {
 "uk": "Vigilant Strike має {0}% зменшення тривалості укріплення",
@@ -59918,8 +60368,8 @@
 "en": "Reinforcements have {0}% increased Movement Speed"
 },
 {
-"uk": "Призваний повзун агонії випускає {0} додаткових снарядів",
-"en": "Summoned Agony Crawler fires {0} additional Projectiles"
+"uk": "Прикликаний повзун агонії випускає {0} додатковий снаряд",
+"en": "Summoned Agony Crawler fires {0} additional Projectile"
 },
 {
 "uk": "{0}% збільшення шкоди від влучань по пришпилених ворогах",
@@ -59928,14 +60378,6 @@
 {
 "uk": "{0}% збільшення шкоди від влучань по охолоджених ворогах",
 "en": "{0}% increased Damage with Hits against Chilled Enemies"
-},
-{
-"uk": "Призвані святі реліквії мають {0}% зменшення області дії",
-"en": "Summoned Holy Relics have {0}% reduced Area of Effect"
-},
-{
-"uk": "Призвані святі реліквії завдають на {0}% зменшення шкоди",
-"en": "Summoned Holy Relics deal {0}% reduced Damage"
 },
 {
 "uk": "Регенеруй {0} здоров'я на секунду під дією життєвої сили",
@@ -60164,6 +60606,14 @@
 {
 "uk": "Снаряди закликаних арбалетників б'ють ланцюгом {0} разів",
 "en": "Summoned Arbalists' Projectiles Chain {0} times"
+},
+{
+"uk": "Прикликані арбалетники мають {0}% шансу нанести отруєння",
+"en": "Summoned Arbalists have {0}% chance to Poison"
+},
+{
+"uk": "Прикликані арбалетники мають {0}% шансу на Заморожування",
+"en": "Summoned Arbalists have {0}% chance to Freeze"
 },
 {
 "uk": "{0}% збільшення шкоди тотемів за кожне прокляття на тобі",
@@ -60462,6 +60912,10 @@
 "en": "Socketed Banner Skills have {0}% less Area of Effect"
 },
 {
+"uk": "{0} до максимальної кількості прикликаних Raging Spirits",
+"en": "{0} to Maximum number of Summoned Raging Spirits"
+},
+{
 "uk": "На {0}% більше броні від споряджених чобіт, доки є тотем",
 "en": "{0}% more Armour from Equipped Boots while you have a Totem"
 },
@@ -60516,6 +60970,10 @@
 {
 "uk": "З фінального боса випадає {0} додаткових сфер горизонтів",
 "en": "Final Boss drops {0} additional Orbs of Horizons"
+},
+{
+"uk": "Відновити {0} честі після вшанування святилища маракетів",
+"en": "Restore {0} Honour on venerating a Maraketh Shrine"
 },
 {
 "uk": "Вартові-переслідувачі випускають {0} додаткових променів",
@@ -60853,6 +61311,22 @@
 {
 "uk": "На мапі з'являється додатковий вигнанець-відступник: {0}",
 "en": "Map is inhabited by {0} additional Rogue Exile"
+},
+{
+"uk": "Призвані Raging Spirits завдають зменшеної на {0}% шкоди",
+"en": "Summoned Raging Spirits deal {0}% reduced Damage"
+},
+{
+"uk": "Призваний повзун агонії випускає {0} додаткових снарядів",
+"en": "Summoned Agony Crawler fires {0} additional Projectiles"
+},
+{
+"uk": "Призвані святі реліквії мають {0}% зменшення області дії",
+"en": "Summoned Holy Relics have {0}% reduced Area of Effect"
+},
+{
+"uk": "Призвані святі реліквії завдають на {0}% зменшення шкоди",
+"en": "Summoned Holy Relics deal {0}% reduced Damage"
 },
 {
 "uk": "{0}% зменшення значень явних модифікаторів характеристик",
@@ -61268,6 +61742,10 @@
 "en": "Auras from your Skills have {0}% reduced effect on you"
 },
 {
+"uk": "{0}% менше шкоди тотемів за кожного прикликаного тотема",
+"en": "{0}% less Totem Damage per Summoned Totem"
+},
+{
 "uk": "Вороги біля твоїх тотемів завдають на {0}% більше шкоди",
 "en": "Enemies near your Totems deal {0}% more Damage"
 },
@@ -61375,10 +61853,6 @@
 {
 "uk": "{0}% зменшення ефективності витрат мани потокових умінь",
 "en": "{0}% reduced Mana Cost Efficiency of Channelling Skills"
-},
-{
-"uk": "{0} до максимальної кількості призваних святих реліквій",
-"en": "{0} to maximum number of Summoned Holy Relics"
 },
 {
 "uk": "{0}% зменшення сили сповільнення від послаблень на тобі",
@@ -62446,6 +62920,10 @@
 "en": "Map is inhabited by {0} additional Rogue Exiles"
 },
 {
+"uk": "{0} до максимальної кількості призваних святих реліквій",
+"en": "{0} to maximum number of Summoned Holy Relics"
+},
+{
 "uk": "{0}% зменшення значень явних модифікаторів прислужників",
 "en": "{0}% reduced Explicit Minion Modifier magnitudes"
 },
@@ -62819,10 +63297,6 @@
 "en": "{0}% chance to Trigger Edict of Winter when Hit"
 },
 {
-"uk": "{0}% більше шкоди тотемів за кожного призваного тотема",
-"en": "{0}% more Totem Damage per Summoned Totem"
-},
-{
 "uk": "Вороги біля твоїх тотемів завдають на {0}% менше шкоди",
 "en": "Enemies near your Totems deal {0}% less Damage"
 },
@@ -63107,6 +63581,10 @@
 "en": "{0}% reduced Damage while you are wielding a Bow and have a Totem"
 },
 {
+"uk": "{0}% збільшення шкоди, коли у тебе є прикликаний голем",
+"en": "{0}% increased Damage while you have a Summoned Golem"
+},
+{
 "uk": "{0}% зменшення шкоди булавами, скіпетрами або посохами",
 "en": "{0}% reduced Damage with Maces, Sceptres or Staves"
 },
@@ -63229,10 +63707,6 @@
 {
 "uk": "Herald of Thunder має {0}% збільшення ефекту посилення",
 "en": "Herald of Thunder has {0}% increased Buff Effect"
-},
-{
-"uk": "Призваний повзун агонії випускає {0} додатковий снаряд",
-"en": "Summoned Agony Crawler fires {0} additional Projectile"
 },
 {
 "uk": "Отримуй Арканний сплеск після витрати сукупно {0} мани",
@@ -63454,14 +63928,6 @@
 {
 "uk": "Грозовий спалах має {0}% шанс створити додаткову сферу",
 "en": "Storm Burst has a {0}% chance to create an additional Orb"
-},
-{
-"uk": "Призвані арбалетники мають {0}% шансу нанести отруєння",
-"en": "Summoned Arbalists have {0}% chance to Poison"
-},
-{
-"uk": "Призвані арбалетники мають {0}% шансу на Заморожування",
-"en": "Summoned Arbalists have {0}% chance to Freeze"
 },
 {
 "uk": "Закликані скітерботи мають {0}% збільшення області дії",
@@ -63753,20 +64219,12 @@
 "en": "Socketed Attack Skills have {0}% less Attack Speed"
 },
 {
-"uk": "{0} до максимальної кількості призваних Raging Spirits",
-"en": "{0} to Maximum number of Summoned Raging Spirits"
-},
-{
 "uk": "З фінального боса випадає {0} додаткова сфера очищення",
 "en": "Final Boss drops {0} additional Orb of Scouring"
 },
 {
 "uk": "З фінального боса випадає {0} додаткових сфер очищення",
 "en": "Final Boss drops {0} additional Orbs of Scouring"
-},
-{
-"uk": "Відновити {0} честі після вшанування святилища Маракет",
-"en": "Restore {0} Honour on venerating a Maraketh Shrine"
 },
 {
 "uk": "{0}% шансу, що знайдені ядра сили будуть продубльовані",
@@ -63823,6 +64281,10 @@
 {
 "uk": "Посилення дає {0}% зменшення шансу критичного влучання",
 "en": "Buff grants {0}% reduced Critical Hit chance"
+},
+{
+"uk": "Прикликаний супутник має {0}% збільшення характеристик",
+"en": "Summoned Companion has {0}% increased Attributes"
 },
 {
 "uk": "{0}% шанс підірвати сусідній труп при випуску снарядів",
@@ -64060,6 +64522,30 @@
 {
 "uk": "{0}% зменшення кількості золота, що знаходиться в мапі",
 "en": "{0}% reduced Gold found in Map"
+},
+{
+"uk": "{0}% більше шкоди тотемів за кожного призваного тотема",
+"en": "{0}% more Totem Damage per Summoned Totem"
+},
+{
+"uk": "Призваний повзун агонії випускає {0} додатковий снаряд",
+"en": "Summoned Agony Crawler fires {0} additional Projectile"
+},
+{
+"uk": "Призвані арбалетники мають {0}% шансу нанести отруєння",
+"en": "Summoned Arbalists have {0}% chance to Poison"
+},
+{
+"uk": "Призвані арбалетники мають {0}% шансу на Заморожування",
+"en": "Summoned Arbalists have {0}% chance to Freeze"
+},
+{
+"uk": "{0} до максимальної кількості призваних Raging Spirits",
+"en": "{0} to Maximum number of Summoned Raging Spirits"
+},
+{
+"uk": "Відновити {0} честі після вшанування святилища Маракет",
+"en": "Restore {0} Honour on venerating a Maraketh Shrine"
 },
 {
 "uk": "{0}% зменшення швидкості чарування, поки ти підпалений",
@@ -64426,10 +64912,6 @@
 "en": "Holy Flame Totem deals {0}% increased Damage"
 },
 {
-"uk": "{0}% менше шкоди тотемів за кожного призваного тотема",
-"en": "{0}% less Totem Damage per Summoned Totem"
-},
-{
 "uk": "Sunder має {0}% зменшення затримки між зонами у хвилі",
 "en": "Sunder has {0}% reduced delay between Areas in the Wave"
 },
@@ -64692,6 +65174,10 @@
 {
 "uk": "{0}% зменшення шкоди від влучань по магічних монстрах",
 "en": "{0}% reduced Damage with Hits against Magic monsters"
+},
+{
+"uk": "{0}% зменшення шкоди, коли у тебе є прикликаний голем",
+"en": "{0}% reduced Damage while you have a Summoned Golem"
 },
 {
 "uk": "{0}% збільшення отриманої шкоди під дією невловимості",
@@ -65038,6 +65524,10 @@
 "en": "{0}% increased Movement Speed while Sprinting"
 },
 {
+"uk": "Прикликані арбалетники мають {0}% шансу викликати Шок",
+"en": "Summoned Arbalists have {0}% chance to Shock"
+},
+{
 "uk": "Закликані скітерботи мають {0}% зменшення області дії",
 "en": "Summoned Skitterbots have {0}% reduced Area of Effect"
 },
@@ -65371,6 +65861,10 @@
 "en": "Rage cost is ignored for first {0} seconds of Channelling"
 },
 {
+"uk": "Прикликаний супутник має {0}% зменшення характеристик",
+"en": "Summoned Companion has {0}% reduced Attributes"
+},
+{
 "uk": "Послаблення від горіння може мати максимум {0} стадій",
 "en": "Burning Debuff can have a maximum of {0} stages"
 },
@@ -65577,6 +66071,10 @@
 {
 "uk": "Шанс появи кола прикликання на мапі збільшено на {0}%",
 "en": "Map has {0}% increased chance to contain a Summoning Circle"
+},
+{
+"uk": "{0}% менше шкоди тотемів за кожного призваного тотема",
+"en": "{0}% less Totem Damage per Summoned Totem"
 },
 {
 "uk": "{0}% збільшення значень явних критичних модифікаторів",
@@ -66305,16 +66803,16 @@
 "en": "{0}% increased Damage per 15 Dexterity"
 },
 {
+"uk": "{0}% збільшення шкоди за кожного прикликаного голема",
+"en": "{0}% increased Damage per Summoned Golem"
+},
+{
 "uk": "{0}% зменшення шкоди від влучань по монстрах Безодні",
 "en": "{0}% reduced Damage with Hits against Abyssal Monsters"
 },
 {
 "uk": "{0}% збільшення шкоди, коли у тебе є активний Оберіг",
 "en": "{0}% increased Damage while you have an active Charm"
-},
-{
-"uk": "{0}% збільшення шкоди, коли у тебе є призваний голем",
-"en": "{0}% increased Damage while you have a Summoned Golem"
 },
 {
 "uk": "{0}% менше отриманої шкоди за кожен закликаний тотем",
@@ -66619,6 +67117,10 @@
 {
 "uk": "{0}% зменшення швидкості пересування під час спринту",
 "en": "{0}% reduced Movement Speed while Sprinting"
+},
+{
+"uk": "Снаряди прикликаних арбалетників розділяються на {0}",
+"en": "Summoned Arbalists' Projectiles Split into {0}"
 },
 {
 "uk": "Підтримувані уміння мають {0}% більше часу детонації",
@@ -67004,10 +67506,6 @@
 "en": "Physical Freeze buildup modifier@{0}%"
 },
 {
-"uk": "Призваний супутник має {0}% збільшення характеристик",
-"en": "Summoned Companion has {0}% increased Attributes"
-},
-{
 "uk": "Більше величини підпалу при поглинанні {0} жару@{2}%",
 "en": "More Ignite Magnitude on {0} Heat Consumption@{2}%"
 },
@@ -67245,6 +67743,14 @@
 {
 "uk": "Шанс появи кола прикликання на мапі зменшено на {0}%",
 "en": "Map has {0}% reduced chance to contain a Summoning Circle"
+},
+{
+"uk": "{0}% збільшення шкоди, коли у тебе є призваний голем",
+"en": "{0}% increased Damage while you have a Summoned Golem"
+},
+{
+"uk": "Призваний супутник має {0}% збільшення характеристик",
+"en": "Summoned Companion has {0}% increased Attributes"
 },
 {
 "uk": "{0}% зменшення значень явних критичних модифікаторів",
@@ -67912,6 +68418,10 @@
 "en": "{0}% increased Damage per 15 Intelligence"
 },
 {
+"uk": "{0}% зменшення шкоди за кожного прикликаного голема",
+"en": "{0}% reduced Damage per Summoned Golem"
+},
+{
 "uk": "{0}% збільшення шкоди проти важко оглушених ворогів",
 "en": "{0}% increased Damage against Heavy Stunned enemies"
 },
@@ -67922,10 +68432,6 @@
 {
 "uk": "{0}% зменшення шкоди, коли у тебе є активний Оберіг",
 "en": "{0}% reduced Damage while you have an active Charm"
-},
-{
-"uk": "{0}% зменшення шкоди, коли у тебе є призваний голем",
-"en": "{0}% reduced Damage while you have a Summoned Golem"
 },
 {
 "uk": "{0}% більше отриманої шкоди за кожен попутний вітер",
@@ -68220,10 +68726,6 @@
 "en": "{0} to Spirit while you have at least 200 Dexterity"
 },
 {
-"uk": "Призвані арбалетники мають {0}% шансу викликати Шок",
-"en": "Summoned Arbalists have {0}% chance to Shock"
-},
-{
 "uk": "Підтримувані уміння мають {0}% менше часу детонації",
 "en": "Supported Skills have {0}% less Detonation Time"
 },
@@ -68500,10 +69002,6 @@
 "en": "Chilled Ground duration on Freeze@{0}s"
 },
 {
-"uk": "Призваний супутник має {0}% зменшення характеристик",
-"en": "Summoned Companion has {0}% reduced Attributes"
-},
-{
 "uk": "Орієнтовна шкода від кровотечі за секунду@{0} - {1}",
 "en": "Estimated Bleeding damage per second@{0} to {1}"
 },
@@ -68730,6 +69228,18 @@
 {
 "uk": "Мапа має {0}% збільшення шансу містити духів Азмері",
 "en": "Map has {0}% increased chance to contain Azmeri Spirits"
+},
+{
+"uk": "{0}% зменшення шкоди, коли у тебе є призваний голем",
+"en": "{0}% reduced Damage while you have a Summoned Golem"
+},
+{
+"uk": "Призвані арбалетники мають {0}% шансу викликати Шок",
+"en": "Summoned Arbalists have {0}% chance to Shock"
+},
+{
+"uk": "Призваний супутник має {0}% зменшення характеристик",
+"en": "Summoned Companion has {0}% reduced Attributes"
 },
 {
 "uk": "{0}% збільшення значень явних модифікаторів захисту",
@@ -69204,6 +69714,10 @@
 "en": "{0}% to amount of Damage Prevented by Deflection"
 },
 {
+"uk": "{0} до максимальної кількості прикликаних фантомів",
+"en": "{0} to maximum number of Summoned Phantasms"
+},
+{
 "uk": "{0}% збільшення ефективності резервації духу умінь",
 "en": "{0}% increased Spirit Reservation Efficiency of Skills"
 },
@@ -69320,10 +69834,6 @@
 "en": "{0}% reduced Damage while there is only one nearby Enemy"
 },
 {
-"uk": "{0}% збільшення шкоди за кожного призваного голема",
-"en": "{0}% increased Damage per Summoned Golem"
-},
-{
 "uk": "{0}% зменшення шкоди проти важко оглушених ворогів",
 "en": "{0}% reduced Damage against Heavy Stunned enemies"
 },
@@ -69436,7 +69946,7 @@
 "en": "{0}% less Magnitude of Ignites inflicted with this Weapon"
 },
 {
-"uk": "Безодні монстри мають {0}% збільшення ефективності",
+"uk": "Монстри Безодні мають {0}% збільшення ефективності",
 "en": "Abyssal Monsters have {0}% increased Effectiveness"
 },
 {
@@ -69618,10 +70128,6 @@
 {
 "uk": "{0}% більше величини охолодження, яке ти накладаєш",
 "en": "{0}% more Magnitude of Chill you inflict"
-},
-{
-"uk": "Снаряди призваних арбалетників розділяються на {0}",
-"en": "Summoned Arbalists' Projectiles Split into {0}"
 },
 {
 "uk": "Tempest Shield має {0}% зменшення ефекту посилення",
@@ -70162,6 +70668,18 @@
 "en": "Map has {0}% reduced chance to contain Azmeri Spirits"
 },
 {
+"uk": "{0}% збільшення шкоди за кожного призваного голема",
+"en": "{0}% increased Damage per Summoned Golem"
+},
+{
+"uk": "Безодні монстри мають {0}% збільшення ефективності",
+"en": "Abyssal Monsters have {0}% increased Effectiveness"
+},
+{
+"uk": "Снаряди призваних арбалетників розділяються на {0}",
+"en": "Summoned Arbalists' Projectiles Split into {0}"
+},
+{
 "uk": "{0}% збільшення значень явних модифікаторів холоду",
 "en": "{0}% increased Explicit Cold Modifier magnitudes"
 },
@@ -70390,6 +70908,10 @@
 "en": "{0}% reduced Mana Reservation Efficiency of Skills"
 },
 {
+"uk": "{0} до максимальної кількості прикликаних тотемів",
+"en": "{0} to maximum number of Summoned Totems"
+},
+{
 "uk": "Зона містить {0} додаткових зграй монстрів-тернів",
 "en": "Area contains {0} additional packs of Bramble Monsters"
 },
@@ -70492,6 +71014,10 @@
 {
 "uk": "Стихійне влучання завдає збільшеної на {0}% шкоди",
 "en": "Elemental Hit deals {0}% increased Damage"
+},
+{
+"uk": "{0} до максимальної кількості прикликаних големів",
+"en": "{0} to maximum number of Summoned Golems"
 },
 {
 "uk": "Хаотичні големи завдають збільшеної на {0}% шкоди",
@@ -70768,10 +71294,6 @@
 {
 "uk": "{0}% зменшення шкоди, якщо нещодавно когось убито",
 "en": "{0}% reduced Damage if you've Killed Recently"
-},
-{
-"uk": "{0}% зменшення шкоди за кожного призваного голема",
-"en": "{0}% reduced Damage per Summoned Golem"
 },
 {
 "uk": "{0}% збільшення отриманої шкоди під час фазування",
@@ -71097,6 +71619,10 @@
 {
 "uk": "«Штормові пута» мають {0}% збільшення області дії",
 "en": "Stormbind has {0}% increased Area of Effect"
+},
+{
+"uk": "Прикликаний жнець завдає збільшеної на {0}% шкоди",
+"en": "Summoned Reaper deals {0}% increased Damage"
 },
 {
 "uk": "Підтримувані уміння мають {0}% більше області дії",
@@ -71681,6 +72207,10 @@
 "en": "{0}% increased Effect of Expedition Remnants in Map"
 },
 {
+"uk": "{0}% зменшення шкоди за кожного призваного голема",
+"en": "{0}% reduced Damage per Summoned Golem"
+},
+{
 "uk": "{0}% збільшення значень явних модифікаторів хаосу",
 "en": "{0}% increased Explicit Chaos Modifier magnitudes"
 },
@@ -72095,6 +72625,10 @@
 "en": "Chaos Golems deal {0}% reduced Damage"
 },
 {
+"uk": "{0}% більше шкоди за кожного прикликаного тотема",
+"en": "{0}% more Damage per Summoned Totem"
+},
+{
 "uk": "Влучання цією зброєю пробивають {0}% опору вогню",
 "en": "Hits with this Weapon Penetrate {0}% Fire Resistance"
 },
@@ -72233,10 +72767,6 @@
 {
 "uk": "{0}% зменшення ефективності витрат мани проклять",
 "en": "{0}% reduced Mana Cost Efficiency of Curses"
-},
-{
-"uk": "{0} до максимальної кількості призваних фантомів",
-"en": "{0} to maximum number of Summoned Phantasms"
 },
 {
 "uk": "{0}% збільшення отриманої фізичної шкоди з часом",
@@ -73342,6 +73872,10 @@
 "en": "Map has {0}% increased chance to contain Shrines"
 },
 {
+"uk": "{0} до максимальної кількості призваних фантомів",
+"en": "{0} to maximum number of Summoned Phantasms"
+},
+{
 "uk": "{0}% зменшення значень явних модифікаторів хаосу",
 "en": "{0}% reduced Explicit Chaos Modifier magnitudes"
 },
@@ -73642,10 +74176,6 @@
 "en": "Leech Energy Shield {0}% faster"
 },
 {
-"uk": "{0} до максимальної кількості призваних тотемів",
-"en": "{0} to maximum number of Summoned Totems"
-},
-{
 "uk": "У зоні є {0} додаткових зграй монстрів-езомітів",
 "en": "Area contains {0} additional packs of Ezomyte Monsters"
 },
@@ -73766,10 +74296,6 @@
 "en": "Explosive Arrow deals {0}% increased Damage"
 },
 {
-"uk": "{0} до максимальної кількості призваних големів",
-"en": "{0} to maximum number of Summoned Golems"
-},
-{
 "uk": "Кам'яні големи завдають на {0}% зменшення шкоди",
 "en": "Stone Golems deal {0}% reduced Damage"
 },
@@ -73780,6 +74306,10 @@
 {
 "uk": "{0}% збільшення шкоди від закляття Blade Vortex",
 "en": "{0}% increased Blade Vortex Spell Damage"
+},
+{
+"uk": "{0}% менше шкоди за кожного прикликаного тотема",
+"en": "{0}% less Damage per Summoned Totem"
 },
 {
 "uk": "Атаки цією зброєю пробивають {0}% опору стихіям",
@@ -74290,10 +74820,6 @@
 "en": "Stormbind deals {0}% increased Damage"
 },
 {
-"uk": "Призваний жнець завдає збільшеної на {0}% шкоди",
-"en": "Summoned Reaper deals {0}% increased Damage"
-},
-{
 "uk": "Постійні посилення мають {0}% більше резервації",
 "en": "Persistent Buffs have {0}% more Reservation"
 },
@@ -74631,10 +75157,6 @@
 "en": "Effects of Mana Tempest linger for@{0}s"
 },
 {
-"uk": "Ланцюговий удар створює {0} додаткових снарядів",
-"en": "Chaining creates {0} additional Projectiles"
-},
-{
 "uk": "Вибух завдає {0}% менше шкоди прикріпленій цілі",
 "en": "Explosion deals {0}% less Damage to attached target"
 },
@@ -74831,6 +75353,22 @@
 {
 "uk": "Мапа має {0}% зменшення шансу містити святилища",
 "en": "Map has {0}% reduced chance to contain Shrines"
+},
+{
+"uk": "{0} до максимальної кількості призваних тотемів",
+"en": "{0} to maximum number of Summoned Totems"
+},
+{
+"uk": "{0} до максимальної кількості призваних големів",
+"en": "{0} to maximum number of Summoned Golems"
+},
+{
+"uk": "Призваний жнець завдає збільшеної на {0}% шкоди",
+"en": "Summoned Reaper deals {0}% increased Damage"
+},
+{
+"uk": "Ланцюговий удар створює {0} додаткових снарядів",
+"en": "Chaining creates {0} additional Projectiles"
 },
 {
 "uk": "{0}% зменшення значень явних модифікаторів мани",
@@ -75218,10 +75756,6 @@
 {
 "uk": "Siege Ballista завдає збільшеної на {0}% шкоди",
 "en": "Siege Ballista deals {0}% increased Damage"
-},
-{
-"uk": "{0}% більше шкоди за кожного призваного тотема",
-"en": "{0}% more Damage per Summoned Totem"
 },
 {
 "uk": "{0}% зменшення області дії Паростків блискавки",
@@ -76287,6 +76821,10 @@
 "en": "Abysses in Map spawn {0}% increased Monsters"
 },
 {
+"uk": "{0}% більше шкоди за кожного призваного тотема",
+"en": "{0}% more Damage per Summoned Totem"
+},
+{
 "uk": "У зоні є {0} додаткових груп монстрів-езомітів",
 "en": "Area contains {0} additional packs of Ezomyte Monsters"
 },
@@ -76385,10 +76923,6 @@
 {
 "uk": "{0}% збільшення рейтингу Точності під час дії",
 "en": "{0}% increased Accuracy Rating during Effect"
-},
-{
-"uk": "Отримуй {0} душу Ваала за секунду під час дії",
-"en": "Gain {0} Vaal Soul Per Second during effect"
 },
 {
 "uk": "{0}% збільшення періодичної шкоди під час дії",
@@ -76645,10 +77179,6 @@
 {
 "uk": "Siege Ballista завдає на {0}% зменшеної шкоди",
 "en": "Siege Ballista deals {0}% reduced Damage"
-},
-{
-"uk": "{0}% менше шкоди за кожного призваного тотема",
-"en": "{0}% less Damage per Summoned Totem"
 },
 {
 "uk": "{0}% збільшення швидкості атаки Double Strike",
@@ -77464,6 +77994,10 @@
 "en": "Buff grants {0}% reduced Physical damage"
 },
 {
+"uk": "Максимум {0} прикликаних вартових відкуплення",
+"en": "Maximum {0} Summoned Sentinels of Absolution"
+},
+{
 "uk": "Цілиться в {0} додаткового найближчого ворога",
 "en": "Targets {0} additional nearby Enemy"
 },
@@ -77703,6 +78237,14 @@
 "en": "Map has {0}% increased chance to contain Strongboxes"
 },
 {
+"uk": "Отримуй {0} душу Ваала за секунду під час дії",
+"en": "Gain {0} Vaal Soul Per Second during effect"
+},
+{
+"uk": "{0}% менше шкоди за кожного призваного тотема",
+"en": "{0}% less Damage per Summoned Totem"
+},
+{
 "uk": "{0}% збільшення значень власних модифікаторів",
 "en": "{0}% increased Implicit Modifier magnitudes"
 },
@@ -77809,6 +78351,10 @@
 {
 "uk": "Відновлює {0} заряду, коли ти вбиваєш демона",
 "en": "Recharges {0} Charge when you Kill a Demon"
+},
+{
+"uk": "Отримуй {0} душу Ваал за секунду під час дії",
+"en": "Gain {0} Vaal Soul Per Second during effect"
 },
 {
 "uk": "{0}% зменшення періодичної шкоди під час дії",
@@ -78902,6 +79448,10 @@
 {
 "uk": "Заряджених болтів за одне перезаряджання@{0}",
 "en": "Bolts loaded per Reload@{0}"
+},
+{
+"uk": "Максимум {0} прикликаного примарного лучника",
+"en": "Maximum {0} Summoned Mirage Archer"
 },
 {
 "uk": "Пробивання опору блискавці другою рукою@{0}%",
@@ -80221,12 +80771,12 @@
 "en": "Main Hand Critical Hit Chance@{0}%"
 },
 {
-"uk": "Максимум {0} призваних вартових відкуплення",
-"en": "Maximum {0} Summoned Sentinels of Absolution"
-},
-{
 "uk": "Максимум {0} прикликаних Рятівників-міражів",
 "en": "Maximum {0} Summoned Mirage Saviours"
+},
+{
+"uk": "Максимум {0} прикликаних примарних лучників",
+"en": "Maximum {0} Summoned Mirage Archers"
 },
 {
 "uk": "Шкода блискавкою другорядної руки@{0} – {1}",
@@ -80451,6 +81001,10 @@
 "uk": "Поглинає до {0} додаткових трупів біля цілі",
 "en": "Consumes up to {0} additional Corpses near the target",
 "en_one": "Consumes up to {0} additional Corpse near the target"
+},
+{
+"uk": "Максимум {0} призваних вартових відкуплення",
+"en": "Maximum {0} Summoned Sentinels of Absolution"
 },
 {
 "uk": "{0}% збільшення значень явних модифікаторів",
@@ -81622,10 +82176,6 @@
 "en": "Maximum {0} Summoned Mirage Saviour"
 },
 {
-"uk": "Максимум {0} призваного примарного лучника",
-"en": "Maximum {0} Summoned Mirage Archer"
-},
-{
 "uk": "Шкода холодом другорядної руки@{0} або {1}",
 "en": "Off Hand Cold damage@{0} or {1}"
 },
@@ -81904,6 +82454,10 @@
 {
 "uk": "Посилена шкода, отримана як блискавка@{0}%",
 "en": "Empowered damage Gained as Lightning@{0}%"
+},
+{
+"uk": "Максимум {0} призваного примарного лучника",
+"en": "Maximum {0} Summoned Mirage Archer"
 },
 {
 "uk": "{0}% зменшення значень явних модифікаторів",
@@ -82798,6 +83352,10 @@
 "en": "Minions have {0}% chance to Shock"
 },
 {
+"uk": "{0} до кількості прикликаних арбалетників",
+"en": "{0} to number of Summoned Arbalists"
+},
+{
 "uk": "{0}% збільшення шкоди від рослинних умінь",
 "en": "{0}% increased Damage with Plant Skills"
 },
@@ -82888,6 +83446,11 @@
 {
 "uk": "Sorcery Ward відновлюється на {0}% швидше",
 "en": "Sorcery Ward recovers {0}% faster"
+},
+{
+"uk": "Максимум {0} прикликаних Вартових чистоти",
+"en": "Maximum {0} Summoned Sentinels of Purity",
+"en_one": "Maximum {0} Summoned Sentinel of Purity"
 },
 {
 "uk": "Випускає промені з {0}% зменшення частоти",
@@ -83102,10 +83665,6 @@
 {
 "uk": "Максимальна дистанція блоку снарядів@{0}м",
 "en": "Maximum Projectile Block range@{0}m"
-},
-{
-"uk": "Максимум {0} призваних примарних лучників",
-"en": "Maximum {0} Summoned Mirage Archers"
 },
 {
 "uk": "Пробивання опору холоду другою рукою@{0}%",
@@ -83412,6 +83971,10 @@
 "en": "Damage taken Recouped as Mana@{0}%"
 },
 {
+"uk": "Максимум {0} призваних примарних лучників",
+"en": "Maximum {0} Summoned Mirage Archers"
+},
+{
 "uk": "{0}% зменшення шкоди від подвійного удару",
 "en": "{0}% reduced Dual Strike Damage"
 },
@@ -83482,10 +84045,6 @@
 {
 "uk": "{0}% шанс уникнути оглушення під час дії",
 "en": "{0}% Chance to Avoid being Stunned during Effect"
-},
-{
-"uk": "Під час дії дає {0} душ Ваала за секунду",
-"en": "Gain {0} Vaal Souls Per Second during effect"
 },
 {
 "uk": "Додає від {0} до {1} шкоди від блискавки",
@@ -84020,6 +84579,14 @@
 "en": "{0}% increased Mana Cost Efficiency"
 },
 {
+"uk": "Максимум {0} прикликаних Поповзів агонії",
+"en": "Maximum {0} Summoned Agony Crawler"
+},
+{
+"uk": "Максимум {0} прикликаних повзунів агонії",
+"en": "Maximum {0} Summoned Agony Crawlers"
+},
+{
 "uk": "{0}% збільшення ефективності витрат люті",
 "en": "{0}% increased Rage Cost Efficiency"
 },
@@ -84392,6 +84959,10 @@
 "en": "Minions deal {0}% of Physical damage"
 },
 {
+"uk": "Ліміт: {0} прикликаного розлюченого духа",
+"en": "Limit {0} Summoned Raging Spirit"
+},
+{
 "uk": "Базовий час атаки тотема становить {0} с",
 "en": "Totem base attack time is {0} seconds",
 "en_one": "Totem base attack time is {0} second"
@@ -84403,6 +84974,11 @@
 {
 "uk": "{0}–{1} додаткової фізичної шкоди атакою",
 "en": "{0} to {1} Added Attack Physical damage"
+},
+{
+"uk": "Максимум {0} прикликаних святих реліквій",
+"en": "Maximum {0} Summoned Holy Relics",
+"en_one": "Maximum {0} Summoned Holy Relic"
 },
 {
 "uk": "Отримуй {0} додаткову місію Кірака щодня",
@@ -84857,6 +85433,10 @@
 "en": "{0}% increased Experience gain in Map"
 },
 {
+"uk": "Під час дії дає {0} душ Ваала за секунду",
+"en": "Gain {0} Vaal Souls Per Second during effect"
+},
+{
 "uk": "{0}% збільшення тривалості Безодній крик",
 "en": "{0}% increased Abyssal Cry Duration"
 },
@@ -84939,6 +85519,10 @@
 {
 "uk": "{0}% збільшення області дії під час дії",
 "en": "{0}% increased Area of Effect during Effect"
+},
+{
+"uk": "Під час дії дає {0} душ Ваал за секунду",
+"en": "Gain {0} Vaal Souls Per Second during effect"
 },
 {
 "uk": "{0} до максимального енергетичного щита",
@@ -85665,16 +86249,17 @@
 "en": "{0}% chance to double Projectiles of Merging Skills"
 },
 {
-"uk": "{0} до кількості призваних арбалетників",
-"en": "{0} to number of Summoned Arbalists"
-},
-{
 "uk": "Ривок подолає зменшену на {0}% відстань",
 "en": "Dash travels {0}% reduced distance"
 },
 {
 "uk": "{0}% збільшення швидкості відшкодування",
 "en": "{0}% increased speed of Recoup Effects"
+},
+{
+"uk": "Максимум {0} прикликаних заривних гадюк",
+"en": "Maximum {0} summoned Burrowing Vipers",
+"en_one": "Maximum {0} summoned Burrowing Viper"
 },
 {
 "uk": "{0}% зменшення частоти активації клейма",
@@ -85687,6 +86272,10 @@
 {
 "uk": "Скелети мають {0}% зменшення резервації",
 "en": "Skeletons have {0}% reduced Reservation"
+},
+{
+"uk": "{0}% зменшення швидкості атаки зі Snipe",
+"en": "{0}% reduced Attack Speed with Snipe"
 },
 {
 "uk": "Soulrend завдає на {0}% зменшення шкоди",
@@ -85739,11 +86328,6 @@
 {
 "uk": "{0}% зменшення області дії після смерті",
 "en": "{0}% reduced Area of Effect while Dead"
-},
-{
-"uk": "Максимум {0} призваних Вартових чистоти",
-"en": "Maximum {0} Summoned Sentinels of Purity",
-"en_one": "Maximum {0} Summoned Sentinel of Purity"
 },
 {
 "uk": "{0}% збільшення ефективності резервації",
@@ -86297,6 +86881,15 @@
 {
 "uk": "{0}% зменшення отримання досвіду в мапі",
 "en": "{0}% reduced Experience gain in Map"
+},
+{
+"uk": "{0} до кількості призваних арбалетників",
+"en": "{0} to number of Summoned Arbalists"
+},
+{
+"uk": "Максимум {0} призваних Вартових чистоти",
+"en": "Maximum {0} Summoned Sentinels of Purity",
+"en_one": "Maximum {0} Summoned Sentinel of Purity"
 },
 {
 "uk": "{0}% збільшення кількості груп монстрів",
@@ -86876,14 +87469,6 @@
 "en": "Gain {0} Rage on Hit"
 },
 {
-"uk": "Максимум {0} призваних Поповзів агонії",
-"en": "Maximum {0} Summoned Agony Crawler"
-},
-{
-"uk": "Максимум {0} призваних повзунів агонії",
-"en": "Maximum {0} Summoned Agony Crawlers"
-},
-{
 "uk": "{0} до сили за кожні 25 одиниць данини",
 "en": "{0} to Strength per 25 Tribute"
 },
@@ -87130,18 +87715,9 @@
 "en": "Minions deal {0}% more damage"
 },
 {
-"uk": "Ліміт: {0} призваного розлюченого духа",
-"en": "Limit {0} Summoned Raging Spirit"
-},
-{
 "uk": "Активується що {0} с, поки прикріплено",
 "en": "Activates every {0} seconds while Attached",
 "en_one": "Activates every {0} second while Attached"
-},
-{
-"uk": "Максимум {0} призваних святих реліквій",
-"en": "Maximum {0} Summoned Holy Relics",
-"en_one": "Maximum {0} Summoned Holy Relic"
 },
 {
 "uk": "{0}% зменшення ефективності резервації",
@@ -87304,6 +87880,10 @@
 {
 "uk": "Прислужники мають {0}% шансу блокувати",
 "en": "Minions have {0}% Chance to Block"
+},
+{
+"uk": "Ланцюг створює {0} додаткових снарядів",
+"en": "Chaining creates {0} additional Projectiles"
 },
 {
 "uk": "Максимум енергетичного щита тотема@{0}",
@@ -87527,6 +88107,23 @@
 "uk": "Затримка стріли Віріді становить {0} с",
 "en": "Viridi's Arrow delay is {0} seconds",
 "en_one": "Viridi's Arrow delay is {0} second"
+},
+{
+"uk": "Максимум {0} призваних Поповзів агонії",
+"en": "Maximum {0} Summoned Agony Crawler"
+},
+{
+"uk": "Максимум {0} призваних повзунів агонії",
+"en": "Maximum {0} Summoned Agony Crawlers"
+},
+{
+"uk": "Ліміт: {0} призваного розлюченого духа",
+"en": "Limit {0} Summoned Raging Spirit"
+},
+{
+"uk": "Максимум {0} призваних святих реліквій",
+"en": "Maximum {0} Summoned Holy Relics",
+"en_one": "Maximum {0} Summoned Holy Relic"
 },
 {
 "uk": "{0}% зменшення кількості груп монстрів",
@@ -87843,6 +88440,10 @@
 {
 "uk": "{0}% зменшення шкоди дворучною зброєю",
 "en": "{0}% reduced Damage with Two Handed Weapons"
+},
+{
+"uk": "Anger має {0}% збільшення ефекту аури",
+"en": "Anger has {0}% increased Aura Effect"
 },
 {
 "uk": "Грація має {0}% зменшення ефекту аури",
@@ -88229,11 +88830,6 @@
 "en": "{0}% reduced Secondary Duration"
 },
 {
-"uk": "Максимум {0} призваних заривних гадюк",
-"en": "Maximum {0} summoned Burrowing Vipers",
-"en_one": "Maximum {0} summoned Burrowing Viper"
-},
-{
 "uk": "{0}% до бонуса критичної шкоди клейма",
 "en": "{0}% to Brand Critical Damage Bonus"
 },
@@ -88272,6 +88868,10 @@
 {
 "uk": "{0}% менше рейтингу броні та ухилення",
 "en": "{0}% less Armour and Evasion Rating"
+},
+{
+"uk": "Ліміт: {0} прикликаних Raging Spirits",
+"en": "Limit {0} Summoned Raging Spirits"
 },
 {
 "uk": "{0}% шанс засліпити цілі при влучанні",
@@ -88699,6 +89299,11 @@
 "en": "Increased Attack speed granted@{0}%"
 },
 {
+"uk": "Максимум {0} призваних заривних гадюк",
+"en": "Maximum {0} summoned Burrowing Vipers",
+"en_one": "Maximum {0} summoned Burrowing Viper"
+},
+{
 "uk": "{0}% зменшення шкоди, поки ти мертвий",
 "en": "{0}% reduced Damage while Dead"
 },
@@ -88952,7 +89557,7 @@
 },
 {
 "uk": "Гнів має {0}% збільшення ефекту аури",
-"en": "Anger has {0}% increased Aura Effect"
+"en": "Wrath has {0}% increased Aura Effect"
 },
 {
 "uk": "{0}% зменшення тривалості осліплення",
@@ -89105,6 +89710,10 @@
 {
 "uk": "Влучання накладають {0} клинок вітру",
 "en": "Hits inflict {0} Wind Blade"
+},
+{
+"uk": "{0} броні за кожен прикликаний тотем",
+"en": "{0} Armour per Summoned Totem"
 },
 {
 "uk": "{0}% зменшення області дії післяшоку",
@@ -90302,10 +90911,6 @@
 "en": "{0}% reduced Voltaxic Burst Damage"
 },
 {
-"uk": "Ліміт: {0} призваних Raging Spirits",
-"en": "Limit {0} Summoned Raging Spirits"
-},
-{
 "uk": "{0}–{1} додаткової шкоди блискавкою",
 "en": "{0} to {1} Added Lightning damage"
 },
@@ -90754,6 +91359,10 @@
 "en": "Map contains {0} additional Essences"
 },
 {
+"uk": "Ліміт: {0} призваних Raging Spirits",
+"en": "Limit {0} Summoned Raging Spirits"
+},
+{
 "uk": "У зоні є {0} додаткових груп звірів",
 "en": "Area contains {0} additional packs of Beasts"
 },
@@ -90780,10 +91389,6 @@
 {
 "uk": "Надає уміння «Рішучість» {0} рівня",
 "en": "Grants Level {0} Determination Skill"
-},
-{
-"uk": "При використанні дає {0} душ Ваала",
-"en": "Gain {0} Vaal Souls on use"
 },
 {
 "uk": "{0}% зменшення вимоги до Інтелекту",
@@ -91020,10 +91625,6 @@
 {
 "uk": "Уміння тріщин мають +{0} до ліміту",
 "en": "Fissure Skills have +{0} to Limit"
-},
-{
-"uk": "{0} броні за кожен призваний тотем",
-"en": "{0} Armour per Summoned Totem"
 },
 {
 "uk": "{0} до рейтингу точності за рівень",
@@ -91414,6 +92015,11 @@
 "en": "Can have up to {0} Crab Barriers"
 },
 {
+"uk": "Максимум {0} прикликаних двійників",
+"en": "Maximum {0} Summoned Doubles",
+"en_one": "Maximum {0} Summoned Double"
+},
+{
 "uk": "Модифікатор швидкості снаряда@{0}%",
 "en": "Projectile speed modifier@{0}%"
 },
@@ -91707,6 +92313,14 @@
 "en": "Map contains {0} additional Strongboxes"
 },
 {
+"uk": "При використанні дає {0} душ Ваала",
+"en": "Gain {0} Vaal Souls on use"
+},
+{
+"uk": "{0} броні за кожен призваний тотем",
+"en": "{0} Armour per Summoned Totem"
+},
+{
 "uk": "{0}% збільшення шкоди від Морозиці",
 "en": "{0}% increased Blight Damage"
 },
@@ -91773,6 +92387,10 @@
 {
 "uk": "{0}% більше відновленого здоров'я",
 "en": "{0}% more Life Recovered"
+},
+{
+"uk": "При використанні дає {0} душ Ваал",
+"en": "Gain {0} Vaal Souls on use"
 },
 {
 "uk": "{0}% збільшення Брони під час дії",
@@ -92183,6 +92801,14 @@
 "en": "Deals {0}% more Physical damage"
 },
 {
+"uk": "Максимум {0} прикликаного скелета",
+"en": "Maximum {0} Summoned Skeleton"
+},
+{
+"uk": "Максимум {0} прикликаних скелетів",
+"en": "Maximum {0} Summoned Skeletons"
+},
+{
 "uk": "Тривалість тотема становить {0} с",
 "en": "Totem duration is {0} seconds",
 "en_one": "Totem duration is {0} second"
@@ -92242,6 +92868,11 @@
 {
 "uk": "Монстри мають {0}% до всіх опорів",
 "en": "Monsters have {0}% to all Resistances"
+},
+{
+"uk": "Максимум {0} прикликаних фантомів",
+"en": "Maximum {0} Summoned Phantasms",
+"en_one": "Maximum {0} Summoned Phantasm"
 },
 {
 "uk": "Тривалість стадії становить {0} с",
@@ -93047,6 +93678,14 @@
 "en": "Deals {0}% less Physical damage"
 },
 {
+"uk": "Максимум {0} прикликаного голема",
+"en": "Maximum {0} Summoned Golem"
+},
+{
+"uk": "Максимум {0} прикликаних големів",
+"en": "Maximum {0} Summoned Golems"
+},
+{
 "uk": "{0}% зменшення частоти активації",
 "en": "{0}% reduced Activation frequency"
 },
@@ -93232,13 +93871,12 @@
 "en": "Maximum Block range@{0}m"
 },
 {
-"uk": "Максимум {0} призваних двійників",
-"en": "Maximum {0} Summoned Doubles",
-"en_one": "Maximum {0} Summoned Double"
-},
-{
 "uk": "Тріщини відгалужуються {0} разів",
 "en": "Fissures branch {0} times"
+},
+{
+"uk": "Максимум {0} прикликаного Ефігія",
+"en": "Maximum {0} Summoned Effigy"
 },
 {
 "uk": "Тотемів за одне використання@{0}",
@@ -93545,6 +94183,11 @@
 {
 "uk": "Броня, віднята від загальної@{0}",
 "en": "Armour removed from Total@{0}"
+},
+{
+"uk": "Максимум {0} призваних двійників",
+"en": "Maximum {0} Summoned Doubles",
+"en_one": "Maximum {0} Summoned Double"
 },
 {
 "uk": "{0}% зменшення тривалості Мороку",
@@ -93888,14 +94531,6 @@
 "en": "Deals {0} to {1} Cold damage"
 },
 {
-"uk": "Максимум {0} призваного скелета",
-"en": "Maximum {0} Summoned Skeleton"
-},
-{
-"uk": "Максимум {0} призваних скелетів",
-"en": "Maximum {0} Summoned Skeletons"
-},
-{
 "uk": "{0}% більше швидкості чарування",
 "en": "{0}% more Cast Speed"
 },
@@ -93948,6 +94583,14 @@
 "en": "{0}% reduced Buff Effect"
 },
 {
+"uk": "Максимум {0} прикликаного Жнеця",
+"en": "Maximum {0} Summoned Reaper"
+},
+{
+"uk": "Максимум {0} прикликаних Жнеців",
+"en": "Maximum {0} Summoned Reapers"
+},
+{
 "uk": "Створює 1 спис на {0} м радіуса",
 "en": "Creates 1 Spear per {0} metres of Radius",
 "en_one": "Creates 1 Spear per {0} metre of Radius"
@@ -93963,11 +94606,6 @@
 {
 "uk": "Завдає удару ворогу кожні {0} с",
 "en": "Strikes an Enemy every {0} seconds"
-},
-{
-"uk": "Максимум {0} призваних фантомів",
-"en": "Maximum {0} Summoned Phantasms",
-"en_one": "Maximum {0} Summoned Phantasm"
 },
 {
 "uk": "{0}% зменшення швидкості обману",
@@ -94306,6 +94944,19 @@
 "en_one": "Sandstorm duration is {0} second"
 },
 {
+"uk": "Максимум {0} призваного скелета",
+"en": "Maximum {0} Summoned Skeleton"
+},
+{
+"uk": "Максимум {0} призваних скелетів",
+"en": "Maximum {0} Summoned Skeletons"
+},
+{
+"uk": "Максимум {0} призваних фантомів",
+"en": "Maximum {0} Summoned Phantasms",
+"en_one": "Maximum {0} Summoned Phantasm"
+},
+{
 "uk": "{0}% збільшення загальної шкоди",
 "en": "{0}% increased Global Damage"
 },
@@ -94630,14 +95281,6 @@
 "en": "Maximum {0} Raised Spectres"
 },
 {
-"uk": "Максимум {0} призваного голема",
-"en": "Maximum {0} Summoned Golem"
-},
-{
-"uk": "Максимум {0} призваних големів",
-"en": "Maximum {0} Summoned Golems"
-},
-{
 "uk": "{0}% менше швидкості чарування",
 "en": "{0}% less Cast Speed"
 },
@@ -94800,10 +95443,6 @@
 {
 "uk": "Створено додаткових тріщин@{0}",
 "en": "Additional fissures created@{0}"
-},
-{
-"uk": "Максимум {0} призваного Ефігія",
-"en": "Maximum {0} Summoned Effigy"
 },
 {
 "uk": "Ліміт кістяних конструктів@{0}",
@@ -95140,6 +95779,18 @@
 "en": "Flings Fragments within {0} metres"
 },
 {
+"uk": "Максимум {0} призваного голема",
+"en": "Maximum {0} Summoned Golem"
+},
+{
+"uk": "Максимум {0} призваних големів",
+"en": "Maximum {0} Summoned Golems"
+},
+{
+"uk": "Максимум {0} призваного Ефігія",
+"en": "Maximum {0} Summoned Effigy"
+},
+{
 "uk": "{0}% зменшення загальної шкоди",
 "en": "{0}% reduced Global Damage"
 },
@@ -95385,6 +96036,14 @@
 "en": "Deals {0} to {1} Physical damage"
 },
 {
+"uk": "Ліміт: {0} прикликаного вовка",
+"en": "Limit {0} Summoned Wolf"
+},
+{
+"uk": "Ліміт: {0} прикликаних вовків",
+"en": "Limit {0} Summoned Wolves"
+},
+{
 "uk": "{0}% збільшення величини аури",
 "en": "{0}% increased Aura Magnitudes"
 },
@@ -95407,14 +96066,6 @@
 {
 "uk": "Максимум {0} анімованої зброї",
 "en": "Maximum {0} Animated Weapon"
-},
-{
-"uk": "Максимум {0} призваного Жнеця",
-"en": "Maximum {0} Summoned Reaper"
-},
-{
-"uk": "Максимум {0} призваних Жнеців",
-"en": "Maximum {0} Summoned Reapers"
 },
 {
 "uk": "{0}% збільшення частоти хвиль",
@@ -95778,6 +96429,14 @@
 "en_one": "Thrust width is {0} metre"
 },
 {
+"uk": "Максимум {0} призваного Жнеця",
+"en": "Maximum {0} Summoned Reaper"
+},
+{
+"uk": "Максимум {0} призваних Жнеців",
+"en": "Maximum {0} Summoned Reapers"
+},
+{
 "uk": "Надає уміння Snipe рівня {0}",
 "en": "Grants Level {0} Snipe Skill"
 },
@@ -95972,6 +96631,10 @@
 {
 "uk": "+{0} до рівня всіх умінь {1}",
 "en": "+{0} to Level of all {1} Skills"
+},
+{
+"uk": "Ліміт прикликаних вовків@{0}",
+"en": "Summoned Wolf Limit@{0}"
 },
 {
 "uk": "{0}% більше шкоди по області",
@@ -96576,14 +97239,6 @@
 "en": "{0} to Level of all {1} Skills"
 },
 {
-"uk": "Ліміт: {0} призваного вовка",
-"en": "Limit {0} Summoned Wolf"
-},
-{
-"uk": "Ліміт: {0} призваних вовків",
-"en": "Limit {0} Summoned Wolves"
-},
-{
 "uk": "{0}% зменшення величини аур",
 "en": "{0}% reduced Aura Magnitudes"
 },
@@ -97052,6 +97707,14 @@
 "en_one": "Serpent width is {0} metre"
 },
 {
+"uk": "Ліміт: {0} призваного вовка",
+"en": "Limit {0} Summoned Wolf"
+},
+{
+"uk": "Ліміт: {0} призваних вовків",
+"en": "Limit {0} Summoned Wolves"
+},
+{
 "uk": "Більше шкоди за рівень@{0}%",
 "en": "More damage per stage@{0}%"
 },
@@ -97166,10 +97829,6 @@
 {
 "uk": "Ліміт: {0} піднятого зомбі",
 "en": "Limit {0} Raised Zombie"
-},
-{
-"uk": "Ліміт призваних вовків@{0}",
-"en": "Summoned Wolf Limit@{0}"
 },
 {
 "uk": "{0} с до тривалості тотема",
@@ -97599,6 +98258,10 @@
 {
 "uk": "Більше шкоди від атак@{0}%",
 "en": "More Attack damage granted@{0}%"
+},
+{
+"uk": "Ліміт призваних вовків@{0}",
+"en": "Summoned Wolf Limit@{0}"
 },
 {
 "uk": "{0}% менше шкоди за рівень",
